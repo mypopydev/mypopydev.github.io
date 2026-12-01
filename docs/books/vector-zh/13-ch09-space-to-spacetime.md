@@ -81,7 +81,7 @@
 
 在接下来的十年里，关于无坐标的向量与四元数方程相对于基于坐标的分量方程孰优孰劣的争论仍在继续。这是一场英语世界的争论，部分原因是赫尔曼·格拉斯曼（Hermann Grassmann）的向量体系当时还没有真正起飞，而四元数在英国之外几乎仍然不为人知——并且向量分析领域两位特立独行的年轻人约西亚·威拉德·吉布斯（Josiah Willard Gibbs）与奥利弗·亥维赛（Oliver Heaviside）也是说英语的人。但历史学家迈克尔·克罗（Michael Crowe）为这场旷日持久的、关于向量性量最佳记号的争论提出了另一个理由。英国数学家意识到，戈特弗里德·威廉·莱布尼茨（Gottfried Wilhelm Leibniz）的微积分符号比艾萨克·牛顿（Isaac Newton）的更适合计算，而且到了十九世纪初，这种记号上的优势已经帮助欧洲大陆的数学超越了英国。所以，他们不希望同样的事情发生在哈密顿的四元数与向量上。[^ch09n8]
 
-无论原因是什么，我之所以强调这场看似深奥的争论，是因为它也显示出：即便是顶尖的数学家，要领会向量作为整体、无坐标形式的价值——相对于它们的分量形式——也是何等困难。然而，正是数学家将把向量变成张量（或者更确切地说，将识别并推广潜藏在向量之下的不变性与代数结构）。所以，尽管物理学家在创建向量分析上领先了一步，为阿尔伯特·爱因斯坦（Albert Einstein）的物理学杰作——（张量的）广义相对论——铺平道路的，却是数学家。
+无论原因是什么，我之所以强调这场看似深奥的争论，是因为它也显示出：即便是顶尖的数学家，要领会向量作为整体、无坐标形式的价值——相对于它们的分量形式——也是何等困难。然而，正是数学家将把向量变成张量（或者更确切地说，将识别并推广潜藏在向量之下的不变性与代数结构）。所以，尽管物理学家在创建向量分析上领先了一步，为阿尔伯特·爱因斯坦的物理学杰作——（张量的）广义相对论——铺平道路的，却是数学家。
 
 与此同时，向量故事的下一步，始于年轻的爱因斯坦和他在苏黎世联邦理工学院（Federal Polytechnic School）的数学教授赫尔曼·闵可夫斯基（Hermann Minkowski）。1900 年，爱因斯坦在这所被亲切地称为“理工（Poly）”的学校完成了学业——但在他那届人数很少的毕业生中，他是唯一一个没有在那里得到工作机会的人，就像麦克斯韦毕业时没能在剑桥获得研究员职位一样。麦克斯韦被认为太过粗心，而年轻的爱因斯坦则过于自信，不合教授们的口味。（他也是犹太人，所以反犹主义也许在他找不到工作这件事上起了作用：爱因斯坦本人就是这么想的。[^ch09n9]）于是，在极度拮据的经济状况下，还要照顾怀有身孕的未婚妻，他接下了那份传奇的瑞士专利局的工作。正是在那些年里，他利用业余时间发展出了他的狭义相对论。
 
@@ -384,8 +384,6 @@ $$a=x\boldsymbol{i}+y\boldsymbol{j}+z\boldsymbol{k}\Rightarrow\left|a\right|=\sq
 
 这些优美的方程我们后面会看到。不过首先，我们需要更深入地挖掘张量的演化。特别是，我们会弄清它们如何编码并推广不变性这个想法——以及爱因斯坦为什么需要它们来完成他的杰作。但我们也要往回走一点，去看看非欧几何与我们的故事有什么关系。因为通往张量的道路是漫长的——而且，正如我们在向量上也看到的那样，它是由来自许多出人意料方向的创造性洞见铺成的。
 
-[^ch09n1]: *Grace Chisholm 谈凯莱*：I. Grattan-Guinness, “A Mathematical Union: William Henry and Grace Chisholm Young,” *Annals of Science* 29, no. 2（August 1972）: 117–18。
-
 [^ch09n2]: *纽纳姆学院的历史*：<https://newn.cam.ac.uk/about/history/history-of-newnham/>。牛津大学直到 1920 年才最终允许女性取得正式学位，而剑桥大学更是到 1948 年才如此。
 
 [^ch09n3]: 凯莱与泰特的通信见 Cargill Gilston Knott, *The Life and Scientific Work of P. G. Tait*（London: Cambridge University Press, 1911）, 154–96。
@@ -393,8 +391,6 @@ $$a=x\boldsymbol{i}+y\boldsymbol{j}+z\boldsymbol{k}\Rightarrow\left|a\right|=\sq
 [^ch09n4]: 在本书写作之时，这些机器作出的预测中有许多仍需在实验室里验证，但即便如此，它们仍能为基因组学研究指明方向。
 
 [^ch09n5]: *判别式在平移下的不变性*：二次方程 *ax*<sup>2</sup> + *bx* + *c* = 0 的解为 $x=\left[-b\pm\sqrt{b^{2}-4ac}\right]/2a$。若把 *x* 变换为 *x′* = *x* + *h*，相应的二次方程就变成 *ax′*<sup>2</sup> + *bx′* + *c* = 0，其解为 $x'=\left[-b\pm\sqrt{b^{2}-4ac}\right]/2a$。两者的判别式相同，都是 *b*<sup>2</sup> − 4*ac*，但解并不相同：对平移后的方程我们有 $x'=x+h=\left[-b\pm\sqrt{b^{2}-4ac}\right]/2a$，这意味着 $x=\left[-b-2ah\pm\sqrt{b^{2}-4ac}\right]/2a$；而这并不等于原来的解 $x=\left[-b\pm\sqrt{b^{2}-4ac}\right]/2a$。
-
-[^ch09n6]: *凯莱与泰特的引语*：Michael J. Crowe, *A History of Vector Analysis*（Notre Dame, IN: University of Notre Dame Press, 1967）, 212, 214。*Grace Chisholm 谈凯莱*：Grattan-Guinness, “A Mathematical Union,” 117。
 
 [^ch09n7]: Crowe, *History of Vectors*, 214。
 
@@ -411,8 +407,6 @@ $$a=x\boldsymbol{i}+y\boldsymbol{j}+z\boldsymbol{k}\Rightarrow\left|a\right|=\sq
 [^ch09n13]: H. Poincaré, “Sur la dynamique de l’électron,” *Rendiconti del Circolo Matematica di Palermo* 21 (1906): 18–76。他此前已于 1905 年 6 月 5 日向法国科学院提交过此文的初步“Note”，并在几年前就相关的想法写过文章。爱因斯坦 1905 年论文（原载 *Annalen der Physik*）的英译本见：A. Einstein, “On the Electrodynamics of Moving Bodies,” in H. A. Lorentz et al., *The Principle of Relativity*（New York: Dover, 1952）, 37–65。
 
 [^ch09n14]: 早在 1910 年，一直在研究洛伦兹群几何（该群在爱因斯坦狭义理论中居于基础地位）的费利克斯·克莱因（Felix Klein）就声称，人们“如果真想的话，完全可以用‘相对于一个变换群的相对性’这一术语来取代‘关于一个变换群的不变量理论’”（转引自 Yvette Kosmann-Schwarzbach [translated by Bertram E. Schwarzbach], *The Noether Theorems: Invariance and Conservation Laws in the Twentieth Century* [New York: Springer, 2011], 70）。2022 年，Martin Rees（在 *If Science Is to Save Us* [Cambridge: Polity, 2022], 93）提出，用“不变性理论”而非“相对性”来命名，本可以避免“与人类语境中相对主义的有误导性的类比”。
-
-[^ch09n15]: *Grace Chisholm 与高维*：她的这段回忆转载于 Grattan-Guinness, “A Mathematical Union,” 128–29。
 
 [^ch09n16]: 关于这些四维探索及其背景（包括布尔一家，以及超正方形类比）的精彩叙述，见 Nicholas Mee, *Celestial Tapestry: The Warp and Weft of Art and Mathematics*（Oxford: Oxford University Press, 2020）。
 
@@ -446,3 +440,9 @@ $$a=x\boldsymbol{i}+y\boldsymbol{j}+z\boldsymbol{k}\Rightarrow\left|a\right|=\sq
 [^ch09n26]: Maxwell, *Treatise on Electricity and Magnetism*（Oxford: Clarendon Press, 1873）, 2:278–81。
 
 [^ch09n27]: 闵可夫斯基把这些特殊的双指标量称为“第二类向量”（vectors of the second kind），索末菲称之为“六向量”（six-vectors）。今天它们被径直称为张量——在这里是反对称的二秩（second-rank）或二阶（second-order）张量，其中“秩”（rank）或“阶”（order）指其分量上指标的数目。（如果这些张量是定义在整个空间上、而不是在一点上的，那么严格说来它们是张量场。）
+
+[^ch09n1]: *格蕾丝·奇泽姆·扬 谈凯莱*：I. Grattan-Guinness, “A Mathematical Union: William Henry and Grace Chisholm Young,” *Annals of Science* 29, no. 2（August 1972）: 117–18。
+
+[^ch09n6]: *凯莱与泰特的引语*：Michael J. Crowe, *A History of Vector Analysis*（Notre Dame, IN: University of Notre Dame Press, 1967）, 212, 214。*格蕾丝·奇泽姆·扬 谈凯莱*：Grattan-Guinness, “A Mathematical Union,” 117。
+
+[^ch09n15]: *格蕾丝·奇泽姆·扬 与高维*：她的这段回忆转载于 Grattan-Guinness, “A Mathematical Union,” 128–29。

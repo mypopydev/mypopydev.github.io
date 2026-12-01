@@ -2,7 +2,7 @@
 
 # 第 1 章　代数的解放
 
-每年 10 月 16 日，有心于数学的都柏林人会结伴步行，从邓辛克天文台（Dunsink Observatory）穿过田野，一路下行到皇家运河。运河上有许多座桥，但他们要去的只是其中的一座：布鲁姆桥（Broome Bridge）。他们在庆祝“哈密顿日”——说的是威廉·罗恩·哈密顿（William Rowan Hamilton），爱尔兰最伟大的数学家——并且重演数学史上最著名的散步之一。他们纪念的是 1843 年 10 月 16 日那一天，当时哈密顿——爱尔兰的皇家天文学家——正走在路上，要去主持皇家爱尔兰学院（Royal Irish Academy）的一次会议。
+每年 10 月 16 日，对数学感兴趣的都柏林人会结伴步行，从邓辛克天文台（Dunsink Observatory）穿过田野，一路下行到皇家运河。运河上有许多座桥，但他们要去的只是其中的一座：布鲁姆桥（Broome Bridge）。他们在庆祝“哈密顿日”——说的是威廉·罗恩·哈密顿（William Rowan Hamilton），爱尔兰最伟大的数学家——并且重演数学史上最著名的散步之一。他们纪念的是 1843 年 10 月 16 日那一天，当时哈密顿——爱尔兰的皇家天文学家——正走在路上，要去主持皇家爱尔兰学院（Royal Irish Academy）的一次会议。
 
 <span class="origpage" title="英文原版第 2 页">2</span>
 
@@ -36,7 +36,7 @@
 
 ## 学会符号化地思考
 
-自从将近四千年前开始有记载以来，代数就一直是数学的一部分，但它并非一直采用我们今天所学的那种符号形式。事实上，在那四千年中的大部分时间里，它是完全用文字和数字书写的——尽管像欧几里得（Euclid）那部著名的、成书于公元前 300 年的教科书《几何原本》（*Elements*）这样的著作也包含几何图形，用来帮助证明毕达哥拉斯定理之类的事情，并展示如何展开我们今天写作 (*a* + *b*)<sup>2</sup> 的那种平方。所以，“代数”是借助笨拙的文字题、或者越来越复杂的图形来传达的——不过几何确实有它的长处。比如说，它是证明毕达哥拉斯定理最容易的办法。在<a href="#fig-1-1">图 1.1</a> 中，我给出了这样一个证明的代数改写；而古人只是重新排布图形，直观地显示出阴影部分的面积等于三角形两条邻边上正方形面积之和——相当聪明的做法！[^ch01n5]
+自从将近四千年前开始有记载以来，代数就一直是数学的一部分，但它并非一直采用我们今天所学的那种符号形式。事实上，在那四千年中的大部分时间里，它是完全用文字和数字书写的——尽管像欧几里得（Euclid）那部著名的、成书于公元前 300 年的教科书《几何原本》（*Elements*）这样的著作也包含几何图形，用来帮助证明毕达哥拉斯定理之类的事情，并展示如何展开我们今天写作 (*a* + *b*)<sup>2</sup> 的那种平方。所以，“代数”是借助笨拙的文字题、或者越来越复杂的图形来传达的——不过几何确实有它的长处。比如说，它是证明毕达哥拉斯定理最容易的办法。在<a href="#fig-1-1">图 1.1</a> 中，我给出了这样一个证明的代数改写；而古人只是重新排布图形，直观地显示出阴影部分的面积等于三角形两条直角边上正方形面积之和——相当聪明的做法！[^ch01n5]
 
 <span class="origpage" title="英文原版第 6 页">6</span>
 
@@ -93,7 +93,7 @@
 
 <span class="origpage" title="英文原版第 10 页">10</span>
 
-一个经典的例子是阿尔伯特·爱因斯坦（Albert Einstein）的 *E* = *mc*<sup>2</sup>。爱因斯坦着手研究时，并不是要寻找能量与物质之间的联系。确切地说，他只是想按照自己新的相对论，计算一个运动电子的动能，以便他的理论预言能够接受实验检验。然而几个月之后，二十六岁的爱因斯坦开始意识到他那方程的意义。他把这一结果写成了 1905 年的第五篇开创性论文——那一年正是他的“奇迹年（annus mirabilis）”，但他又花了两年时间，才梳理出这一符号关系全部的、戏剧性的意涵。他认识到，这并不仅仅是一次关于某种特定形式的能量和某种特定类型的物质的计算，它是*普遍的*：如果一个物体获得（或失去）能量，它也就获得（或失去）质量。这个怪异的想法与我们全部的常识经验格格不入——可它就在那里，藏在他方程的符号之中。实验物理学家花了几十年时间，才用实验证实了这一惊人的数学预言。[^ch01n12]
+一个经典的例子是阿尔伯特·爱因斯坦的 *E* = *mc*<sup>2</sup>。爱因斯坦着手研究时，并不是要寻找能量与物质之间的联系。确切地说，他只是想按照自己新的相对论，计算一个运动电子的动能，以便他的理论预言能够接受实验检验。然而几个月之后，二十六岁的爱因斯坦开始意识到他那方程的意义。他把这一结果写成了 1905 年的第五篇开创性论文——那一年正是他的“奇迹年（annus mirabilis）”，但他又花了两年时间，才梳理出这一符号关系全部的、戏剧性的意涵。他认识到，这并不仅仅是一次关于某种特定形式的能量和某种特定类型的物质的计算，它是*普遍的*：如果一个物体获得（或失去）能量，它也就获得（或失去）质量。这个怪异的想法与我们全部的常识经验格格不入——可它就在那里，藏在他方程的符号之中。实验物理学家花了几十年时间，才用实验证实了这一惊人的数学预言。[^ch01n12]
 
 一个更简单也更早的例子是幂的序列 *x*、*x*<sup>2</sup>、*x*<sup>3</sup>，如此等等。第一个“幂”是 1，所以 *x* 其实就是 *x*<sup>1</sup>，而那个 1 传统上与一条一维的线在几何上相连。接下来的两个，*x*<sup>2</sup> 和 *x*<sup>3</sup>，类比于正方形的面积和立方体的体积，被读作“*x* 平方”和“*x* 立方”。这些名字凸显出早期数学家是以几何方式而非代数方式思考的，那是因为几何具有有形的性质。相比之下，符号代数是抽象的：你必须赋予它意义，哪怕那意义只是展示一个有趣的模式，比如 *x*、*x*<sup>2</sup>、*x*<sup>3</sup>、*x*<sup>4</sup>……但这种灵活性正是代数的巨大长处。你可以随心写下任意多（有限的）更高次幂，而*不必*把它们想象成物理对象。
 
@@ -178,8 +178,6 @@ $$(x-l)(x-m)(x-n)=0.$$
 
 随着代数符号体系的兴起，一种新型的抽象思维出现了，它为微积分的发展开辟了道路——并最终通向向量与张量的微积分。这门奇妙的语言使数学家得以解决范围极广的、新的、更为复杂的问题——而这些问题的解，既给了我们新技术，也给了我们看待实在的新方式。那么，下一章就将带你快速游览微积分那非同寻常的故事。
 
-[^ch01n1]: 哈密顿在他的 *Lectures on Quaternions* 序言中说，他之所以被引向四元数，是因为他想把“*计算*”与“*几何*”联系起来，并想把这些计算“从平面推向空间”。后文中他展示了如何做三维旋转；见 *Lectures on Quaternions* (Dublin: Hodges and Smith, London: Whittaker, and Cambridge: Macmillan, 1853), 269 (art. 282)。
-
 [^ch01n2]: Melanie Bayley（"Alice's Adventures in Algebra"）指出了这一点，以及其他一些在她看来表明卡罗尔在戏仿哈密顿的例子。但也有可能，卡罗尔只是想把逻辑的规则与哈密顿代数的规则区分开来。
 
 [^ch01n3]: *哈密顿的电学类比*出自他写给儿子 Archibald 的信（转引自 Michael J. Crowe, *A History of Vector Analysis* [Notre Dame, IN: University of Notre Dame Press, 1967], 29–30）。他在 1858 年写给 P. G. Tait 的信中也给出了相似的描述：<https://www.tcd.ie/library/manuscripts/blog/tag/moon-landing/>。那件纪念性艺术装置由 Emma Ray 创作；见皇家爱尔兰学院的网站——该作品由它联合委托创作——尤其是记录准备与安装过程的 YouTube 视频，见 <https://www.google.com/search?client=safari&rls=en&q=Commemorative+art+installation+Hamilton+Broombridge+Luas&ie=UTF-8&oe=UTF-8#fpstate=ive&vld=cid:a9bfbdde,vid:1nQct3p3184>。
@@ -206,10 +204,6 @@ $$(x-l)(x-m)(x-n)=0.$$
 
 [^ch01n13]: 这道题出自泥板 CBS 43，译文见 Eleanor Robson, "Mathematical Cuneiform Tablets in Philadelphia, Part I: Problems and Calculations," *SCIAMVS* 1 (2000): 11–48；为了便于说明，我把问题右端的数改成了 21——泥板上（见第 39 页）写的是 41，但正如 Robson 所说（第 42 页），泥板上的符号并不完全清晰，而且按现有释读也得不出当时惯用的那种整数解或两位（六十进制）解。我关于古巴比伦几何配方方法的图示改编自该书第 42 页。
 
-[^ch01n14]: *运河等*：Robert Middeke-Conlin, "The Mathematics of Canal Construction in the Kingdoms of Larsa and Babyon," *Water History* 12 (2020): 105–28。
-
-[^ch01n15]: 需要注意的是，更早的数学家——包括传说中十二世纪初的波斯诗人欧玛尔·海亚姆，他同时也是一位数学家——已经找到了纯几何的方法来求解某些具有正根的三次方程，方法是求两条曲线的交点：Boyer, *History of Mathematics*, 241；Flood and Wilson, *The Great Mathematicians*, 49。关于图西，见 J. J. O'Connor 和 E. F. Robertson 为他撰写的 MacTutor 条目，<https://mathsh> istory.st-andrews.ac.uk/Biographies/Al-Tusi_Sharaf/。
-
 [^ch01n16]: *卡尔达诺的底层算法*（基于塔尔塔利亚的）用于求解形如 *x*<sup>3</sup> = *cx* + *d* 的方程，具体如下：选取新的变量 *u, v*，令 *x* = *u* + *v, uv* = c/3。把它们代入原方程，你会得到 *u*<sup>3</sup> + *v*<sup>3</sup> = *d*；消去 *v*，这就变成了一个关于 *u*<sup>3</sup> 的二次方程，可用求根公式求解。把这个 *u*<sup>3</sup> 的解代入 *u*<sup>3</sup> + *v*<sup>3</sup> = *d*，解出 *v*<sup>3</sup>。再对 *u*<sup>3</sup> 和 *v*<sup>3</sup> 开立方，求得 *u, v*，从而得到 *x* = *u* + *v*。这一方法极为巧妙，而且是在没有那种让思路更易于追踪的现代符号的情况下创造出来的。我所举的例子 *x*<sup>3</sup> = 6*x* + 40，以及卡尔达诺求解它的算法——连同他对立方的几何补全——见他的 *Ars Magna* 第 12 章，重印于 R. Laubenbacher and D. Pengelley, "Algebra: The Search for an Elusive Formula," in *Mathematical Expeditions*, Undergraduate Texts in Mathematics (New York: Springer, 1999), 230; <https://doi.org/10.1007/978-1-4612-0523-4_5>。
 
 [^ch01n17]: 例如，薛定谔方程描述光子、电子及其他亚原子粒子等基本粒子的动力学——而它含有 *i*。电磁波用复数形式处理起来也更方便，所以 *i* 是各种现代技术背后的功臣。
@@ -223,3 +217,9 @@ $$(x-l)(x-m)(x-n)=0.$$
 [^ch01n21]: *哈里奥特的引文*：British Library Additional Manuscript 6783 fol. 186。另见 Jacqueline Stedall, "Notes Made by Thomas Harriot on the Treatises of François Viète," *Archive for Exact Sciences* 62, no. 2 (2008 年 3 月): 179–200。
 
 [^ch01n22]: *Seltman 的引文*见她的 "Harriot's Algebra," in *Thomas Harriot*, vol. 1, *An Elizabethan Man of Science*, ed. Robert Fox (Aldershot: Ashgate, 2000), 184，着重标记为我所加。关于哈里奥特对复数解和负数解的使用，Seltman 精辟地分析了哈里奥特的手稿优于其身后出版的 *Artis Analyticae Praxis* 之处——后者由他那几位才具不及的朋友依据他们从他手稿中所理解的内容拼凑而成，其中包括他们对哈里奥特使用虚数和负数的排斥。
+
+[^ch01n1]: 哈密顿在他的 *Lectures on Quaternions* 序言中说，他之所以被引向四元数，是因为他想把“*计算*”与“*几何*”联系起来，并想把这些计算“从平面推向空间”。后文中他展示了如何做3-D 旋转；见 *Lectures on Quaternions* (Dublin: Hodges and Smith, London: Whittaker, and Cambridge: Macmillan, 1853), 269 (art. 282)。
+
+[^ch01n14]: *运河等*：Robert Middeke-Conlin, "The Mathematics of Canal Construction in the Kingdoms of Larsa and Babylon," *Water History* 12 (2020): 105–28。
+
+[^ch01n15]: 需要注意的是，更早的数学家——包括传说中十二世纪初的波斯诗人欧玛尔·海亚姆，他同时也是一位数学家——已经找到了纯几何的方法来求解某些具有正根的三次方程，方法是求两条曲线的交点：Boyer, *History of Mathematics*, 241；Flood and Wilson, *The Great Mathematicians*, 49。关于图西，见 J. J. O'Connor 和 E. F. Robertson 为他撰写的 MacTutor 条目，<https://mathshistory.st-andrews.ac.uk/Biographies/Al-Tusi_Sharaf/>。

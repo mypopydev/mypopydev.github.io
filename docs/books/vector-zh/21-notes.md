@@ -4,7 +4,7 @@
 ## 序言
 1. 威廉·罗恩·哈密顿写给 P. G. Tait 的信，发表于 P. G. Tait 的 *An Elementary Treatise on Quaternions*（Cambridge: Cambridge University Press, 1890）第三版序言中。
 2. 麦克斯韦并没有使用“向量场”这个术语，但他所创造的正是向量场（几年后，他在 1873 年的 *Treatise on Electricity and Magnetism* 中把这一点说得很清楚）；这意味着什么、它又如何影响了后来的物理学家，我将在后续各章中探讨。
-3. *古代表格数学*：参见 Eleanor Robson, "Mathematical Cuneiform Tablets in the Ashmolean Museum, Oxford," *SCIAMVS* 5 (2004): 2–65；Duncan J. Melville, "Computation in Early Mesopotamia," in *Computations and Computing Devices in Mathematics Education before the Advent of Electronic Calculators*, ed. A. Volkov and V. Freiman (Switzerland: Springer Nature, 2018), 25–47。Melville 强调了解读这类古代文献及其预期用途时存在的困难；Robert Middeke-Conlin 则指出，关于部分美索不达米亚数学泥板的用途之争至今仍在继续，见 "The Mathematics of Canal Construction in the Kingdoms of Larsa and Babylon," *Water History* 12 (2020): 105–28。不过，Daniel Mansfield 2021 年的研究为其中的一些解读增添了重要的清晰度；见他的 "Plimpton 322: A Study of Rectangles," *Foundations of Science* 26 (2021): 977–1005。
+3. *古代表格数学*：参见 Eleanor Robson, "Mathematical Cuneiform Tablets in the Ashmolean Museum, Oxford," *SCIAMVS* 5 (2004): 2–65；Duncan J. Melville, "Computation in Early Mesopotamia," in *Computations and Computing Devices in Mathematics Education before the Advent of Electronic Calculators*, ed. A. Volkov and V. Freiman (Switzerland: Springer Nature, 2018), 25–47。Melville 强调了解读这类古代文献及其预期用途时存在的困难；Robert Middeke-Conlin 则指出，关于部分美索不达米亚数学泥板的用途之争至今仍在继续，见 "The Mathematics of Canal Construction in the Kingdoms of Larsa and Babylon," *Water History* 12 (2020): 105–28。不过，Daniel Mansfield 2021 年的研究使其中一些解读更加明晰；见他的 "Plimpton 322: A Study of Rectangles," *Foundations of Science* 26 (2021): 977–1005。
 <span class="origpage" title="英文原版第 344 页">344</span>
 
 4. 关于美索不达米亚的土地使用与测量，以及普林顿 322 号泥板所起的作用，我得益于 Mansfield 的 "Plimpton 322"。Mansfield 发现了 Si427 号泥板的毕达哥拉斯性质，他也为普林顿 322 号泥板提供了新见解，并给出了美索不达米亚乘法表的细节。不过，关于他对美索不达米亚三角学的论断，参见例如 Evelyn Lamb, "Don't Fall for Babylonian Trigonometry Hype," *Scientific American*（博客），2017 年 8 月 29 日。
@@ -19,7 +19,7 @@
     Brooks 和 Bayley 把道奇森描绘成一个保守、平庸的数学家（另见例如 Michael Deakin, "Lewis Carroll—Mathematician?," *Function* 18, no. 1 [1994 年 2 月]: 10–18）——一个不可能理解哈密顿工作的人。这很可能是事实。然而，道奇森／卡罗尔今日的数学声望，并不建立在他生前发表的工作上，而是建立在后世发现的晚期手稿上：关于投票方法，以及关于符号逻辑（在其中他用荒诞命题和符号代数来教授逻辑规则）；参见 Francine Abeles, "Logic and Lewis Carroll," *Nature* 527 (2015 年 11 月 19 日): 302–4；Amirouche Moktefi, "Why Make Things Simple When You Can Make Them Complicated? An Appreciation of Lewis Carroll's Symbolic Logic," *Logica Universalis* 15 (2021): 359–79；想领略一下卡罗尔的逻辑谜题，可参见夏威夷大学网站 <http://math.hawaii.edu/~hile/math100/logice.htm>。
     不过要注意，在卡罗尔的 *Symbolic Logic* (New York: Dover, 1958；原版出版于 1897 年，即《爱丽丝》问世三十年后) 中，他建立了一套**可交换**的符号逻辑代数（例如第 35、70 页）：卡罗尔的等式关乎逻辑而非代数，但耐人寻味的是，他选择强调“交换性”——或许他确实对哈密顿的不可交换乘法有所不满。又或许，他只是想把自己那些符号化的逻辑命题与向量积区分开来。
 ## 第 1 章
-1. 哈密顿在他的 *Lectures on Quaternions* 序言中说，他之所以被引向四元数，是因为他想把“*计算*”与“*几何*”联系起来，并想把这些计算“从平面推向空间”。后文中他展示了如何做三维旋转；见 *Lectures on Quaternions* (Dublin: Hodges and Smith, London: Whittaker, and Cambridge: Macmillan, 1853), 269 (art. 282)。
+1. 哈密顿在他的 *Lectures on Quaternions* 序言中说，他之所以被引向四元数，是因为他想把“*计算*”与“*几何*”联系起来，并想把这些计算“从平面推向空间”。后文中他展示了如何做3-D 旋转；见 *Lectures on Quaternions* (Dublin: Hodges and Smith, London: Whittaker, and Cambridge: Macmillan, 1853), 269 (art. 282)。
 <span class="origpage" title="英文原版第 346 页">346</span>
 
 2. Melanie Bayley（"Alice's Adventures in Algebra"）指出了这一点，以及其他一些在她看来表明卡罗尔在戏仿哈密顿的例子。但也有可能，卡罗尔只是想把逻辑的规则与哈密顿代数的规则区分开来。
@@ -38,8 +38,8 @@
 11. 关于代数符号演化的迷人历史，见 Joseph Mazur, *Enlightening Symbols: A Short History of Mathematical Notation and Its Hidden Powers* (Princeton, NJ: Princeton University Press, 2014)。
 12. 1905 年，爱因斯坦除了发表狭义相对论和 *E* = *mc***2** 的论文外，还发表了两篇关于布朗运动与分子大小的重要论文，以及一篇关于光的量子理论的开创性论文。入门概述见我的 *Young Einstein and the Story of E = mc<sup>2</sup>* (Sydney: Ligature, 2014)。
 13. 这道题出自泥板 CBS 43，译文见 Eleanor Robson, "Mathematical Cuneiform Tablets in Philadelphia, Part I: Problems and Calculations," *SCIAMVS* 1 (2000): 11–48；为了便于说明，我把问题右端的数改成了 21——泥板上（见第 39 页）写的是 41，但正如 Robson 所说（第 42 页），泥板上的符号并不完全清晰，而且按现有释读也得不出当时惯用的那种整数解或两位（六十进制）解。我关于古巴比伦几何配方方法的图示改编自该书第 42 页。
-14. *运河等*：Robert Middeke-Conlin, "The Mathematics of Canal Construction in the Kingdoms of Larsa and Babyon," *Water History* 12 (2020): 105–28。
-15. 需要注意的是，更早的数学家——包括传说中十二世纪初的波斯诗人欧玛尔·海亚姆，他同时也是一位数学家——已经找到了纯几何的方法来求解某些具有正根的三次方程，方法是求两条曲线的交点：Boyer, *History of Mathematics*, 241；Flood and Wilson, *The Great Mathematicians*, 49。关于图西，见 J. J. O'Connor 和 E. F. Robertson 为他撰写的 MacTutor 条目，<https://mathsh> istory.st-andrews.ac.uk/Biographies/Al-Tusi_Sharaf/。
+14. *运河等*：Robert Middeke-Conlin, "The Mathematics of Canal Construction in the Kingdoms of Larsa and Babylon," *Water History* 12 (2020): 105–28。
+15. 需要注意的是，更早的数学家——包括传说中十二世纪初的波斯诗人欧玛尔·海亚姆，他同时也是一位数学家——已经找到了纯几何的方法来求解某些具有正根的三次方程，方法是求两条曲线的交点：Boyer, *History of Mathematics*, 241；Flood and Wilson, *The Great Mathematicians*, 49。关于图西，见 J. J. O'Connor 和 E. F. Robertson 为他撰写的 MacTutor 条目，<https://mathshistory.st-andrews.ac.uk/Biographies/Al-Tusi_Sharaf/>。
 <span class="origpage" title="英文原版第 348 页">348</span>
 
 16. *卡尔达诺的底层算法*（基于塔尔塔利亚的）用于求解形如 *x*<sup>3</sup> = *cx* + *d* 的方程，具体如下：选取新的变量 *u, v*，令 *x* = *u* + *v, uv* = c/3。把它们代入原方程，你会得到 *u*<sup>3</sup> + *v*<sup>3</sup> = *d*；消去 *v*，这就变成了一个关于 *u*<sup>3</sup> 的二次方程，可用求根公式求解。把这个 *u*<sup>3</sup> 的解代入 *u*<sup>3</sup> + *v*<sup>3</sup> = *d*，解出 *v*<sup>3</sup>。再对 *u*<sup>3</sup> 和 *v*<sup>3</sup> 开立方，求得 *u, v*，从而得到 *x* = *u* + *v*。这一方法极为巧妙，而且是在没有那种让思路更易于追踪的现代符号的情况下创造出来的。我所举的例子 *x*<sup>3</sup> = 6*x* + 40，以及卡尔达诺求解它的算法——连同他对立方的几何补全——见他的 *Ars Magna* 第 12 章，重印于 R. Laubenbacher and D. Pengelley, "Algebra: The Search for an Elusive Formula," in *Mathematical Expeditions*, Undergraduate Texts in Mathematics (New York: Springer, 1999), 230; <https://doi.org/10.1007/978-1-4612-0523-4_5>。
@@ -60,8 +60,8 @@
 <span class="origpage" title="英文原版第 350 页">350</span>
 
 6. *定义无穷小与极限的尝试*：莱布尼茨：“一个微分小于任意给定的量”，以及“如果有人宁愿拒斥无穷小量，那么也可以假定它们小到人所判断的必需程度，使之不可比较，从而所产生的误差无关紧要，或小于任何给定的量。”牛顿：“在任何有限时间内持续趋于相等、并在该时间结束之前彼此接近到小于任何给定差量的量与量之比，最终成为相等。”
-    *现代定义*：在适当的定义域上定义 *f*(*x*)，$\lim_{x\to\alpha}f\left(x\right)=L$ 的意思是：给定任意数 ε > 0，我们都能找到一个数 δ > 0，使得当 *a* − δ < *x* < *a* + δ 时，*f*(*x*) 满足 *L* − ε < *f*(*x*) < *L* + ε。对于 *x* 趋于无穷的极限，我们有 $\lim_{x\to\infty}f\left(x\right)=L$，如果对任意数 ε > 0，我们都能找到一个数 *M*，使得当 *n* > *M* 时有 *L* − ε < *f*(*x*) < *L* + ε。这一定义源自牛顿尝试定义极限两百年之后柯西、魏尔斯特拉斯等人的工作。
-7. *沃利斯承认了哈里奥特*（还有奥特雷德和笛卡尔），见他的 *Arithmetica Infinitorum*——转引自 Boyer, *The History of Calculus and Its Conceptual Development* (New York: Dover, 1959), 170；另见 168–69。关于沃利斯对哈里奥特的亏欠及其见解独到的钦佩，详见 Stedall, "Rob'd of Glories," 481–90。*牛顿首次发表他的微积分*是在《原理》第 2 卷。虽然他的大多数证明是几何式的，但他有时也用代数符号给出微积分的算法，例如第 2 卷第 2 节引理 2。当他给出几何图形时，有时也用符号代数来解释算法或作图，如第 2 卷命题 10 问题 3。即便在第 1 卷，微积分概念也常常在相关的几何作图中清晰可见（例如他对命题 39 的证明）。不过，在他最早的微积分手稿中，他用的是代数而不是几何。
+    *现代定义*：在适当的定义域上定义 *f*(*x*)，$\lim_{x\to\alpha}f\left(x\right)=L$ 的意思是：给定任意数 ε > 0，我们都能找到一个数 δ > 0，使得当 *α* − δ < *x* < *α* + δ 时，*f*(*x*) 满足 *L* − ε < *f*(*x*) < *L* + ε。对于 *x* 趋于无穷的极限，我们有 $\lim_{x\to\infty}f\left(x\right)=L$，如果对任意数 ε > 0，我们都能找到一个数 *M*，使得当 *x* > *M* 时有 *L* − ε < *f*(*x*) < *L* + ε。这一定义源自牛顿尝试定义极限两百年之后柯西、魏尔斯特拉斯等人的工作。
+7. *沃利斯承认了哈里奥特*（还有奥特雷德和笛卡尔），见他的 *Arithmetica Infinitorum*——转引自 Boyer, *The History of Calculus and Its Conceptual Development* (New York: Dover, 1959), 170；另见 168–69。关于沃利斯对哈里奥特的亏欠及其见解独到的钦佩，详见 Stedall, "Rob'd of Glories," 481–90。*牛顿首次发表关于微积分的论述*是在《原理》第 2 卷。虽然他的大多数证明是几何式的，但他有时也用代数符号给出微积分的算法，例如第 2 卷第 2 节引理 2。当他给出几何图形时，有时也用符号代数来解释算法或作图，如第 2 卷命题 10 问题 3。即便在第 1 卷，微积分概念也常常在相关的几何作图中清晰可见（例如他对命题 39 的证明）。不过，在他最早的微积分手稿中，他用的是代数而不是几何。
 <span class="origpage" title="英文原版第 351 页">351</span>
 
 8. *沃利斯对阵费马等人*：Jacqueline Stedall, "John Wallis and the French: His Quarrels with Fermat, Pascal, Dulaurens, and Descartes," *Historia Mathematica* 39 (2012): 265–79。*笛卡尔与哈里奥特*：沃利斯的说法有些夸张，但它们并非他的创见，因为笛卡尔在写出他著名的 *La géometrie* 之前是否见过哈里奥特的 *Praxis*，确实存在不确定之处；当然，各自独立发现并不罕见，而且笛卡尔比哈里奥特走得远得多，但笛卡尔在交代资料来源方面出了名地含糊，连他的同胞、韦达的编者 Jean Beaugrand 都注意到笛卡尔的工作与哈里奥特的工作有相似之处。见 Stedall, "Rob'd of Glories," 488–89，以及 Jacqueline Stedall, "Reconstructing Thomas Harriot's Treatise on Equations," in *Thomas Harriot*, vol. 2, *Mathematics, Exploration, and Natural Philosophy in Early Modern England*, ed. Robert Fox (Farnham, Surrey: Ashgate, 2012), 62，另见 Carl Boyer, *The Rainbow: From Myth to Mathematics* (Princeton, NJ: Princeton University Press, 1987), 203, 211。
@@ -71,7 +71,7 @@
 12. *胡克关于行星运动的工作*：例如 Michael Nauenberg, "Robert Hooke's Seminal Contributions to Orbital Dynamics," *Physics in Perspective* 7 (2005): 1–31。Nauenberg 详细研究了胡克的工作以及牛顿对它的利用。给予胡克应得的评价是很重要的，尽管我倾向于认为 Nauenberg 高估了胡克的数学能力，因为他的论证只建立在一个作图之上，而该作图完成于 1685 年，那时他很可能已经看过牛顿的初步论文 *De Motu*。无论如何，胡克构造出了由与距离成正比的力所产生的轨道；虽然他的方法新颖，但与《原理》中针对各种力和运动的**数百个**计算相比，这只是**一个**计算。
 <span class="origpage" title="英文原版第 352 页">352</span>
 
-13. *牛顿的“干瘪的计算者”*：写给哈雷的信，转引自 Nauenberg, "Robert Hooke," 7。Nauenberg 称之为“一篇激烈的抨击”，这在我看来——考虑到《原理》的广度与胡克贡献的对比（参见上一条注释）——说明他为胡克辩护得过于激烈了。*现代数学：计算还是创造*：Patrick Bangert 发表于澳大利亚数学会 *Gazette* 32, no. 3（2005 年 7 月）的一篇异想天开的报告表明，许多数学家认为自己的学科更多地关乎模式、语言、艺术或逻辑，而不是应用。类似地，2021 年 7 月，Ole Warnaar 在 *Gazette*（第 48 卷第 3 期）上报告了学会成员对澳大利亚数学课程改革草案的反馈：批评包括其过于功利化的取向。当然，把数学用于实际是令人兴奋的，也具有重要的社会意义，Warnaar 也赞同教授这类技能；但他同时感叹，“在传达数学内在的美、以及人们从学习和理解新的数学概念中获得的乐趣方面，所做的努力还不够”。
+13. *牛顿的“枯燥的计算者”*：写给哈雷的信，转引自 Nauenberg, "Robert Hooke," 7。Nauenberg 称之为“一篇激烈的抨击”，这在我看来——考虑到《原理》的广度与胡克贡献的对比（参见上一条注释）——说明他为胡克辩护得过于激烈了。*现代数学：计算还是创造*：Patrick Bangert 发表于澳大利亚数学会 *Gazette* 32, no. 3（2005 年 7 月）的一篇异想天开的报告表明，许多数学家认为自己的学科更多地关乎模式、语言、艺术或逻辑，而不是应用。类似地，2021 年 7 月，Ole Warnaar 在 *Gazette*（第 48 卷第 3 期）上报告了学会成员对澳大利亚数学课程改革草案的反馈：批评包括其过于功利化的取向。当然，把数学用于实际是令人兴奋的，也具有重要的社会意义，Warnaar 也赞同教授这类技能；但他同时感叹，“在传达数学内在的美、以及人们从学习和理解新的数学概念中获得的乐趣方面，所做的努力还不够”。
 14. *在蒸发过程中*，热量提高了水分子的动能，使它们得以挣脱把分子束缚成液体的电性键。紫色的布把较冷的紫光反射到我们眼中，而吸收其他较暖的颜色。所以它干得最快，因为它比床单上的其他颜色吸收热量更快。埃米莉·迪沙特莱的结果，见她 1738 年 *Essay on Fire*（*Dissertation sur la nature et la propagation du feu*）的扩充版，出版于 1744 年 (Paris: Chez Prault Fils)。
 15. *《原理》中牛顿的几何版微积分*：例如，试着把牛顿对第 1 卷命题 39 的证明翻译成现代符号。他想求物体在向心力作用下的下落速度，并把力定义为与速度的增量（*I*）除以时间的增量成正比，这是 *dv*/*dt* 的几何／微分版本；但他也以近乎现代的方式求出了 *v*<sup>2</sup> 的导数，实际上写成了 [(*v* + *I*)<sup>2</sup> − *v*<sup>2</sup>]/Δ*y*，从而得到 2*vdv*/*dy*。（他之所以用 *v*<sup>2</sup>，是因为他实际上是在证明一个关于动能即力所做功的定理。）
 16. 关于埃米莉·迪沙特莱的牛顿式工作的更多内容，见我的 *Seduced by Logic: Émilie du Châtelet, Mary Somerville and the Newtonian Revolution* (New York: Oxford University Press, 2012)。
@@ -104,7 +104,7 @@
 9. *“仿佛”*是哈里奥特的原话，正如在 Miller, "Parallelogram Rule," 158 这样的现代记述中一样。哈里奥特的论文首次发表于 1970 年代：拉丁文原稿的英译见 Lohne, "Essays on Thomas Harriot"。
 10. *沃利斯与哈里奥特*：Jacqueline Stedall, "Rob'd of Glories: The Posthumous Misfortunes of Thomas Harriot and His Algebra," *Archive for History of Exact Sciences* 54, no. 6 (2000 年 6 月): 483。*沃利斯与费马*：Miller, "Parallelogram Rule," 171–72, 186–87。
 11. 沃利斯试图找到一种思考形如 *x*<sup>2</sup> + 2*bx* + *c*<sup>2</sup> = 0 的二次方程复数解的方法——如果你还记得通过配方推出的求根公式，你就知道 $x=-b\pm\sqrt{\left(b^{2}-c^{2}\right)}$。当 *b* ≥ *c* 时，沃利斯找到了把两个解表示为实数直线上点的办法——于是他试着对 *b* < *c* 时得到的复数解做类似的处理。他通过考察 $x=-b\pm\sqrt{\left(c^{2}-b^{2}\right)}$ 来避免直接处理 *i*；而且他用的是三角形的烦琐作图来表示他的解，而不是像我们今天这样把它们表示为复平面上的点。John Stillwell 在<a href="#fig-13-3">图 13.3</a> 中展示了沃利斯的尝试及其缺陷，见 *Mathematics and Its History* (New York: Springer-Verlag, 1989)。
-12. 欧拉对 *e* 的定义的现代版本是 $\lim_{x\to\infty}\left(1+\frac{1}{n}\right)^{n}$。这一思想最早出现在雅各布（或雅克）·伯努利（约翰／让的哥哥）对复利的研究中；更早，虽然是隐含地，出现在约翰·纳皮尔的对数以及哈里奥特未发表的关于连续复利和渐长纬度的计算中。但正是欧拉认识到这个数的威力，并使之得到了应有的关注。他还把它写成泰勒级数，这正是计算 *e* 的十进制近似值的方法，比如你计算器上显示的那个（我的是 2.718281828）。
+12. 欧拉对 *e* 的定义的现代版本是 $\lim_{n\to\infty}\left(1+\frac{1}{n}\right)^{n}$。这一思想最早出现在雅各布（或雅克）·伯努利（约翰／让的哥哥）对复利的研究中；更早，虽然是隐含地，出现在约翰·纳皮尔的对数以及哈里奥特未发表的关于连续复利和渐长纬度的计算中。但正是欧拉认识到这个数的威力，并使之得到了应有的关注。他还把它写成泰勒级数，这正是计算 *e* 的十进制近似值的方法，比如你计算器上显示的那个（我的是 2.718281828）。
 <span class="origpage" title="英文原版第 355 页">355</span>
 
 13. *论欧拉及其恒等式*：Ed Sandifer, "How Euler Did It," *MAA Online*, 2007 年 8 月。另见 Carl Boyer, *History of Mathematics*, rev. Uta Merzbach (New York: John Wiley and Sons, 1991), 443–44（关于欧拉与大学数学，见 441–42）。*棣莫弗与牛顿*：Orlando Merlino, "A Short History of Complex Numbers," University of Rhode Island, 2006 年 1 月。
@@ -125,7 +125,7 @@
 25. *哈密顿论作为有向直线的向量*：例如他的 *Lectures on Quaternions*, 35。
 ## 第 4 章
 1. *爸爸，你能把三元组相乘吗？* 哈密顿 1865 年写给 Archibald 的信，见 Robert P. Graves, *Life of Sir William Rowan Hamilton*, 3 vols. (Dublin: Hodges, Figgis, 1882, 1885, 1889), 2:434–35，被广泛引用，例如 Michael J. Crowe, *A History of Vector Analysis* (Notre Dame, IN: University of Notre Dame Press, 1967), 29。*向“我的孩子们”解释*：1852 年写给德摩根的信，Graves, *Life of Hamilton* (1889), 3: #59, 307–8。
-2. *代数／算术的定律*：例如，(3 + 2) + 5 = 5 + 5 = 10；但在这个例子中，括号放在哪里并不重要，因为 3 + (2 + 5) = 3 + 7，同样等于 10。这叫作加法的结合律，乘法也有类似的定律。同样，2 × 3 = 3 × 2，2 + 3 = 3 + 2；这就是著名的乘法与加法的交换律。皮科克还引入了分配律，*a*(*b* + *c*) = *ab* + *bc*。
+2. *代数／算术的定律*：例如，(3 + 2) + 5 = 5 + 5 = 10；但在这个例子中，括号放在哪里并不重要，因为 3 + (2 + 5) = 3 + 7，同样等于 10。这叫作加法的结合律，乘法也有类似的定律。同样，2 × 3 = 3 × 2，2 + 3 = 3 + 2；这就是著名的乘法与加法的交换律。皮科克还引入了分配律，*a*(*b* + *c*) = *ab* + *ac*。
 3. *模律*：对于普通的复数 *z* = *x* + *iy*，哈密顿已经证明，你可以通过对
     (*x* + *iy*)(*x* − *iy*) = *x*<sup>2</sup> + *y*<sup>2</sup>,
     取平方根来定义这个数的“模”（大小或“绝对值”），其中左端的第二个因子是第一个的“共轭”。（这一点可能早在欧拉时代就已为人所知。）而且还有这样的结论：*两个复数之积的模等于这两个模之积*——哈密顿称之为“模律”，今天的教科书用符号写作 |*zw*| = |*z*||*w*|。
@@ -175,7 +175,7 @@
     举一个简单的例子，要把向量 ***p*** 绕 *i* 轴旋转，你可以选取单位四元数 *U* = cos θ + *i* sin θ，这与我<a href="#fig-4-3">图 4.3</a> 中的复数相类比。（这就是四元数 *U* = (cosθ, sin θ, 0, 0)，因为在这种情况下，旋转轴的 *j* 与 *k*（即 *y* 与 *z*）分量为零。）然后，利用欧拉定理，你有 *U* = *e<sup>i</sup>***θ**。这种形式使乘法变得更容易——指数律把乘法变成加法——并且清楚地显示了它们与旋转的关系，正如我们在<a href="#fig-3-8">图 3.8</a> 中也看到的。
     现在构造一个新的向量，
     ***a*** = *U**p**U***<sup>−1</sup>** = *e*<sup>*i***θ**</sup>***p*** *e*<sup>**−***i***θ**</sup> = *e<sup>i</sup>*<sup>θ</sup>(*ix* + *jy* + *kz*)*e***−**<sup>*i***θ**</sup>.
-    哈密顿想出这个组合想必经过了一番试验，因为当你在阿尔冈平面上时，并不需要再乘一个 *U*<sup>−1</sup>（参见<a href="#fig-4-3">图 4.3</a>、3.8）。（顺便说一句，对于单位四元数，其逆就是复共轭，所以我本可以把 ***a*** = *U**p**U*<sup>*****</sup> 写成 ***a*** = *U**p**U*<sup>−1</sup>。）从几何上说，这个 *U*<sup>−1</sup> 因子是用来抵消一个多余的旋转的——它之所以出现，是因为旋转发生在四维超空间中，但这超出了我这里的讨论范围。在代数上，我们说的是矩阵*相似变换*的四元数类比。不过，你并不需要这些技术细节，就能完成由这套“机械装置”导出的简单代数运算：
+    哈密顿想出这个组合想必经过了一番试验，因为当你在阿尔冈平面上时，并不需要再乘一个 *U*<sup>−1</sup>（参见<a href="#fig-4-3">图 4.3</a>、3.8）。（顺便说一句，对于单位四元数，其逆就是复共轭，所以我本可以把 ***a*** = *U**p**U*<sup>*****</sup> 写成 ***a*** = *U**p**U*<sup>−1</sup>。）从几何上说，这个 *U*<sup>−1</sup> 因子是用来抵消一个多余的旋转的——它之所以出现，是因为旋转发生在4-D 超空间中，但这超出了我这里的讨论范围。在代数上，我们说的是矩阵*相似变换*的四元数类比。不过，你并不需要这些技术细节，就能完成由这套“机械装置”导出的简单代数运算：
     如果把 *k* 换成哈密顿的定义 *ij*，你就得到
     ***a*** = *e<sup>i</sup>*<sup>θ</sup>(*ix* + *jy* + *kz*)*e***−**<sup>*i*</sup><sup>θ</sup> = *e<sup>i</sup>*<sup>θ</sup>(*ix* + (*y* + *iz*)*j*)*e***−**<sup>*i*</sup><sup>θ</sup> = *e<sup>i</sup>*<sup>θ</sup>(*ix*)*e***−**<sup>*i*</sup><sup>θ</sup> + *e<sup>i</sup>*<sup>θ</sup>(*y* + *iz*)*je***−**<sup>*i*</sup><sup>θ</sup>.
     接下来是巧妙之处：记住 *e***−**<sup>*i*</sup><sup>θ</sup> = cos θ − *i* sin θ，最后一项中的 *je***−**<sup>*i*</sup><sup>θ</sup> 就变成
@@ -195,7 +195,7 @@
 <span class="origpage" title="英文原版第 362 页">362</span>
 
 26. *谱线*：如果原子吸收能量，它的电子就会跃迁到更高的能态；当它们回到原来更稳定的状态时，原子会发射一个光子，表现为一条有颜色的谱线。颜色对应于所发射光的波长，而波长又与跃迁的能阶大小和原子的构成有关。这就是为什么先驱女天文学家安妮·詹普·坎农自 1896 年起一直在哈佛学院天文台工作，不辞辛劳地分类恒星的光谱以确定其化学成分。她一直做到 1941 年，也就是她去世的那一年。
-27. 实际上，与斯特恩-格拉赫实验的联系是稍后才建立起来的。总之，乌伦贝克与古德斯米特给出的数值是 ±*h*/4π；符号取决于自旋轴是与磁场方向一致还是相反，而其大小是“归一化”普朗克常数 *h*/2π（记作 *ħ*，读作“h 拔”）的**一半**。这就是今天说电子自旋为 ½ 的原因。
+27. 实际上，与斯特恩-格拉赫实验的联系是稍后才建立起来的。总之，乌伦贝克与古德斯米特给出的数值是 ±*h*/4π；符号取决于自旋轴是与磁场方向一致还是相反，而其大小是“归一化”普朗克常数 *h*/2π（记作 *ħ*，读作 *h-bar*）的**一半**。这就是今天说电子自旋为 ½ 的原因。
 28. *埃伦费斯特、洛伦兹*：古德斯米特在 1971 年 4 月为荷兰物理学会金禧纪念宣读的一篇饶有趣味的论文中讲述了电子自旋的发现过程；<https://www.lorentz.leidenuniv.nl/history/spin/goudsmit.html>。
 29. *泡利矩阵与四元数*：泡利矩阵与四元数之间的关系还表明，你可以拥有一个由（实际上是矩阵的）向量构成的“向量空间”。要紧的是向量的规则：如果某个东西表现得像向量，那就可以把它当作向量来对待。*泡利论四元数*：W. Pauli, *General Principles of Quantum Mechanics*, Springer-Verlag, Berlin/Heidelberg, 115；他指出，*i* 乘以该矩阵后遵循单位四元数的乘法规则。*狄拉克*：P. A. M. Dirac, "The Quantum Theory of the Electron," *Proceedings of the Royal Society of London*, series A, 117, 778 (1928 年 2 月 1 日): 610–24；以及 Paul A. M. Dirac, "Theory of Electrons and Positrons," 1933 年诺贝尔奖演讲，<https://www.nobelprize.org/uploads/2018/06/dirac-lecture.pdf>。
 30. *四元数与自旋旋转*：狄拉克的新理论表明，物质的所有构件——电子、质子和中子——都含有 ½ 的自旋；也就是说，它们是 ½ 的奇数倍，这类粒子被称为费米子。（光子及其他所谓的玻色子则具有整数自旋。）
@@ -276,7 +276,7 @@
 17. *汤姆森与法拉第论场*：Ernan McMullin, "The Origins of the Field Concept in Physics," *Physics in Perspective* 4 (2002): 13–39（尤见 14）。这篇论文详细概述了场的概念及其演化，直至麦克斯韦给出第一个成熟的场论。
 18. *马歇尔学院的教授职位*：Forfar 与 Pritchard（"Remarkable Story," 3–4）指出，学院的记录已不存在，但据信泰特是麦克斯韦所得那个职位的候选人之一——后来阿伯丁大学的 John S. Reid 在 "James Clerk Maxwell's Scottish Chair," *Philosophical Transactions of the Royal Society A* (2008), 366, 1661–84, DOI:10.1098/rsta.2007.2177 中称泰特是候选人之一。倘若如此，正如 Forfar 与 Pritchard 所指出的，麦克斯韦与泰特的通信表明二人之间并无芥蒂——无论是在 1856 年，还是在 1860 年（那一年泰特在爱丁堡的职位竞争中胜过了麦克斯韦）。*凯莱的申请*：Crilly, "Arthur Cayley: The Road Not Taken," 52。
 19. *麦克斯韦解释自己的语言选择*：他在 1865 年的论文开头有所暗示（J. Clerk Maxwell, "A Dynamical Theory of the Electromagnetic Field," *Philosophical Transactions of the Royal Society London* 155 [1865]: 459–512），并在他的 *Treatise on Electricity and Magnetism*, 1:98–99 (art. 95) 以及第 2 卷（第 3 版）176–77 (art. 529) 中作了充分解释。他说，普通积分以及在有限空间上的线积分与面积分适合超距作用的进路，而偏微分方程以及遍及整个空间的（体积）积分则是场的自然语言。
-20. *麦克斯韦对电流的定义及其与通量的关系*：他列出了两类电流：一类是导体（比如一圈导线）中的常规电流——电流就是电流密度的通量；另一类是电容器中的有效电流，他称之为“位移电流”，它与电容器极板间电通量的变化成正比。
+20. *麦克斯韦对电流的定义及其与通量的关系*：他列出了两类电流：一类是导体（比如一圈导线）中的常规电流——电流就是电流密度的通量；另一类是电容器中的有效电流，他称之为“位移电流（displacement current）”，它与电容器极板间电通量的变化成正比。
 21. *把麦克斯韦场方程中的积分化为导数*：“积分学第一基本定理”把积分与导数联系起来：
     $\int _{a}^{b}f\left(x\right)dx=F\left(b\right)-F\left(a\right)$，其中 *F* (*x*) 是 *f* (*x*) 的反导数。
     换句话说，$f\left(x\right)=\frac{dF\left(x\right)}{dx}$，前提是相关函数可积／可微！这意味着你可以通过积分从 *f*(*x*) 走到 *F*(*x*)，或通过微分从 *F*(*x*) 走到 *f*(*x*)。*斯托克斯定理*就是这一思想的推广：你可以从（单重）线积分走到（二重）面积分，反之亦然。类似地，你也可以通过如今（在向量之后）称为“散度定理”的东西，从面积分走到体积（三重）积分并再走回来。例如，麦克斯韦就是这样推出静电与静磁的高斯定律的微分形式的（见他的 *Treatise on Electricity and Magnetism*, 1:68, 79, 98–99）：
@@ -396,12 +396,12 @@
 25. Heaviside, “Vectors versus Quaternions,” *Nature*（April 6, 1893），转引自 Crowe, *History of Vectors*, 200。*水电*：Scott, “McAulay, Alexander”；Carol Raabus and Leon Compton, “The Engineering Feats of Tasmania’s Hydroelectric System,” ABC Radio, July 29, 2013。
 26. Gibbs, “Quaternions and the Algebra of Vectors,” *Nature* 47（March 16, 1893）: 463–64。
 ## 第 9 章
-1. *Grace Chisholm 谈凯莱*：I. Grattan-Guinness, “A Mathematical Union: William Henry and Grace Chisholm Young,” *Annals of Science* 29, no. 2（August 1972）: 117–18。
+1. *格蕾丝·奇泽姆·扬 谈凯莱*：I. Grattan-Guinness, “A Mathematical Union: William Henry and Grace Chisholm Young,” *Annals of Science* 29, no. 2（August 1972）: 117–18。
 2. *纽纳姆学院的历史*：<https://newn.cam.ac.uk/about/history/history-of-newnham/>。牛津大学直到 1920 年才最终允许女性取得正式学位，而剑桥大学更是到 1948 年才如此。
 3. 凯莱与泰特的通信见 Cargill Gilston Knott, *The Life and Scientific Work of P. G. Tait*（London: Cambridge University Press, 1911）, 154–96。
 4. 在本书写作之时，这些机器作出的预测中有许多仍需在实验室里验证，但即便如此，它们仍能为基因组学研究指明方向。
 5. *判别式在平移下的不变性*：二次方程 *ax*<sup>2</sup> + *bx* + *c* = 0 的解为 $x=\left[-b\pm\sqrt{b^{2}-4ac}\right]/2a$。若把 *x* 变换为 *x′* = *x* + *h*，相应的二次方程就变成 *ax′*<sup>2</sup> + *bx′* + *c* = 0，其解为 $x'=\left[-b\pm\sqrt{b^{2}-4ac}\right]/2a$。两者的判别式相同，都是 *b*<sup>2</sup> − 4*ac*，但解并不相同：对平移后的方程我们有 $x'=x+h=\left[-b\pm\sqrt{b^{2}-4ac}\right]/2a$，这意味着 $x=\left[-b-2ah\pm\sqrt{b^{2}-4ac}\right]/2a$；而这并不等于原来的解 $x=\left[-b\pm\sqrt{b^{2}-4ac}\right]/2a$。
-6. *凯莱与泰特的引语*：Michael J. Crowe, *A History of Vector Analysis*（Notre Dame, IN: University of Notre Dame Press, 1967）, 212, 214。*Grace Chisholm 谈凯莱*：Grattan-Guinness, “A Mathematical Union,” 117。
+6. *凯莱与泰特的引语*：Michael J. Crowe, *A History of Vector Analysis*（Notre Dame, IN: University of Notre Dame Press, 1967）, 212, 214。*格蕾丝·奇泽姆·扬 谈凯莱*：Grattan-Guinness, “A Mathematical Union,” 117。
 7. Crowe, *History of Vectors*, 214。
 <span class="origpage" title="英文原版第 379 页">379</span>
 
@@ -416,7 +416,7 @@
 
 13. H. Poincaré, “Sur la dynamique de l’électron,” *Rendiconti del Circolo Matematica di Palermo* 21 (1906): 18–76。他此前已于 1905 年 6 月 5 日向法国科学院提交过此文的初步“Note”，并在几年前就相关的想法写过文章。爱因斯坦 1905 年论文（原载 *Annalen der Physik*）的英译本见：A. Einstein, “On the Electrodynamics of Moving Bodies,” in H. A. Lorentz et al., *The Principle of Relativity*（New York: Dover, 1952）, 37–65。
 14. 早在 1910 年，一直在研究洛伦兹群几何（该群在爱因斯坦狭义理论中居于基础地位）的费利克斯·克莱因（Felix Klein）就声称，人们“如果真想的话，完全可以用‘相对于一个变换群的相对性’这一术语来取代‘关于一个变换群的不变量理论’”（转引自 Yvette Kosmann-Schwarzbach [translated by Bertram E. Schwarzbach], *The Noether Theorems: Invariance and Conservation Laws in the Twentieth Century* [New York: Springer, 2011], 70）。2022 年，Martin Rees（在 *If Science Is to Save Us* [Cambridge: Polity, 2022], 93）提出，用“不变性理论”而非“相对性”来命名，本可以避免“与人类语境中相对主义的有误导性的类比”。
-15. *Grace Chisholm 与高维*：她的这段回忆转载于 Grattan-Guinness, “A Mathematical Union,” 128–29。
+15. *格蕾丝·奇泽姆·扬 与高维*：她的这段回忆转载于 Grattan-Guinness, “A Mathematical Union,” 128–29。
 16. 关于这些四维探索及其背景（包括布尔一家，以及超正方形类比）的精彩叙述，见 Nicholas Mee, *Celestial Tapestry: The Warp and Weft of Art and Mathematics*（Oxford: Oxford University Press, 2020）。
 17. 关于（双）四元数在狭义相对论中的现代分析，见 Joachim Lambek, “In Praise of Quaternions,” *Comptes rendus mathématiques（Mathematical Reports）*, Academy of Sciences, Canada, 35, no. 4（2013）: 121–36；<https://www.math.mcgill.ca/barr/lambek/pdffiles/Quater2013.pdf>。哈密顿本人讨论过双四元数（其系数为复数）。
 18. *“懒狗”*：转引自 Michael White and John Gribbin, *Einstein: A Life in Science*（London: Simon and Schuster, 1993）, 39。*闵可夫斯基论四元数*：Scott Walter, “Breaking in the 4-vectors: The Four-dimensional Movement in Gravitation, 1905–1910,” in *The Genesis of General Relativity*, ed. Jürgen Renn（Dordrecht: Springer, 2007）, 3:212。
@@ -577,7 +577,7 @@
 23. *爱因斯坦致埃伦费斯特*，document 173, in *Collected Papers of Albert Einstein*, vol. 8, ed. Robert Schulman, A, J. Knox, Michel Janssen, and Jósef Illy；English translation by Ann M. Hentschel（Princeton, NJ: Princeton University Press, 1998）；承蒙该出版社与爱因斯坦文献项目提供在线版本，<https://einsteinpapers.press.princeton.edu/vol8-trans/195>。爱因斯坦致贝索，转引自 Goodstein, *Einstein’s Italian Mathematicians*, 105–6。关于爱因斯坦的同事为何否定《纲要》（*Entwurf*），另见 Earman and Glymour, “Lost in the Tensors,” 264ff.。
 24. 转引自 Earman and Glymour, “Lost in the Tensors,” 260。
 25. 斯特恩转引自 Hanoch Gutfreund, “Otto Stern—with Einstein in Prague and in Zürich,” Springer Link, June 20, 2021, open access, <https://link.springer.com/chapter/10.1007/978-3-030-63963-1_6?error=cookies_not_supported&code=bb7fb68a-a41c-4c71-ace0-33a64d5f7756>。
-26. *米列娃的伤心信*：转引自 Roger Highfield and Paul Carter, *The Private Lives of Albert Einstein*（London: Faber and Faber, 1993）, 128。爱因斯坦对米列娃尖刻的要求，在 1914 年 7 月的信件中有令人痛心的罗列，例如 document 22, *Collected Papers of Albert Einstein*, vol. 8, <https://einsteinpapers.press.princeton.edu/vol8-trans/60>。
+26. *米列娃的伤心信*：转引自 Roger Highfield and Paul Carter, *The Private Lives of Albert Einstein*（London: Faber and Faber, 1993）, 128。1914 年 7 月的信件令人痛心地展露了爱因斯坦对米列娃提出的尖刻要求，例如 document 22, *Collected Papers of Albert Einstein*, vol. 8, <https://einsteinpapers.press.princeton.edu/vol8-trans/60>。
 27. *告文明世界书*：Constance Reid, *Hilbert*（Berlin: Springer-Verlag, 1970）, 137–38。
 28. 爱因斯坦致列维-奇维塔，document 60, *Collected Papers of Albert Einstein*, vol. 8, <https://einsteinpapers.press.princeton.edu/vol8-trans/99>。
 29. David E. Rowe, “Einstein Meets Hilbert: At the Crossroads of Physics and Mathematics,” *Physics in Perspective* 3 (2001): 379–424, esp. 393–96。
@@ -649,5 +649,5 @@
 3. 见 Bertha Swirles, “The Relativistic Interaction of Two Electrons in the Self-Consistent Field Method,” *Proceedings of the Royal Society A* 157, no. 892（December 2, 1936）: 680–96。
 <span class="origpage" title="英文原版第 403 页">403</span>
 
-4. *计算数学（尤其是数值线性代数 NLA）中的张量*：见，例如，Lek-Heng Lim, “Tensors in Computation,” *Acta Numerica* (2021): 555–764, DOI:10.1017/S09622 492921000076。
+4. *计算数学（尤其是数值线性代数 NLA）中的张量*：见，例如，Lek-Heng Lim, “Tensors in computations,” *Acta Numerica* (2021): 555–764, DOI:10.1017/S0962492921000076。
 5. 爱因斯坦致 Heinrich Zangger，document 152, *Collected Papers of Albert Einstein*, <https://einsteinpapers.press.princeton.edu/vol8-trans/179>。这封信也显示出爱因斯坦对前妻的怨恨，认为她似乎阻碍了他与儿子汉斯·阿尔伯特修复关系。

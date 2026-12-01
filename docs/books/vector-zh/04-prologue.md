@@ -6,7 +6,7 @@
 
 <span class="origpage" title="英文原版第 x 页">x</span>
 
-我要在这里讲述的故事，其核心是人类记录并理解周遭纷繁数据的方式是如何演化的。具体而言，我要探讨那些催生了“向量（vector）”与“张量（tensor）”这两个非凡概念的激动人心的数学变换，因为它们是现代科学——以及我们许多技术——的基础。它们是这样的语言：借助它们，我们得以揭开宇宙的秘密，宛如神明。
+我要在这里讲述的故事，其核心是人类记录并理解周遭纷繁数据的方式是如何演化的。具体而言，我要探讨那些催生了“向量（vector）”与“张量（tensor）”这两个非凡概念的激动人心的数学变革，因为它们是现代科学——以及我们许多技术——的基础。它们是这样的语言：借助它们，我们得以揭开宇宙的秘密，宛如神明。
 
 这种惊人力量的一个来源，在于向量和张量让我们能够以一种全新的、清晰的方式处理空间的维度；而这又使得发现新的自然定律、以及这些定律的新技术应用成为可能。任何时候，只要你要利用空间中的位置，就需要处理这些维度——比如转动机械臂，设计桥梁或风力涡轮机；比如计算电动机或发电机中电磁力的效应，预测电磁波、水波乃至引力波的路径；比如绘制卫星的轨迹，校准 GPS 之类的导航系统；或者，几乎任何你需要在空间或时空中加以分析的东西。
 
@@ -46,7 +46,7 @@
 
 ## 回到起点
 
-大约五千年前，生活在今天伊拉克一带的人们开始把信息记录下来：他们在黏土块或泥板上刻下楔形的符号。这些奇怪的符号被称为“楔形文字（cuneiform）”。能够记录并控制货物、土地这类有形之物的交换，其所带来的经济与行政权力，在当时一定显得不可思议。但此后又过了一千年——并且借助了手指、石子，以及后来的算盘和数表这类计算工具——*抽象的*数系统与算术规则才发展出来。
+大约五千年前，生活在今天伊拉克一带的人们开始把信息记录下来：他们在黏土圆片或泥板上刻下楔形的符号。这些奇怪的符号被称为“楔形文字（cuneiform）”。能够记录并控制货物、土地这类有形之物的交换，其所带来的经济与行政权力，在当时一定显得不可思议。但此后又过了一千年——并且借助了手指、石子，以及后来的算盘和数表这类计算工具——*抽象的*数系统与算术规则才发展出来。
 
 <span class="origpage" title="英文原版第 xiv 页">xiv</span>
 
@@ -175,8 +175,6 @@
 
 [^ch00n2]: 麦克斯韦并没有使用“向量场”这个术语，但他所创造的正是向量场（几年后，他在 1873 年的 *Treatise on Electricity and Magnetism* 中把这一点说得很清楚）；这意味着什么、它又如何影响了后来的物理学家，我将在后续各章中探讨。
 
-[^ch00n3]: *古代表格数学*：参见 Eleanor Robson, "Mathematical Cuneiform Tablets in the Ashmolean Museum, Oxford," *SCIAMVS* 5 (2004): 2–65；Duncan J. Melville, "Computation in Early Mesopotamia," in *Computations and Computing Devices in Mathematics Education before the Advent of Electronic Calculators*, ed. A. Volkov and V. Freiman (Switzerland: Springer Nature, 2018), 25–47。Melville 强调了解读这类古代文献及其预期用途时存在的困难；Robert Middeke-Conlin 则指出，关于部分美索不达米亚数学泥板的用途之争至今仍在继续，见 "The Mathematics of Canal Construction in the Kingdoms of Larsa and Babylon," *Water History* 12 (2020): 105–28。不过，Daniel Mansfield 2021 年的研究为其中的一些解读增添了重要的清晰度；见他的 "Plimpton 322: A Study of Rectangles," *Foundations of Science* 26 (2021): 977–1005。
-
 [^ch00n4]: 关于美索不达米亚的土地使用与测量，以及普林顿 322 号泥板所起的作用，我得益于 Mansfield 的 "Plimpton 322"。Mansfield 发现了 Si427 号泥板的毕达哥拉斯性质，他也为普林顿 322 号泥板提供了新见解，并给出了美索不达米亚乘法表的细节。不过，关于他对美索不达米亚三角学的论断，参见例如 Evelyn Lamb, "Don't Fall for Babylonian Trigonometry Hype," *Scientific American*（博客），2017 年 8 月 29 日。
 
 [^ch00n5]: *澳大利亚原住民天文学*：Duane Hamacher, "Stories from the Sky: Astronomy in Indigenous Knowledge," *The Conversation*, 2014 年 12 月 1 日；Ray P. Norris, Cilla Norris, Duane W. Hamacher, and Reg Abrahams, "Wurdi Youang: An Australian Aboriginal Stone Arrangement with Possible Solar Indications," *Rock Art Research* 30, no. 1 (2013): 55–65。
@@ -191,3 +189,5 @@
 [^ch00n9]: *疯帽匠戏仿猜想*指的是哈密顿某种新型乘法的一个后果（即不可交换性，我们将在第 1 章和第 4 章看到）；这一猜想由维多利亚文学研究专家 Melanie Bayley 提出，见 "Alice's Adventures in Algebra: Wonderland Solved," *New Scientist*, 2009 年 12 月 16 日。Michael Brooks 在他的 *The Art of More* (Melbourne: Scribe, 2021), 194–96 中与 Bayley 一起继续讲了这个故事。
     Brooks 和 Bayley 把道奇森描绘成一个保守、平庸的数学家（另见例如 Michael Deakin, "Lewis Carroll—Mathematician?," *Function* 18, no. 1 [1994 年 2 月]: 10–18）——一个不可能理解哈密顿工作的人。这很可能是事实。然而，道奇森／卡罗尔今日的数学声望，并不建立在他生前发表的工作上，而是建立在后世发现的晚期手稿上：关于投票方法，以及关于符号逻辑（在其中他用荒诞命题和符号代数来教授逻辑规则）；参见 Francine Abeles, "Logic and Lewis Carroll," *Nature* 527 (2015 年 11 月 19 日): 302–4；Amirouche Moktefi, "Why Make Things Simple When You Can Make Them Complicated? An Appreciation of Lewis Carroll's Symbolic Logic," *Logica Universalis* 15 (2021): 359–79；想领略一下卡罗尔的逻辑谜题，可参见夏威夷大学网站 <http://math.hawaii.edu/~hile/math100/logice.htm>。
     不过要注意，在卡罗尔的 *Symbolic Logic* (New York: Dover, 1958；原版出版于 1897 年，即《爱丽丝》问世三十年后) 中，他建立了一套**可交换**的符号逻辑代数（例如第 35、70 页）：卡罗尔的等式关乎逻辑而非代数，但耐人寻味的是，他选择强调“交换性”——或许他确实对哈密顿的不可交换乘法有所不满。又或许，他只是想把自己那些符号化的逻辑命题与向量积区分开来。
+
+[^ch00n3]: *古代表格数学*：参见 Eleanor Robson, "Mathematical Cuneiform Tablets in the Ashmolean Museum, Oxford," *SCIAMVS* 5 (2004): 2–65；Duncan J. Melville, "Computation in Early Mesopotamia," in *Computations and Computing Devices in Mathematics Education before the Advent of Electronic Calculators*, ed. A. Volkov and V. Freiman (Switzerland: Springer Nature, 2018), 25–47。Melville 强调了解读这类古代文献及其预期用途时存在的困难；Robert Middeke-Conlin 则指出，关于部分美索不达米亚数学泥板的用途之争至今仍在继续，见 "The Mathematics of Canal Construction in the Kingdoms of Larsa and Babylon," *Water History* 12 (2020): 105–28。不过，Daniel Mansfield 2021 年的研究使其中一些解读更加明晰；见他的 "Plimpton 322: A Study of Rectangles," *Foundations of Science* 26 (2021): 977–1005。
