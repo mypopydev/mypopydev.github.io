@@ -46,7 +46,7 @@
 
 <img src="../../../assets/images/vector/fig1_1.jpg" style="width:50%">
 
-图 1.1　<a href="#fig-1-1">图 1.1</a>　证明毕达哥拉斯定理。所需的直角三角形复制四份，拼成大正方形的四个角。三角形的斜边为 *c*，因此你从大正方形（其边长为 *a* + *b*）的面积中减去四个三角形的总面积（即 4 倍的 $\frac{ab}{2}$），就得到阴影正方形的面积 *c*<sup>2</sup>：$c^{2}=\left(a+b\right)^{2}-\frac{4ab}{2}=a^{2}+b^{2}$
+图 1.1　证明毕达哥拉斯定理。所需的直角三角形复制四份，拼成大正方形的四个角。三角形的斜边为 *c*，因此你从大正方形（其边长为 *a* + *b*）的面积中减去四个三角形的总面积（即 4 倍的 $\frac{ab}{2}$），就得到阴影正方形的面积 *c*<sup>2</sup>：$c^{2}=\left(a+b\right)^{2}-\frac{4ab}{2}=a^{2}+b^{2}$
 {: .figcap }
 
 </figure>
@@ -107,7 +107,7 @@
 
 <img src="../../../assets/images/vector/fig1_2.jpg" style="width:50%">
 
-图 1.2　<a href="#fig-1-2">图 1.2</a>　用现代代数符号表示，这道古代题目就是方程 *x*<sup>2</sup> + 20*x* = 21 的文字形式。与它古代的几何对应物一样，配方的代数算法需要记住这样一步：在两边同时加上“（*x* 的系数的一半）的平方”，于是方程变成 (*x* + 10)<sup>2</sup> = 121。这样，所求的原正方形边长就是 $x=\sqrt{121}-10=1$。
+图 1.2　用现代代数符号表示，这道古代题目就是方程 *x*<sup>2</sup> + 20*x* = 21 的文字形式。与它古代的几何对应物一样，配方的代数算法需要记住这样一步：在两边同时加上“（*x* 的系数的一半）的平方”，于是方程变成 (*x* + 10)<sup>2</sup> = 121。这样，所求的原正方形边长就是 $x=\sqrt{121}-10=1$。
 {: .figcap }
 
 </figure>
@@ -218,7 +218,7 @@ $$(x-l)(x-m)(x-n)=0.$$
 
 [^ch01n19]: 类似地，二次方程有两个解，四次方程有四个解，以此类推。德国数学家 Peter Roth 大约在同一时期（在他 1608 年的 *Arithmetica Philosphica* 中）提出了这种次数与解的个数之间的联系，但他既没有用符号书写方程，也没有探讨复根。由哈里奥特的“因式”构造所暗示的“代数基本定理”的严格证明，要到两百年后才出现——哈里奥特本人并未宣称那么多。他用因式和符号求得复数解的一个例子，见例如 British Library Manuscript 6783, fols. 157, 156。
 
-[^ch01n20]: 仿照欧拉的做法（或第 3 章的<a href="#fig-3-4">图 3.4</a>、<a href="#fig-3-6">图 3.6</a> 及相关讨论），你可以把复数 *a* + *ib* 写成 *r*(cos θ + *i* sin θ) = *re<sup>i</sup>*<sup>θ</sup>，其中 $r=\sqrt{\left(a^{2}+b^{2}\right)}$，θ 则由反余弦和反正弦相应地确定。由棣莫弗定理（或干脆由指数律），这个数的立方根是 $\sqrt[3]{\left(re^{i\theta}\right)}=r^{1/3}e\frac{i\left(\theta+2k\pi\right)}{3}$，其中 *k* = 0, 1, 2 给出三个不同的根。把它应用于 $\sqrt[3]{\left(2+11i\right)}+\sqrt[3]{\left(2-11i\right)}=r^{1/3}e\frac{i\left(\theta+2k\pi\right)}{3}+r^{1/3}e\frac{i\left(-\theta-2k\pi\right)}{3}=2r^{1/3}\cos\frac{\left(\theta+2k\pi\right)}{3}$，你就得到卡尔达诺方程的三个解 $x=4,-2+\sqrt{3},-2-\sqrt{3}$。过程略显烦琐，但所有步骤只用到高中高年级或大学一年级的数学。
+[^ch01n20]: 仿照欧拉的做法（或第 3 章的<a href="../07-ch03-ideas-for-vectors/#fig-3-4">图 3.4</a>、<a href="../07-ch03-ideas-for-vectors/#fig-3-6">图 3.6</a> 及相关讨论），你可以把复数 *a* + *ib* 写成 *r*(cos θ + *i* sin θ) = *re<sup>i</sup>*<sup>θ</sup>，其中 $r=\sqrt{\left(a^{2}+b^{2}\right)}$，θ 则由反余弦和反正弦相应地确定。由棣莫弗定理（或干脆由指数律），这个数的立方根是 $\sqrt[3]{\left(re^{i\theta}\right)}=r^{1/3}e\frac{i\left(\theta+2k\pi\right)}{3}$，其中 *k* = 0, 1, 2 给出三个不同的根。把它应用于 $\sqrt[3]{\left(2+11i\right)}+\sqrt[3]{\left(2-11i\right)}=r^{1/3}e\frac{i\left(\theta+2k\pi\right)}{3}+r^{1/3}e\frac{i\left(-\theta-2k\pi\right)}{3}=2r^{1/3}\cos\frac{\left(\theta+2k\pi\right)}{3}$，你就得到卡尔达诺方程的三个解 $x=4,-2+\sqrt{3},-2-\sqrt{3}$。过程略显烦琐，但所有步骤只用到高中高年级或大学一年级的数学。
 
 [^ch01n21]: *哈里奥特的引文*：British Library Additional Manuscript 6783 fol. 186。另见 Jacqueline Stedall, "Notes Made by Thomas Harriot on the Treatises of François Viète," *Archive for Exact Sciences* 62, no. 2 (2008 年 3 月): 179–200。
 

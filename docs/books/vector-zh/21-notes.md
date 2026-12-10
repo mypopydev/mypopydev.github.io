@@ -11,7 +11,7 @@
 5. *澳大利亚原住民天文学*：Duane Hamacher, "Stories from the Sky: Astronomy in Indigenous Knowledge," *The Conversation*, 2014 年 12 月 1 日；Ray P. Norris, Cilla Norris, Duane W. Hamacher, and Reg Abrahams, "Wurdi Youang: An Australian Aboriginal Stone Arrangement with Possible Solar Indications," *Rock Art Research* 30, no. 1 (2013): 55–65。
 6. 托勒密那些辉煌、但如今大多已散佚的资料来源中，有克尼多斯的欧多克索斯（Eudoxus of Cnidus）——他或许是开启天文学几何建模进程的第一人，并且开创了我们将在第 2 章遇到的、原始微积分的穷竭法；昔兰尼的埃拉托斯特尼（Eratosthenes of Cyrene）——他显然使用了一种基本的经纬度，并且在仅靠一根影子杆和几根简单量杆的条件下，异常准确地推算出了地球的大小；尼西亚的喜帕恰斯（Hipparchus of Nicaea）——他似乎是第一个系统地用 360° 圆来精确几何表示行星运动的人，其数学与天文学造诣之高，使他发现了二分点岁差；还有佩尔加的阿波罗尼奥斯——他在对圆锥曲线的数学分析中使用了一种事后建立的坐标系，托勒密的行星运动本轮与偏心圆模型正是直接建立在他的基础之上。
 7. 例如，假设你正以 35 mph 的速度朝**东北**方向行进，你的向量会指向与坐标轴成 45° 的方向，但它的分量必须满足：用毕达哥拉斯定理把它们合起来时，模仍是 35。所以，这个向量就是 $\left(\frac{35}{\sqrt{2}},\frac{35}{\sqrt{2}}\right)$。
-    向量 $\left(\frac{35}{\sqrt{2}},\frac{35}{\sqrt{2}}\right)$ 由<a href="#fig-0-2">图 0.2</a> 得出，依据是：在求分量时需要用到 $\sin 45^{\circ}=\cos 45^{\circ}=\frac{1}{\sqrt{2}}$；如果你对三角学有些生疏，可以预先看一眼<a href="#fig-3-4">图 3.4</a>，就会明白为什么垂直分量和水平分量需要 sin 45° 与 cos 45°。然后，用毕达哥拉斯定理，有 $\left(\frac{35}{\sqrt{2}}\right)^{2}+\left(\frac{35}{\sqrt{2}}\right)^{2}=35^{2}$，于是向量是 $\left(\frac{35}{\sqrt{2}},\frac{35}{\sqrt{2}}\right)$，模为 35。
+    向量 $\left(\frac{35}{\sqrt{2}},\frac{35}{\sqrt{2}}\right)$ 由<a href="../04-prologue/#fig-0-2">图 0.2</a> 得出，依据是：在求分量时需要用到 $\sin 45^{\circ}=\cos 45^{\circ}=\frac{1}{\sqrt{2}}$；如果你对三角学有些生疏，可以预先看一眼<a href="../07-ch03-ideas-for-vectors/#fig-3-4">图 3.4</a>，就会明白为什么垂直分量和水平分量需要 sin 45° 与 cos 45°。然后，用毕达哥拉斯定理，有 $\left(\frac{35}{\sqrt{2}}\right)^{2}+\left(\frac{35}{\sqrt{2}}\right)^{2}=35^{2}$，于是向量是 $\left(\frac{35}{\sqrt{2}},\frac{35}{\sqrt{2}}\right)$，模为 35。
 <span class="origpage" title="英文原版第 345 页">345</span>
 
 8. 四维速度的各分量是仿照普通速度来定义的，即（时空）坐标对（固有）时间的导数。固有时就是可以直接测量的“时钟时间”，也就是相对于观察者静止的那只时钟所记录的时间。
@@ -48,7 +48,7 @@
 19. 类似地，二次方程有两个解，四次方程有四个解，以此类推。德国数学家 Peter Roth 大约在同一时期（在他 1608 年的 *Arithmetica Philosphica* 中）提出了这种次数与解的个数之间的联系，但他既没有用符号书写方程，也没有探讨复根。由哈里奥特的“因式”构造所暗示的“代数基本定理”的严格证明，要到两百年后才出现——哈里奥特本人并未宣称那么多。他用因式和符号求得复数解的一个例子，见例如 British Library Manuscript 6783, fols. 157, 156。
 <span class="origpage" title="英文原版第 349 页">349</span>
 
-20. 仿照欧拉的做法（或第 3 章的<a href="#fig-3-4">图 3.4</a>、<a href="#fig-3-6">图 3.6</a> 及相关讨论），你可以把复数 *a* + *ib* 写成 *r*(cos θ + *i* sin θ) = *re<sup>i</sup>*<sup>θ</sup>，其中 $r=\sqrt{\left(a^{2}+b^{2}\right)}$，θ 则由反余弦和反正弦相应地确定。由棣莫弗定理（或干脆由指数律），这个数的立方根是 $\sqrt[3]{\left(re^{i\theta}\right)}=r^{1/3}e\frac{i\left(\theta+2k\pi\right)}{3}$，其中 *k* = 0, 1, 2 给出三个不同的根。把它应用于 $\sqrt[3]{\left(2+11i\right)}+\sqrt[3]{\left(2-11i\right)}=r^{1/3}e\frac{i\left(\theta+2k\pi\right)}{3}+r^{1/3}e\frac{i\left(-\theta-2k\pi\right)}{3}=2r^{1/3}\cos\frac{\left(\theta+2k\pi\right)}{3}$，你就得到卡尔达诺方程的三个解 $x=4,-2+\sqrt{3},-2-\sqrt{3}$。过程略显烦琐，但所有步骤只用到高中高年级或大学一年级的数学。
+20. 仿照欧拉的做法（或第 3 章的<a href="../07-ch03-ideas-for-vectors/#fig-3-4">图 3.4</a>、<a href="../07-ch03-ideas-for-vectors/#fig-3-6">图 3.6</a> 及相关讨论），你可以把复数 *a* + *ib* 写成 *r*(cos θ + *i* sin θ) = *re<sup>i</sup>*<sup>θ</sup>，其中 $r=\sqrt{\left(a^{2}+b^{2}\right)}$，θ 则由反余弦和反正弦相应地确定。由棣莫弗定理（或干脆由指数律），这个数的立方根是 $\sqrt[3]{\left(re^{i\theta}\right)}=r^{1/3}e\frac{i\left(\theta+2k\pi\right)}{3}$，其中 *k* = 0, 1, 2 给出三个不同的根。把它应用于 $\sqrt[3]{\left(2+11i\right)}+\sqrt[3]{\left(2-11i\right)}=r^{1/3}e\frac{i\left(\theta+2k\pi\right)}{3}+r^{1/3}e\frac{i\left(-\theta-2k\pi\right)}{3}=2r^{1/3}\cos\frac{\left(\theta+2k\pi\right)}{3}$，你就得到卡尔达诺方程的三个解 $x=4,-2+\sqrt{3},-2-\sqrt{3}$。过程略显烦琐，但所有步骤只用到高中高年级或大学一年级的数学。
 21. *哈里奥特的引文*：British Library Additional Manuscript 6783 fol. 186。另见 Jacqueline Stedall, "Notes Made by Thomas Harriot on the Treatises of François Viète," *Archive for Exact Sciences* 62, no. 2 (2008 年 3 月): 179–200。
 22. *Seltman 的引文*见她的 "Harriot's Algebra," in *Thomas Harriot*, vol. 1, *An Elizabethan Man of Science*, ed. Robert Fox (Aldershot: Ashgate, 2000), 184，着重标记为我所加。关于哈里奥特对复数解和负数解的使用，Seltman 精辟地分析了哈里奥特的手稿优于其身后出版的 *Artis Analyticae Praxis* 之处——后者由他那几位才具不及的朋友依据他们从他手稿中所理解的内容拼凑而成，其中包括他们对哈里奥特使用虚数和负数的排斥。
 ## 第 2 章
@@ -85,7 +85,7 @@
 5. Joseph Jarrett——在 "Algebra and the Art of War: Marlowe's Military Mathematics in Marlowe's 'Tamburlaine I and II,'" *Cahiers Élizabéthain* 95, no. 1 (2018): 19–39 中——提出，马洛之所以能在小小的舞台上表现宏大的战争场面，是因为他运用了某种紧凑的表示法，类似于哈里奥特所开创的代数符号。Jarrett 也让我注意到了阿尔特多费尔的战争画。
 6. 伽利略和哈里奥特对下落运动与水平抛射的理解是正确的，但他们把抛射体的斜向运动当作单一的一种减速运动来处理，而不是用相互独立的分量来处理：Matthias Schemmel, "Thomas Harriot as an English Galileo: The Force of Shared Knowledge in Early Modern Mechanics," in *Thomas Harriot*, vol. 2, *Mathematics, Exploration and Natural Philosophy in Early Modern England*, ed. Robert Fox (Farnham, Surrey: Ashgate, 2012), 89–111，尤见 95, 97。
 7. *伽利略、斯蒂文、笛卡尔与平行四边形法则*：Miller, "Parallelogram Rule," 166, 167, 170, 183, 186。
-8. *哈里奥特的计算（<a href="#fig-3-3">图 3.3</a>）*：在每幅图中，左侧的实心圆 *a* 和 *A* 表示两个球的起点。它们在中间相撞，并反弹到虚线圆所示的位置。图下方的计算考虑了两个球的速度和质量：哈里奥特考察的是在给定时间间隔 *x* 内发生的事情，因此速度是用两球之间连线的方向和长度来表达的，这与我们今天用向量的做法类似。
+8. *哈里奥特的计算（<a href="../07-ch03-ideas-for-vectors/#fig-3-3">图 3.3</a>）*：在每幅图中，左侧的实心圆 *a* 和 *A* 表示两个球的起点。它们在中间相撞，并反弹到虚线圆所示的位置。图下方的计算考虑了两个球的速度和质量：哈里奥特考察的是在给定时间间隔 *x* 内发生的事情，因此速度是用两球之间连线的方向和长度来表达的，这与我们今天用向量的做法类似。
     哈里奥特仔细地解释了他对平行四边形法则的运用。例如，他说，如果没有发生碰撞，那么在第二个时间间隔 *x* 内，球 *a* 本会以同样的速度沿同一条直线 *ab* 继续运动——可见他已经直觉到了运动第一定律。不过，在发生碰撞时，这一运动被“平移”到了平行线 *fc* 上——他强调，这不是物理上的平移，而是为了“合成表观运动”。第二个球同理，运动 *AB* 被平移到了 *FC*。
     点 *f* 和 *F* 是由每个球在碰撞前后的运动合成得到的。例如，对于第一个球，*bf* 等于（我们会称之为）两个向量之和：（负的）小球初始运动的垂直分量 *bd*——也就是它仿佛只是从一个等质量的静止球上弹回时的运动——加上由大球的动量（按我们的说法）所传递的额外运动的垂直分量 *df*(=*gb*)。
     用动量守恒和动能守恒来做会更容易，但这些概念在哈里奥特的时代还没有。不过，他的图的对称性表明，他假定了“冲力”的守恒；而图下方的计算——其中他的 $\bar{b},\bar{B}$ 表示两个球的速度，*b, B* 表示它们的质量——本质上与我们的动量守恒计算相同。请注意
@@ -95,15 +95,12 @@
 
 <img src="../../../assets/images/vector/p382.jpg" style="width:80%">
 
-图 0.1　
-{: .figcap }
-
 </figure>
     是他对 $\left(\bar{b}+\bar{B}\right)\left(b+B\right)/B$ 的记法。（他在这一项上犯了一个小错误。）
     *哈里奥特的小错误*（以及对他论文的分析）：Johannes Lohne, "Essays on Thomas Harriot," *Archive for History of Exact Sciences* 20, nos. 3/4 (1979): 189–312，以及 Jon V. Pepper, "Harriot's Manuscript on the Theory of Impacts," *Annals of Science* 33, no. 2 (1976): 131–51, DOI: 10.1080/00033797600200191。
 9. *“仿佛”*是哈里奥特的原话，正如在 Miller, "Parallelogram Rule," 158 这样的现代记述中一样。哈里奥特的论文首次发表于 1970 年代：拉丁文原稿的英译见 Lohne, "Essays on Thomas Harriot"。
 10. *沃利斯与哈里奥特*：Jacqueline Stedall, "Rob'd of Glories: The Posthumous Misfortunes of Thomas Harriot and His Algebra," *Archive for History of Exact Sciences* 54, no. 6 (2000 年 6 月): 483。*沃利斯与费马*：Miller, "Parallelogram Rule," 171–72, 186–87。
-11. 沃利斯试图找到一种思考形如 *x*<sup>2</sup> + 2*bx* + *c*<sup>2</sup> = 0 的二次方程复数解的方法——如果你还记得通过配方推出的求根公式，你就知道 $x=-b\pm\sqrt{\left(b^{2}-c^{2}\right)}$。当 *b* ≥ *c* 时，沃利斯找到了把两个解表示为实数直线上点的办法——于是他试着对 *b* < *c* 时得到的复数解做类似的处理。他通过考察 $x=-b\pm\sqrt{\left(c^{2}-b^{2}\right)}$ 来避免直接处理 *i*；而且他用的是三角形的烦琐作图来表示他的解，而不是像我们今天这样把它们表示为复平面上的点。John Stillwell 在<a href="#fig-13-3">图 13.3</a> 中展示了沃利斯的尝试及其缺陷，见 *Mathematics and Its History* (New York: Springer-Verlag, 1989)。
+11. 沃利斯试图找到一种思考形如 *x*<sup>2</sup> + 2*bx* + *c*<sup>2</sup> = 0 的二次方程复数解的方法——如果你还记得通过配方推出的求根公式，你就知道 $x=-b\pm\sqrt{\left(b^{2}-c^{2}\right)}$。当 *b* ≥ *c* 时，沃利斯找到了把两个解表示为实数直线上点的办法——于是他试着对 *b* < *c* 时得到的复数解做类似的处理。他通过考察 $x=-b\pm\sqrt{\left(c^{2}-b^{2}\right)}$ 来避免直接处理 *i*；而且他用的是三角形的烦琐作图来表示他的解，而不是像我们今天这样把它们表示为复平面上的点。John Stillwell 在图 13.3 中展示了沃利斯的尝试及其缺陷，见 *Mathematics and Its History* (New York: Springer-Verlag, 1989)。
 12. 欧拉对 *e* 的定义的现代版本是 $\lim_{x\to\infty}\left(1+\frac{1}{n}\right)^{n}$。这一思想最早出现在雅各布（或雅克）·伯努利（约翰／让的哥哥）对复利的研究中；更早，虽然是隐含地，出现在约翰·纳皮尔的对数以及哈里奥特未发表的关于连续复利和渐长纬度的计算中。但正是欧拉认识到这个数的威力，并使之得到了应有的关注。他还把它写成泰勒级数，这正是计算 *e* 的十进制近似值的方法，比如你计算器上显示的那个（我的是 2.718281828）。
 <span class="origpage" title="英文原版第 355 页">355</span>
 
@@ -172,10 +169,10 @@
 22. *对人工智能、社交媒体与搜索算法的批评*：参见例如 Cathy O'Neill, *Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy* (New York: Crown Publishing, 2017)；Safiyah Umoja Noble, *Algorithms of Oppression* (New York: NYU Press, 2018)；Shoshana Zuboff, *The Age of Surveillance Capitalism: The Fight for a Human Future at the New Frontier of Power* (London: Profile Books, 2019)；以及其他许多著作。
 23. 萨拉·弗莱纳里的算法未能通过安全性检验（参见她的 *In Code* [London: Profile Books, 2001]），但研究者仍然相信，不可交换乘法会被证明是一种有价值的密码学工具。
 24. *四元数旋转*：哈密顿在他的 *Lectures on Quaternions*, 269 (art. 282) 中简要勾勒了如下方法：
-    举一个简单的例子，要把向量 ***p*** 绕 *i* 轴旋转，你可以选取单位四元数 *U* = cos θ + *i* sin θ，这与我<a href="#fig-4-3">图 4.3</a> 中的复数相类比。（这就是四元数 *U* = (cosθ, sin θ, 0, 0)，因为在这种情况下，旋转轴的 *j* 与 *k*（即 *y* 与 *z*）分量为零。）然后，利用欧拉定理，你有 *U* = *e<sup>i</sup>***θ**。这种形式使乘法变得更容易——指数律把乘法变成加法——并且清楚地显示了它们与旋转的关系，正如我们在<a href="#fig-3-8">图 3.8</a> 中也看到的。
+    举一个简单的例子，要把向量 ***p*** 绕 *i* 轴旋转，你可以选取单位四元数 *U* = cos θ + *i* sin θ，这与我<a href="../08-ch04-space-and-storage/#fig-4-4">图 4.3</a> 中的复数相类比。（这就是四元数 *U* = (cosθ, sin θ, 0, 0)，因为在这种情况下，旋转轴的 *j* 与 *k*（即 *y* 与 *z*）分量为零。）然后，利用欧拉定理，你有 *U* = *e<sup>i</sup>***θ**。这种形式使乘法变得更容易——指数律把乘法变成加法——并且清楚地显示了它们与旋转的关系，正如我们在<a href="../07-ch03-ideas-for-vectors/#fig-3-8">图 3.8</a> 中也看到的。
     现在构造一个新的向量，
     ***a*** = *U**p**U***<sup>−1</sup>** = *e*<sup>*i***θ**</sup>***p*** *e*<sup>**−***i***θ**</sup> = *e<sup>i</sup>*<sup>θ</sup>(*ix* + *jy* + *kz*)*e***−**<sup>*i***θ**</sup>.
-    哈密顿想出这个组合想必经过了一番试验，因为当你在阿尔冈平面上时，并不需要再乘一个 *U*<sup>−1</sup>（参见<a href="#fig-4-3">图 4.3</a>、3.8）。（顺便说一句，对于单位四元数，其逆就是复共轭，所以我本可以把 ***a*** = *U**p**U*<sup>*****</sup> 写成 ***a*** = *U**p**U*<sup>−1</sup>。）从几何上说，这个 *U*<sup>−1</sup> 因子是用来抵消一个多余的旋转的——它之所以出现，是因为旋转发生在四维超空间中，但这超出了我这里的讨论范围。在代数上，我们说的是矩阵*相似变换*的四元数类比。不过，你并不需要这些技术细节，就能完成由这套“机械装置”导出的简单代数运算：
+    哈密顿想出这个组合想必经过了一番试验，因为当你在阿尔冈平面上时，并不需要再乘一个 *U*<sup>−1</sup>（参见<a href="../08-ch04-space-and-storage/#fig-4-4">图 4.3</a>、3.8）。（顺便说一句，对于单位四元数，其逆就是复共轭，所以我本可以把 ***a*** = *U**p**U*<sup>*****</sup> 写成 ***a*** = *U**p**U*<sup>−1</sup>。）从几何上说，这个 *U*<sup>−1</sup> 因子是用来抵消一个多余的旋转的——它之所以出现，是因为旋转发生在四维超空间中，但这超出了我这里的讨论范围。在代数上，我们说的是矩阵*相似变换*的四元数类比。不过，你并不需要这些技术细节，就能完成由这套“机械装置”导出的简单代数运算：
     如果把 *k* 换成哈密顿的定义 *ij*，你就得到
     ***a*** = *e<sup>i</sup>*<sup>θ</sup>(*ix* + *jy* + *kz*)*e***−**<sup>*i*</sup><sup>θ</sup> = *e<sup>i</sup>*<sup>θ</sup>(*ix* + (*y* + *iz*)*j*)*e***−**<sup>*i*</sup><sup>θ</sup> = *e<sup>i</sup>*<sup>θ</sup>(*ix*)*e***−**<sup>*i*</sup><sup>θ</sup> + *e<sup>i</sup>*<sup>θ</sup>(*y* + *iz*)*je***−**<sup>*i*</sup><sup>θ</sup>.
     接下来是巧妙之处：记住 *e***−**<sup>*i*</sup><sup>θ</sup> = cos θ − *i* sin θ，最后一项中的 *je***−**<sup>*i*</sup><sup>θ</sup> 就变成
@@ -200,7 +197,7 @@
 29. *泡利矩阵与四元数*：泡利矩阵与四元数之间的关系还表明，你可以拥有一个由（实际上是矩阵的）向量构成的“向量空间”。要紧的是向量的规则：如果某个东西表现得像向量，那就可以把它当作向量来对待。*泡利论四元数*：W. Pauli, *General Principles of Quantum Mechanics*, Springer-Verlag, Berlin/Heidelberg, 115；他指出，*i* 乘以该矩阵后遵循单位四元数的乘法规则。*狄拉克*：P. A. M. Dirac, "The Quantum Theory of the Electron," *Proceedings of the Royal Society of London*, series A, 117, 778 (1928 年 2 月 1 日): 610–24；以及 Paul A. M. Dirac, "Theory of Electrons and Positrons," 1933 年诺贝尔奖演讲，<https://www.nobelprize.org/uploads/2018/06/dirac-lecture.pdf>。
 30. *四元数与自旋旋转*：狄拉克的新理论表明，物质的所有构件——电子、质子和中子——都含有 ½ 的自旋；也就是说，它们是 ½ 的奇数倍，这类粒子被称为费米子。（光子及其他所谓的玻色子则具有整数自旋。）
     正是粒子自旋中的 ½ 造成了那种奇特的行为：你需要**两次** 360° 旋转，才能把一个费米子带回原来的状态。这一发现来自旋转量子粒子自旋轴所需的数学——碰巧与四元数旋转的数学相似。考虑到两者给出的是同一类反直觉的旋转，这其实并不奇怪。我在这里做一个简要概述：
-    正如我在<a href="#fig-4-4">图 4.4</a> 和关于四元数旋转的尾注中所暗示的，要把一个向量绕 *x* 轴旋转 θ 角，单位四元数是 $U=e^{i\frac{\theta}{2}}$。类似地，要把一个自旋为二分之一的角动量向量绕 *x* 轴旋转 θ，你需要一个酉算子 $U=e^{-i\frac{\theta}{2}\sigma x}$，其中单位的选择使得 2π/*h* = 1，σ<sup>*x*</sup> 是泡利自旋矩阵。*请注意两种情形中都有* θ*/2——这就是为什么你需要两次完整的 2π 旋转，才能回到最初未旋转（θ = 0 + 2*n*π）的状态。
+    正如我在<a href="../08-ch04-space-and-storage/#fig-4-5">图 4.4</a> 和关于四元数旋转的尾注中所暗示的，要把一个向量绕 *x* 轴旋转 θ 角，单位四元数是 $U=e^{i\frac{\theta}{2}}$。类似地，要把一个自旋为二分之一的角动量向量绕 *x* 轴旋转 θ，你需要一个酉算子 $U=e^{-i\frac{\theta}{2}\sigma x}$，其中单位的选择使得 2π/*h* = 1，σ<sup>*x*</sup> 是泡利自旋矩阵。*请注意两种情形中都有* θ*/2——这就是为什么你需要两次完整的 2π 旋转，才能回到最初未旋转（θ = 0 + 2*n*π）的状态。
     相比之下，要把轨道角动量（而非自旋角动量）绕 *x* 轴旋转 θ 角，酉算子（unitary operator）是 *U* = *e***–**<sup>*i*</sup><sup>θ</sup> <sup>*Jx*</sup>。旋转 2π，你就**回到**了出发点。还要注意，在四元数旋转和量子旋转中，你都还需要右乘逆或共轭；这叫作“相似变换”。
     描述四元数与自旋之间联系的另一种说法是：四元数旋转矩阵与自旋二分之一的旋转矩阵都是群 *SU*(2) 的元素。*群论*处理的是底层结构，因此通过研究各种数学或物理结构的群性质，你有时能发现两件表面上截然不同的事物之间的相似之处。
 <span class="origpage" title="英文原版第 363 页">363</span>
@@ -249,7 +246,7 @@
 <span class="origpage" title="英文原版第 367 页">367</span>
 
 7. *论斯托克斯定理*：麦克斯韦在他的 *A Treatise on Electricity and Magnetism* (Oxford: Clarendon Press, 1873), 1:27 中把证明归功于汤姆森和泰特（并提到它最早出现在史密斯奖考试中）。汤姆森很可能是该定理的提出者，因为他在 1850 年写给斯托克斯的信中就已包含它。Victor J. Katz（"The History of Stokes' Theorem," *Mathematics Magazine* [MAA] 52, no. 3 [1979 年 5 月]: 146–56）认为 Hermann Hankel 给出了第一个发表的证明（1861 年），但它不如汤姆森的（1867 年）那样具有一般性。
-8. *作为面积分的圆的面积*：设想该圆所围曲面上的一个微小面元 *dS*，思路是对整个曲面积分 *dS* 以求面积。这里 *x* 轴和 *y* 轴表示定义该曲面的两个维度，所以你可以想象每个方向上的小线段 *dx* 和 *dy*，它们围出曲面的一个矩形面积元——因此在面积分中，你是对 *dS* = *dxdy* 积分。（因为这个曲面是平面，这其实只是二重积分而非面积分；在面积分中 *dS* 比 *dxdy* 复杂，因为需要用向量来求曲面的法线。）把它变换到极坐标（如<a href="#fig-2-2">图 2.2</a>a；原文如此，但<a href="#fig-2-2">图 2.2</a> 并无 a 分幅，疑应为<a href="#fig-2-3">图 2.3</a>a——译者注），并且别忘了坐标变换的雅可比因子，你就得到 *dS* = *dx dy* = *rdr d*θ。沿半径为 *R* 的圆积分：
+8. *作为面积分的圆的面积*：设想该圆所围曲面上的一个微小面元 *dS*，思路是对整个曲面积分 *dS* 以求面积。这里 *x* 轴和 *y* 轴表示定义该曲面的两个维度，所以你可以想象每个方向上的小线段 *dx* 和 *dy*，它们围出曲面的一个矩形面积元——因此在面积分中，你是对 *dS* = *dxdy* 积分。（因为这个曲面是平面，这其实只是二重积分而非面积分；在面积分中 *dS* 比 *dxdy* 复杂，因为需要用向量来求曲面的法线。）把它变换到极坐标（如图 2.2a；原文如此，但<a href="../06-ch02-arrival-of-calculus/#fig-2-2">图 2.2</a> 并无 a 分幅，疑应为<a href="../06-ch02-arrival-of-calculus/#fig-2-3">图 2.3a</a>——译者注），并且别忘了坐标变换的雅可比因子，你就得到 *dS* = *dx dy* = *rdr d*θ。沿半径为 *R* 的圆积分：
 
     $$\text{Area}=\int _{0}^{2\pi}\int _{0}^{R}rdrd\theta=\int _{0}^{2\pi}\frac{1}{2}R^{2}d\theta=\pi R^{2}.$$
 
@@ -324,7 +321,7 @@
 4. *麦克斯韦的评论*：*Scientific Papers of James Clerk Maxwell*, ed. W. D. Niven (Cambridge: Cambridge University Press, 1890), 326–27。*麦克斯韦致泰特*，1871 年 12 月 21 日，Knott, *Life of Tait*, 150。
 5. *麦克斯韦致泰特*（着重标记为我所加），1870 年 11 月 14 日，见 Michael J. Crowe, *A History of Vector Analysis* (Notre Dame, IN: University of Notre Dame Press, 1967), 132；麦克斯韦致坎贝尔，1872 年 10 月 19 日，见 Lewis Campbell and William Garnett, *The Life of James Clerk Maxwell* (London: Macmillan, 1882), 186。麦克斯韦的“分类”论文发表于 *Proceedings of the London Mathematical Society*（1871 年 3 月 9 日）: 224–33。
 6. *麦克斯韦致泰特*谈向量微积分的命名：1870 年 11 月 7 日，转引自 Knott, *Life of Tait*, 167。
-7. 麦克斯韦在他的 *Treatise on Electricity and Magnetism* (Oxford: Clarendon Press, 1873), 1:28 (art. 25) 中定义了“收敛”，即散度的负值。正文中那些整体向量方程见麦克斯韦的 *Treatise*，第 2 卷（第 3 版），252, 259。抛开负号不看，当你查看他的分量版本（第 77 条，或我的<a href="#fig-7-1">图 7.1</a>，以及第 612 条）时，你会发现他的版本与我们的相同。麦克斯韦在他对 𝔇 的定义中还有一个额外的比例常数 *K*，但他指出对空气而言 *K* = 1。所以，为了让向量的思想始终居于前台，我在书写他的方程时一般假定单位的选择使得各种电学和磁学常数等于 1。（有些现代教材也把散度 ***E*** 方程中的 4π 约掉了。）𝔇 是电位移；正文中给出的麦克斯韦定义是针对各向同性物质的。请注意，他在第 2 卷的整体向量方程中使用的是 *e* 而不是 ρ，而他在第 1 卷第 77 条中用的是 ρ，今天也用 ρ——所以我在正文中使用了 ρ。
+7. 麦克斯韦在他的 *Treatise on Electricity and Magnetism* (Oxford: Clarendon Press, 1873), 1:28 (art. 25) 中定义了“收敛”，即散度的负值。正文中那些整体向量方程见麦克斯韦的 *Treatise*，第 2 卷（第 3 版），252, 259。抛开负号不看，当你查看他的分量版本（第 77 条，或我的<a href="../11-ch07-quaternions-to-vectors/#fig-7-1">图 7.1</a>，以及第 612 条）时，你会发现他的版本与我们的相同。麦克斯韦在他对 𝔇 的定义中还有一个额外的比例常数 *K*，但他指出对空气而言 *K* = 1。所以，为了让向量的思想始终居于前台，我在书写他的方程时一般假定单位的选择使得各种电学和磁学常数等于 1。（有些现代教材也把散度 ***E*** 方程中的 4π 约掉了。）𝔇 是电位移；正文中给出的麦克斯韦定义是针对各向同性物质的。请注意，他在第 2 卷的整体向量方程中使用的是 *e* 而不是 ρ，而他在第 1 卷第 77 条中用的是 ρ，今天也用 ρ——所以我在正文中使用了 ρ。
 8. *麦克斯韦致泰特*（着重标记为我所加），1871 年 11 月 2 日，见 Crowe, *History of Vectors*, 133。
 9. 电磁学与广义相对论中的类似方程包括比安基恒等式，我们在第 13 章会简要遇到。在电磁学中，这些恒等式包括反映不存在磁单极子的散度 ***B*** 方程。托尼和我还没有把我们的部分结果写成论文，但早期的一篇是 R. Arianrhod, A. W.-C. Lun, C. B. G. McIntosh, and Z. Perjés, "Magnetic Curvatures," *Classical and Quantum Gravity* 11 (1994): 2331–34。
 <span class="origpage" title="英文原版第 373 页">373</span>
@@ -465,7 +462,7 @@
     ***v*** = *a**i*** + *b**j*** + *c**k, v′*** = *a′**i*** + *b′**j*** + *c′**k***；
     的标量积；换句话说，
     *E* = ***v*** ∙ ***v**, F* = ***v*** ∙ ***v′**, G* = ***v′*** ∙ ***v′***。
-    这两个向量是坐标线 *p, q* 的*单位切向量*，正如叙述中的<a href="#fig-10-4">图 10.4</a> 所示。（要看出这一点，考虑无穷小位移向量，用向量的简写括号记法：
+    这两个向量是坐标线 *p, q* 的*单位切向量*，正如叙述中的<a href="../14-ch10-curving-spaces/#fig-10-5">图 10.4</a> 所示。（要看出这一点，考虑无穷小位移向量，用向量的简写括号记法：
     *d**r*** = (*dx, dy, dz*) = (*a, b, c*)*dp* + (*a′, b′, c′*)*dq* = ***v**dp* + ***v′**dq*；
     *切向量*是通过把它对这两个坐标求导得到的，正如我们对普通函数求导以求其切线的斜率一样：
     $\frac{dr}{dp}=v,\frac{dr}{dq}=v'.)$
@@ -473,7 +470,7 @@
     $\cos\theta=\frac{v\cdot v'}{\sqrt{(v\cdot v)(v'\cdot v')}}=\frac{F}{\sqrt{EG}}.$
     后来的数学家将其推广到任意的度规和维数，度规的系数写作 *g<sub>ij</sub>*：对于这里的二维情形，我们有
     $\cos\theta=\frac{g_{12}}{\sqrt{g_{11}g_{22}}}.$
-    为了求曲面的曲率，把这些公式应用于边由坐标线围成的三角形，如<a href="#fig-10-4">图 10.4</a>，然后如我在叙述中所解释的，由内角和给出曲率的性质。
+    为了求曲面的曲率，把这些公式应用于边由坐标线围成的三角形，如<a href="../14-ch10-curving-spaces/#fig-10-5">图 10.4</a>，然后如我在叙述中所解释的，由内角和给出曲率的性质。
     顺便说一句，如果你熟悉二重积分，那么我在叙述中提到的面积积分里的表达式 $\sqrt{EG-F^{2}}$ 就是雅可比行列式。它是度规系数矩阵的行列式，用广义相对论中的一般度规来写就是 $\sqrt{-g}$。
     *高斯用角度定义曲率*：p. 46（及 44）。
     *哈里奥特的工作*：见我的 *Thomas Harriot: A Life in Science*（New York: Oxford University Press, 2019）, 160–61，另见 John Stillwell, *Mathematics and Its History*（New York: Springer-Verlag, 1989）, 249–50。
@@ -514,12 +511,12 @@
 16. 里奇的信，转引自 Goodstein, *Einstein’s Italian Mathematicians*, 9–10。
 17. *里奇为晋升的长期奋斗*：Goodstein, *Einstein’s Italian Mathematicians*, 35–43, 59–61。
 18. G. Ricci and T. Levi-Civita, “Méthodes de calcul différentiel absolu et leurs applications,” *Mathematische Annalen* 54 (1900): 125–201；关于学习新技能所需付出的努力与回报，见 128（我的译文）。
-19. 例如，若按<a href="#fig-11-1">图 11.1</a> 由两个*逆变*向量 ***a*** 和 ***b*** 的张量积（外积）构成一个二阶张量 *T*，你就有变换法则
+19. 例如，若按<a href="../15-ch11-inventing-tensors/#fig-11-1">图 11.1</a> 由两个*逆变*向量 ***a*** 和 ***b*** 的张量积（外积）构成一个二阶张量 *T*，你就有变换法则
     $T^{\mu'v'}\equiv a^{\mu'}b^{v'}=\left(A_{\sigma}^{\mu'}a^{\sigma}\right)\left(A_{\lambda}^{v'}b^{\lambda}\right)=A_{\sigma}^{\mu'}A_{\lambda}^{v'}a^{\sigma}b^{\lambda}\equiv A_{\sigma}^{\mu'}A_{\lambda}^{v'}T^{\sigma\lambda}.$
     别忘了，这里用于张量、变换矩阵系数和指标的字母都是任意的，就像代数里的 *x*。但它们提供了多么奇妙的灵活性——你可以如此轻易地挪动变换符号，从而给出你想要的任何种类张量的法则！
 <span class="origpage" title="英文原版第 389 页">389</span>
 
-20. *昂鲁效应*：1976 年，加拿大物理学家威廉·昂鲁（William Unruh）借助量子理论发现，广义相对论预言温度并不完全像我在<a href="#fig-11-1">图 11.1</a> 中所说的那样是与坐标无关的标量。相反，加速运动的观测者所测得的时空温度，会与静止观测者测得的略有不同。这种“昂鲁效应”尚未被探测到——要测出一度的温度变化，你得接近光速旅行才行。但在 2022 年，由 James Quach 领导的阿德莱德大学团队发明了一种“量子温度计”，也许很快就能证明昂鲁、以及广义相对论是对的。
+20. *昂鲁效应*：1976 年，加拿大物理学家威廉·昂鲁（William Unruh）借助量子理论发现，广义相对论预言温度并不完全像我在<a href="../15-ch11-inventing-tensors/#fig-11-1">图 11.1</a> 中所说的那样是与坐标无关的标量。相反，加速运动的观测者所测得的时空温度，会与静止观测者测得的略有不同。这种“昂鲁效应”尚未被探测到——要测出一度的温度变化，你得接近光速旅行才行。但在 2022 年，由 James Quach 领导的阿德莱德大学团队发明了一种“量子温度计”，也许很快就能证明昂鲁、以及广义相对论是对的。
 21. 不过请注意，这里我们谈的是单一参照系中的向量——与上面的旋转例子不同，这种求和与参照系之间的变换无关。
 22. *证明 *n* 维中标量积在坐标变换下的不变性*：用变换方程中矩阵系数的微分形式最容易看清。例如，二维旋转变换方程的第一个是 *x′* = *x* cosθ + *y* sin θ。用偏导数，这个方程的微分形式是
     $dx'=\frac{\partial x'}{\partial x}dx+\frac{\partial x'}{\partial y}dy,$
@@ -568,7 +565,7 @@
 19. 不同作者偏爱其中一个名字，不过公道还是有的，因为在微分几何中有一个对偶张量，如方框中那样用星号表示，所以两个名字都用得上。
 20. 这种对称性在物理上由考虑物质的一个元素来保证，在数学上则由考虑降指标时的情形来保证：$g_{\mu\nu}T_{\sigma}^{\mu}=T_{v\sigma}$，而 $g_{\mu\nu}T_{\sigma}^{\mu}=T_{\sigma v}$。但这两个方程的左端相同，因为 *g*<sub>μν</sub> = *g*<sub>νμ</sub>，这意味着 *T*<sub>νσ</sub> = *T*<sub>σν</sub>。
 21. *局域定律*：爱因斯坦的质能守恒定律是 *T* <sup>μν</sup><sub>;ν</sub> = 0，但这是一条局域守恒定律。整体引力能量守恒的概念至今仍格外棘手，而即便是引力场能量密度这样的局域概念，也难以在物理上定义。这是因为 *T* <sup>μν</sup><sub>;ν</sub> = 0 是一个数学类比；我们将在下一章看到更多。
-    在地球上，“局域”区域必须小到测不出表面的曲率——否则引力的平方反比定律表明引力处处不同，我在<a href="#fig-12-1">图 12.1</a> 中使用的伽利略常量重力加速度 32 英尺/秒/秒就不再适用。在太阳系中，“局域”区域可以很大，只要来自太阳和行星的引力场大致恒定。在更远的地方，“局域”可以覆盖广袤的区域——也许是两颗恒星之间距离的一半。（这些估计我要归功于伯特兰·罗素精彩的 *The ABC of Relativity*，初版于 1925 年，节录于 *The World Treasury of Physics and Mathematics*, ed. Timothy Ferris [Boston: Little, Brown, 1991], 194–202。）
+    在地球上，“局域”区域必须小到测不出表面的曲率——否则引力的平方反比定律表明引力处处不同，我在<a href="../16-ch12-everything-comes-together/#fig-12-1">图 12.1</a> 中使用的伽利略常量重力加速度 32 英尺/秒/秒就不再适用。在太阳系中，“局域”区域可以很大，只要来自太阳和行星的引力场大致恒定。在更远的地方，“局域”可以覆盖广袤的区域——也许是两颗恒星之间距离的一半。（这些估计我要归功于伯特兰·罗素精彩的 *The ABC of Relativity*，初版于 1925 年，节录于 *The World Treasury of Physics and Mathematics*, ed. Timothy Ferris [Boston: Little, Brown, 1991], 194–202。）
     关于爱因斯坦在能量守恒与协变性上的挣扎的详细讨论，见 Straumann, “Einstein’s ‘Zürich Notebook’”；Earman and Glymour, “Lost in the Tensors”；以及 Galina Weinstein, “Why Did Einstein Reject the November Tensor in 1912–1913, Only to Come Back to It in November 1915?,” *Studies in History and Philosophy of Modern Physics* 62 (2018): 98–122。“十一月张量”就是里奇张量。
     关于爱因斯坦试图解释《纲要》（*Entwurf*）缺乏广义协变性、以及这一问题直至今日的哲学意义的详细讨论，见 John D. Norton, “The Hole Argument,” *Stanford Encyclopedia of Philosophy*, online, updated 2019；<https://plato.stanford.edu/entries/spacetime-holearg/>。
 22. *格罗斯曼谈张量带来的麻烦*：转引自 Earman and Glymour, “Lost in the Tensors,” 258–59。*爱因斯坦的“沉重心情”*：转引自 Straumann, “Einstein’s ‘Zürich Notebook,’” 489。
@@ -619,7 +616,7 @@
 4. 在像地球上这样弱的引力场中，“动量”的时间分量确实等于粒子的静止质量、引力势能和动能之和。见，例如，Bernard Schutz, *A First Course in General Relativity*（Cambridge: Cambridge University Press, 1985）, 190。
 <span class="origpage" title="英文原版第 400 页">400</span>
 
-5. 要看出诺特结果的精髓（她在 1918 年的定理中作了全面推广），让我们回到前面谈过的那些平移。取 *a* 的所有值，从 *x* 到 *x* + *a* 的这些平移构成一个群（就像<a href="#fig-9-3">图 9.3</a> 中的洛伦兹变换）。与不变性相关的群称为“对称群”。这里的“对称性”就是由 *V* 与 *x* 无关这一事实所表达的不变性。如果同样的对称性在每个方向上都成立，那么 ***p*** 的所有分量都守恒，我们就有了熟悉的动量守恒定律。诺特所证明的是：经典力学*和*狭义相对论的对称群是有限的，而广义相对论中的对称群是无限的，因为广义相对论允许一切可能的坐标，从而允许一切可能的点变换。这意味着引力场的能量–动量守恒定律确实不同于力学和狭义相对论中通常的守恒定律。技术细节见 Kosmann-Schwarzbach, *Noether Theorems*, 56–64。
+5. 要看出诺特结果的精髓（她在 1918 年的定理中作了全面推广），让我们回到前面谈过的那些平移。取 *a* 的所有值，从 *x* 到 *x* + *a* 的这些平移构成一个群（就像<a href="../13-ch09-space-to-spacetime/#fig-9-5">图 9.3</a> 中的洛伦兹变换）。与不变性相关的群称为“对称群”。这里的“对称性”就是由 *V* 与 *x* 无关这一事实所表达的不变性。如果同样的对称性在每个方向上都成立，那么 ***p*** 的所有分量都守恒，我们就有了熟悉的动量守恒定律。诺特所证明的是：经典力学*和*狭义相对论的对称群是有限的，而广义相对论中的对称群是无限的，因为广义相对论允许一切可能的坐标，从而允许一切可能的点变换。这意味着引力场的能量–动量守恒定律确实不同于力学和狭义相对论中通常的守恒定律。技术细节见 Kosmann-Schwarzbach, *Noether Theorems*, 56–64。
 6. *关于把物理定律写成散度*：Peter Gabriel Bergmann, *Introduction to the Theory of Relativity*（New York: Dover, 1976）, 194–97。*关于诺特定理中的散度*：Kosmann-Schwarzbach, *Noether Theorems*, 例如 6–10。
 7. *关于在广义相对论中定义能量*：Robert M. Wald, *General Relativity*（Chicago: University of Chicago Press, 1984）, 84, 286，关于诺特定理见 457；S. W. Hawking and G. F. R. Ellis, *The Large-Scale Structure of Space-time*（1973; Cambridge: Cambridge University Press, 1991）, 61–62, 73–74, 88–96。*关于诺特定理*：Kosmann-Schwarzbach, *Noether Theorems*；更简单的概述见 David E. Rowe, “On Emmy Noether’s Role in the Relativity Revolution,” *Mathematical Intelligencer* 41, no. 2 (2019): 65–72。
 8. 爱因斯坦坚持认为，真正广义的相对论应当允许任何坐标——这就是他的协变性原理——但我们看到，这允许了代表同一点的坐标。这意味着我们可以得到实际上表示同一时空的不同形式的度规——正如我们看到的圆的方程用笛卡儿坐标和极坐标写出的情形。为缓解这一局面，四个能量守恒方程（或我们下一节将遇到的缩并的比安基恒等式）对坐标的选择施加了额外约束（见尾注 10）。
