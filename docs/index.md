@@ -26,6 +26,7 @@ Simon Willison《Agentic Engineering Patterns》系列的 15 篇中文译文，�
 - [Jev 带来了一种新形态的 LLM——System One，也就是决策模型](./articles/jev-decision-models-zh.md)
 - [Harness 工程手册（The Harness Playbook）](./articles/harness-playbook-zh.md)
 - [大象、金鱼与软件工程的黄金新时代（EGM）](./articles/elephants-goldfish-model-zh.md)
+- [你的野心是智能体的瓶颈（Your Ambition is your Agent's Bottleneck）](./articles/your-ambition-is-your-agents-bottleneck-zh.md)
 
 ### 🖥️ 训练系统与集群
 

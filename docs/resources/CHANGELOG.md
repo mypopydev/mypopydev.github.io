@@ -1,5 +1,16 @@
 # 更新记录
 
+### 2026-12-13
+- 新增译文：你的野心是智能体的瓶颈（Your Ambition is your Agent's Bottleneck.，Addy Osmani，2026-12-02，16 min read）
+- 收录 X 长文全文翻译（导语 + 13 个小节、65 段正文、12 条列表项、18 张配图、3 个正文外链），置于 `docs/articles/your-ambition-is-your-agents-bottleneck-zh.md`；正文结构化为 108 个块（13 H3 + 65 P + 12 LI + 18 FIG），Inline 逐块翻译，无删节
+- 导航：智能体工程 > 独立译文（新增一篇，紧接《大象、金鱼与软件工程的黄金新时代（EGM）》）；`docs/index.md` 首页智能体工程区块同步补入口
+- 配图本地化：下载正文全部 18 张 pbs.twimg.com 大图至 `docs/assets/images/articles/ambition-bottleneck/`，编号 01–18 与原文 FIG 顺序一一对应；原图英文文字未改动，保留作对照
+- 图内文字补译：6 张表格图（04/06/07/10/13/15）按原图转写为中文 Markdown 表格；17 号 Prompt 图按术语表 §6.3 逐字转写 3 段英文 Prompt 并补中文解释；其余 11 张补中文描述性图注与英文标签中译。中文补充均标注"译者补充的中文对照，以原图英文为准"
+- 完整保真：保留全部链接（Felix Rieseberg 文章 1 次、Booking.com 2 次，原 URL 不变）与全部量化数据（10-100x、2x/5x/10x/100x、1000x、3x、1900/1920s/1990、30 天/90 天、除以 30、40 小时、十三个月、50 项 backlog 与 45/5、20 次实验、10→5→2-3→1 漏斗、5 用户测试、1000 多个测试、15%/30 天、1985 Intel、1x/10x、回滚率、AI 1% / AI-assisted 0% / Human 99% 等）
+- 译者注 6 条：抓取与 108 块结构化方式、图片本地化边界、原文笔误与口语、术语首现对照、数据清单、链接处理
+- 版权：X 文章页未声明开放许可（无 CC 标注），按作者保留所有权利如实记录；署名原作者并链接原文，非官方中文翻译、仅作学习交流
+- 校验：108 块结构顺序逐块比对通过；18 个图片相对路径与落盘文件完全对齐；`mkdocs build --strict` 通过
+
 ### 2026-11-08
 - 新增译文：大象、金鱼与软件工程的黄金新时代（Elephants, Goldfish and the New Golden Age of Software Engineering，Dave Rensin，2026-04-27，2026-10-21 更新）
 - 收录 Medium 长文（标注 27 min read）全文翻译，置于 `docs/articles/elephants-goldfish-model-zh.md`；含 3 个部分、4 个阶段、Step 1–9、10 余段完整 Prompt、6 条译者注
