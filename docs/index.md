@@ -28,6 +28,7 @@ Simon Willison《Agentic Engineering Patterns》系列的 15 篇中文译文，�
 - [大象、金鱼与软件工程的黄金新时代（EGM）](./articles/elephants-goldfish-model-zh.md)
 - [你的野心是智能体的瓶颈（Your Ambition is your Agent's Bottleneck）](./articles/your-ambition-is-your-agents-bottleneck-zh.md)
 - [代码生成的边界（Limits of code generation）](./articles/limits-of-code-generation-zh.md)
+- [2027 年 AI 的 10 倍加速（AI 10X acceleration in 2027）](./articles/ai-10x-acceleration-in-2027-zh.md)
 
 ### 🖥️ 训练系统与集群
 

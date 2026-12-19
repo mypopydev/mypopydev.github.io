@@ -13,6 +13,14 @@
 - 全站引号规范化（按术语表 §6.8）：33 篇文档共 697 对中文语境 ASCII 直引号统一为中文弯引号 “ ”；CHANGELOG 历史条目 2 处直角引号改为弯引号；`mkdocs.yml` nav 的 2 处中文语境引号同步调整
 - 规范化保留边界：1499 对纯英文/数字引号（含 218 对纯数字/符号，如 "60%"）、410 处 HTML 属性 `title="英文原版第 ii 页"`、18 处 admonition 标题、代码块与行内代码、YAML 键名与 CSS 媒体查询，以及术语表 §6.8 条文中说明禁止用法的直角引号示例，均保留 ASCII 直双引号不动
 - 校验：逐块结构顺序比对通过；封面图相对路径与落盘文件对齐；全站 diff 复核仅引号字符变化、代码块与行内代码逐字不变、中文语境 ASCII 引号残留 0；`mkdocs build --strict` 通过
+- 新增译文：2027 年 AI 的 10 倍加速（AI 10X acceleration in 2027，Elad Gil，2026-12-17）
+- 收录 X Article 全文翻译，置于 `docs/articles/ai-10x-acceleration-in-2027-zh.md`；用户给出的推文 URL 为引导推文，其正文经公开镜像 API 的 `article.content.blocks` + `entityMap` 取得，结构化为 111 个块（63 P + 24 H2 + 12 FIG + 10 UL + 2 OL），Inline 逐块翻译，无删节
+- 导航：智能体工程 > 独立译文（新增一篇，紧接《代码生成的边界》）；`docs/index.md` 首页智能体工程区块同步补入口
+- 配图本地化：下载正文全部 12 张 pbs.twimg.com 配图至 `docs/assets/images/articles/ai-10x-acceleration/`，编号 01–12 与 atomic 块出现顺序对应；原图英文文字未改动，另补中文描述性图注；X Article 封面图（`cover_media`）属页面装饰，未本地化
+- 完整保真：保留全部 32 个 LINK 实体 URL（去重 30；`?a=`/`?s=20` 分享参数、`#:~:text=` 文本片段、`&t=720s` 时间戳、`?utm_source=` 均原样保留）与全部量化数据（10X、2 or 3 years、6 months、3-5 years、99%/1%/0.0001%、10,000 agents、30+ years、2.2× above trend、500x/330x/2.7x、11x/17x/9x/10x/8x、$1B ARR、36.7%/45.6%、732 tests、2 to 3 quarters、9,800 Nov 2026、~5 months 等）
+- 译者注 6 条：抓取与 111 块结构化方式、图片本地化边界、原文笔误与口语、术语首现对照、数据清单、链接处理
+- 版权：X Article 页面与作者推文均未声明开放许可，按作者保留所有权利如实记录；署名原作者并链接原文，非官方中文翻译、仅作学习交流
+- 校验：111 块结构顺序与类型逐块比对通过；32 链接 URL 与 entityMap 精确匹配、12 个图片相对路径与落盘文件对齐；§6.8 引号规范检查中文语境 ASCII 直引号 0；`mkdocs build --strict` 通过
 
 ### 2026-12-13
 - 新增译文：你的野心是智能体的瓶颈（Your Ambition is your Agent's Bottleneck.，Addy Osmani，2026-12-02，16 min read）
