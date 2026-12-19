@@ -21,6 +21,15 @@
 - 译者注 6 条：抓取与 111 块结构化方式、图片本地化边界、原文笔误与口语、术语首现对照、数据清单、链接处理
 - 版权：X Article 页面与作者推文均未声明开放许可，按作者保留所有权利如实记录；署名原作者并链接原文，非官方中文翻译、仅作学习交流
 - 校验：111 块结构顺序与类型逐块比对通过；32 链接 URL 与 entityMap 精确匹配、12 个图片相对路径与落盘文件对齐；§6.8 引号规范检查中文语境 ASCII 直引号 0；`mkdocs build --strict` 通过
+- 新增译文：Harness、记忆、循环与图：可靠 AI 智能体的架构（Harness, Memory, Loops & Graphs: The Architecture of Reliable AI Agents，bubbdex，2026-12-06）
+- 收录 X Article 全文翻译，置于 `docs/articles/harness-memory-loops-graphs-zh.md`；用户给出的推文 URL 为引导推文，正文经公开镜像 API 的 `article.content.blocks` + `entityMap` 取得，结构化为 179 个块（127 P + 11 H2 + 23 atomic + 15 UL + 3 OL），采用 Subagent-Driven 按 11 个小节分 4 组翻译、逐组复核后拼装，无删节
+- 23 个 atomic 块：14 个 MARKDOWN（11 个代码块按《Harness 工程手册》惯例原样注入、3 个表格译中文并保留英文标签对照）、6 个 MEDIA（3 图 + 3 视频）、3 个 TWEET（抓全文译作引用块并保留原推文链接）
+- 导航：智能体工程 > 独立译文（新增一篇，紧接《2027 年 AI 的 10 倍加速》）；`docs/index.md` 首页智能体工程区块同步补入口
+- 媒体本地化：3 张图至 `docs/assets/images/articles/harness-memory-loops-graphs/`、3 个 480x270 mp4（44s/78s/44s）至 `docs/assets/videos/articles/harness-memory-loops-graphs/`，按 atomic 出现顺序编号；视频以 HTML5 `<video>` 嵌入，路径沿用 `../../assets/videos/…` 惯例；封面图属页面装饰未本地化
+- 完整保真：11 个代码块逐字、3 个表格逐格、8 个组件、11 条架构课、3 种停止条件、7 行最小完整系统清单、1 个月 11,000 个 PR 与不到 20%、视频时间戳 02:35–1:01:19 等全部保留；原文无 LINK 实体，3 个 TWEET 原推文 URL 按 §6.4 保留
+- 译者注 6 条：抓取与 179 块结构化、代码块/表格/嵌入内容处理、术语、数据保真、媒体本地化边界、链接处理
+- 版权：X Article 页面与作者推文均未声明开放许可，按作者保留所有权利如实记录；署名原作者并链接原文，非官方中文翻译、仅作学习交流
+- 校验：156 文本块与 14 个 MARKDOWN 逐块比对通过；3 图/3 视频路径与构建产物对齐、3 个 TWEET 引用块齐全；§6.8 引号规范中文语境 ASCII 直引号 0；`mkdocs build --strict` 通过
 
 ### 2026-12-13
 - 新增译文：你的野心是智能体的瓶颈（Your Ambition is your Agent's Bottleneck.，Addy Osmani，2026-12-02，16 min read）
