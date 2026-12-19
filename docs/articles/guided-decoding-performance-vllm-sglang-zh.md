@@ -8,7 +8,7 @@
 
 ## 译文说明
 
-本文为 SqueezeBits 技术博客（Eunik Park，2025-09-16）的中文翻译版。原文是一份关于 LLM 引导式解码（guided decoding，即结构化输出）的深度基准测试：在两个最流行的推理服务框架 vLLM 与 SGLang 上，对比两个主流语法后端 XGrammar 与 LLGuidance 的表现，覆盖语法编译健壮性，以及"重复模式"与"动态模式"两类工作负载下的吞吐、时延与正确率。原文配图已本地化到 `docs/assets/images/articles/guided-decoding-performance/`；表 1 原为图片，译文另附据原图转写的 Markdown 表格以便查阅。术语遵循项目统一术语表，链接保留原文地址。
+本文为 SqueezeBits 技术博客（Eunik Park，2025-09-16）的中文翻译版。原文是一份关于 LLM 引导式解码（guided decoding，即结构化输出）的深度基准测试：在两个最流行的推理服务框架 vLLM 与 SGLang 上，对比两个主流语法后端 XGrammar 与 LLGuidance 的表现，覆盖语法编译健壮性，以及“重复模式”与“动态模式”两类工作负载下的吞吐、时延与正确率。原文配图已本地化到 `docs/assets/images/articles/guided-decoding-performance/`；表 1 原为图片，译文另附据原图转写的 Markdown 表格以便查阅。术语遵循项目统一术语表，链接保留原文地址。
 
 ---
 
@@ -48,7 +48,7 @@ XGrammar 旨在通过**预计算（pre-computation）**把运行时开销降到�
 
 ### LLGuidance
 
-LLGuidance 采用了另一种思路：在每一个解码步动态生成 token 掩码。为避免完整语法编译的前置成本，它惰性地（lazily）构建自动机。随后，在每一步，它通过遍历 LLM 词表的预构建**前缀树（prefix tree，trie）**来高效生成 token 掩码。这种方式即使首次处理复杂或全新的模式，也能快速生成掩码，因而非常适合那些"灵活性比最小化每种模式的初始化时间更关键"的场景。
+LLGuidance 采用了另一种思路：在每一个解码步动态生成 token 掩码。为避免完整语法编译的前置成本，它惰性地（lazily）构建自动机。随后，在每一步，它通过遍历 LLM 词表的预构建**前缀树（prefix tree，trie）**来高效生成 token 掩码。这种方式即使首次处理复杂或全新的模式，也能快速生成掩码，因而非常适合那些“灵活性比最小化每种模式的初始化时间更关键”的场景。
 
 ### 决定性因素：服务框架集成
 
@@ -131,7 +131,7 @@ LLGuidance 采用了另一种思路：在每一个解码步动态生成 token �
 
 **Github_easy 结果**
 
-尽管 Github_easy 中的模式相对简单，但它们的"独一无二"考验了动态条件下的健壮性。
+尽管 Github_easy 中的模式相对简单，但它们的“独一无二”考验了动态条件下的健壮性。
 
 ![图 5：在 Github_easy 数据集上的性能。坐标轴为对数刻度；最大并发从 1 倍增到 512。](../assets/images/articles/guided-decoding-performance/fig5.png)
 
@@ -167,7 +167,7 @@ LLGuidance 采用了另一种思路：在每一个解码步动态生成 token �
 
 3. **服务框架很重要。** 框架集成是决定性的：SGLang 把 CPU 密集的语法任务与 GPU 推理重叠，从而隐藏了大部分引导式解码开销，使它在许多场景下比 vLLM 更强。
 
-取得最优性能，不在于找到某个唯一的"最佳"方案，而在于做出有依据的选择——把你的工作负载匹配到合适的服务框架与语法后端组合。这种策略上的对齐，才是让 AI 驱动系统解锁最大性能与可靠性的关键。
+取得最优性能，不在于找到某个唯一的“最佳”方案，而在于做出有依据的选择——把你的工作负载匹配到合适的服务框架与语法后端组合。这种策略上的对齐，才是让 AI 驱动系统解锁最大性能与可靠性的关键。
 
 ---
 
@@ -182,7 +182,7 @@ LLGuidance 采用了另一种思路：在每一个解码步动态生成 token �
 ## 译者注
 
 - 表 1 原为图片，上方 Markdown 表格为译者据原图转写；原图第七行的数据集名印作 `JsomSchemaStore`（疑为 `JsonSchemaStore` 的排版缺字），译文表格按原图保留，并保留原图以供核对。转写表格中的 "vLLM filter" 一列表示被 vLLM 集成过滤器额外拒绝的模式数。
-- 原文"数据集"一节末尾夹杂一处孤立的 "Grammar Compilation Robustness" 字样，前后文无对应小节，疑为原站排版残留，译文未予保留。
+- 原文“数据集”一节末尾夹杂一处孤立的 "Grammar Compilation Robustness" 字样，前后文无对应小节，疑为原站排版残留，译文未予保留。
 - 原文若干处存在拼写或空格粘连（如 `"h"overing between 90-94%`、`withzero timeouts`、`lowerTPOT`），译文按语义修正。
 - 术语首现处附英文对照：引导式解码（guided decoding / structured output / constrained decoding）、语法后端（grammar backend）、token 掩码（token mask）、位掩码（bitmask）、确定有限状态自动机（DFA）、前缀树（trie）、预计算（pre-computation）、预填充（prefill）、单输出 token 平均时间（TPOT）、输出退化（degeneration）。
 - 原文正文引用链接（vLLM、SGLang、XGrammar、LLGuidance、`JSONSchemaBench`、XGrammar 技术博客）均保留原始地址。

@@ -93,7 +93,7 @@
 | software factory | 软件工厂 | — | 一般不保留 | 指规模化、流水线式生产软件的组织形态 | Why Software Factories Fail |
 | lights-off software factory | 熄灯软件工厂 | 无人值守软件工厂 | 保留英文 lights-off | 指人类不再读/写代码、全自动交付的工厂，首现“熄灯软件工厂（lights-off software factory）” | Why Software Factories Fail |
 | front-loading alignment | 前置对齐 | — | 一般不保留 | 指把规划/架构对齐前置到写代码之前，以降低返工与评审成本 | Why Software Factories Fail |
-| vertical slices | 垂直切片 | — | 一般不保留 | 指端到端打通一小条功能（对比按技术栈顺序的"水平计划"） | Why Software Factories Fail |
+| vertical slices | 垂直切片 | — | 一般不保留 | 指端到端打通一小条功能（对比按技术栈顺序的“水平计划”） | Why Software Factories Fail |
 | tracer bullets | 示踪子弹（tracer bullets） | — | 建议保留英文 | 同 vertical slices，源自 Shape Up 的 tracer bullet 概念 | Why Software Factories Fail |
 | shotgun surgery | 霰弹式修改 | — | 一般不保留 | Martin Fowler 代码异味，改动一处需在多处同步修改 | Why Software Factories Fail |
 | brownfield | 棕地（brownfield） | — | 保留英文 | 指接手并长期维护已有代码库（对比绿地 greenfield） | Why Software Factories Fail |
@@ -147,7 +147,7 @@
 | torus | 环面（torus） | — | 首现括注 | 含环绕连接的网格拓扑 | 集合通信剖析 |
 | mesh | 网格（mesh） | — | 首现括注 | 无环绕的网格拓扑 | 集合通信剖析 |
 | wraparound | 环绕（wraparound） | — | 一般不保留 | 环面边界回绕特性 | 集合通信剖析 |
-| superpod | 超级 Pod（superpod） | — | 首现括注 | 最大 ICI 连接域（"超节点"） | 集合通信剖析 |
+| superpod | 超级 Pod（superpod） | — | 首现括注 | 最大 ICI 连接域（“超节点”） | 集合通信剖析 |
 | slice | 切片（slice） | — | 首现括注 | TPU 的 ICI 岛 | 集合通信剖析 |
 | ICI | ICI | 芯片间互联 | 保留 | inter-chip interconnect，TPU 芯片间互联 | 集合通信剖析 |
 | DCN | DCN | 数据中心网络 | 保留 | data center networking，跨 Pod 通信 | 集合通信剖析 |

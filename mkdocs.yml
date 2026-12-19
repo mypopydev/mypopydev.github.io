@@ -91,7 +91,7 @@ nav:
           - 循环工程设计模式（10 Loop Engineering Design Patterns）: articles/loop-engineering-design-patterns-zh.md
           - 如何与 AI 协作并实现复利增长（Working with AI）: articles/working-with-ai-zh.md
           - 智能体循环详解：从 ReAct 到循环工程（Agentic Loops Explained）: articles/agentic-loops-explained-zh.md
-          - Ralph Wiggum 当"软件工程师"（Ralph Loop 技术）: articles/ralph-wiggum-zh.md
+          - Ralph Wiggum 当“软件工程师”（Ralph Loop 技术）: articles/ralph-wiggum-zh.md
           - 软件工厂为何失败（Why Software Factories Fail）: articles/why-software-factories-fail-zh.md
           - 构建 AI 智能体实用指南（A practical guide to building agents）: articles/a-practical-guide-to-building-agents-zh.md
           - Jev 带来了一种新形态的 LLM——System One，也就是决策模型: articles/jev-decision-models-zh.md
@@ -148,7 +148,7 @@ nav:
   - 数学与 AI:
       - "AI 时代，纯数学研究的未来是什么？": articles/pure-math-research-in-the-age-of-ai-zh.md
   - 数学考证:
-      - '"齐次"是怎么成为中文数学术语的？': articles/homogeneous-chinese-translation-etymology-zh.md
+      - '“齐次”是怎么成为中文数学术语的？': articles/homogeneous-chinese-translation-etymology-zh.md
   - 向量（中译本）:
       - 开始阅读: books/vector-zh/index.md
       - 译本说明: books/vector-zh/00-about-this-translation.md

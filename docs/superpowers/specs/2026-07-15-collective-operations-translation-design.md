@@ -122,7 +122,7 @@ docs/resources/CHANGELOG.md                                  ← 追加条目（
 | torus | 环面（torus） | 首现括注 | 2D/3D torus → 二维/三维环面 |
 | mesh | 网格（mesh） | 首现括注 | |
 | wraparound | 环绕（wraparound） | 一般不保留 | 环面回绕特性 |
-| superpod | 超级 Pod（superpod） | 首现括注 | 也作"超节点"，取 Google 原生术语 |
+| superpod | 超级 Pod（superpod） | 首现括注 | 也作“超节点”，取 Google 原生术语 |
 | slice | 切片（slice） | 一般不保留 | TPU slice |
 | pod | Pod | 保留 | 谷歌产品术语 |
 | ICI | ICI（芯片间互联） | 保留 | inter-chip interconnect |
@@ -145,7 +145,7 @@ docs/resources/CHANGELOG.md                                  ← 追加条目（
 | injection bandwidth | 注入带宽 | 一般不保留 | |
 | scale-up / scale-out | 纵向扩展（scale-up）/ 横向扩展（scale-out） | 首现括注 | |
 | data / tensor / model / expert parallelism | 数据/张量/模型/专家并行 | 一般不保留 | |
-| FSDP / MoE / NCCL | 保留原文 | 保留 | MoE 首现括注"混合专家" |
+| FSDP / MoE / NCCL | 保留原文 | 保留 | MoE 首现括注“混合专家” |
 
 ## 七、图片下载策略
 

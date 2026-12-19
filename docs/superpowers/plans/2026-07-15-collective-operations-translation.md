@@ -281,7 +281,7 @@ git commit -m "feat(translation): add header and TPU topology section of collect
 作者原句 example："Phew, that was a long one! … What originally started as 'let me maybe just make four figures … it shouldn't take more than a day, right, right' somehow turned into this."
 
 参考译法：
-> 呼，这篇写得真长！……最初不过是想"画四张图，把 All-Gather、Reduce-Scatter、All-Reduce 和 All-to-All 各画一张就行，一天肯定能搞定吧？对吧？"，结果一步步搞成了现在这个样子。
+> 呼，这篇写得真长！……最初不过是想“画四张图，把 All-Gather、Reduce-Scatter、All-Reduce 和 All-to-All 各画一张就行，一天肯定能搞定吧？对吧？”，结果一步步搞成了现在这个样子。
 
 - [ ] **Step 2: 翻译致谢（保留人名/链接）**
 

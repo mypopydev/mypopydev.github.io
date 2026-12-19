@@ -83,7 +83,7 @@ TPU 集群与 GPU 集群之间的关键区别在于**近邻（nearest-neighbor�
 
 TPU 芯片通过 **ICI**（芯片间互联，inter-chip interconnect）与其近邻通信。
 
-最大规模的 ICI 连接 TPU 芯片岛称为一个 **TPU Pod**。你有时也会听到人们称之为**"超级 Pod"（superpod）**；本文中我将这两个术语互换使用。
+最大规模的 ICI 连接 TPU 芯片岛称为一个 **TPU Pod**。你有时也会听到人们称之为**“超级 Pod”（superpod）**；本文中我将这两个术语互换使用。
 
 例如，一个 `v4` Pod 包含 16 × 16 × 16 个芯片，总计 4096 个 TPU。一个 `v5p` Pod 包含 16 × 20 × 28 个芯片，即 8960 个 TPU！
 
@@ -93,7 +93,7 @@ TPU 芯片通过 **ICI**（芯片间互联，inter-chip interconnect）与其近
 对于拥有 6 个近邻的 TPU Pod 而言，最小的完整 3D 环面是 4×4×4 立方体。如果你请求一个更小的拓扑，例如 2×2×2，你会失去环绕链路，此时切片（slice）不再是环面，而是变成了一个网格。
 
 !!! tip "术语说明"
-    TPU 切片是单个 TPU Pod 内部通过 ICI 连接的一组芯片（一个"ICI 岛"）。对于 `v5e`，切片可以是：2×2、2×4、8×8 等。最大的这种切片就是（超级）Pod 本身。
+    TPU 切片是单个 TPU Pod 内部通过 ICI 连接的一组芯片（一个“ICI 岛”）。对于 `v5e`，切片可以是：2×2、2×4、8×8 等。最大的这种切片就是（超级）Pod 本身。
 
 这会使沿该轴的环形集合操作时间大致翻倍，稍后我们会看到。所以这一点需要注意——如果你的应用对通信密集，你可能需要请求能保持环面结构的切片形状，例如 4×4×8。
 
@@ -124,9 +124,9 @@ TPU 芯片通过 **ICI**（芯片间互联，inter-chip interconnect）与其近
 而不是走远路经过 `(14, 15)`、`(13, 15)` 等。
 
 !!! tip "补充信息"
-    TPU 还支持"扭曲环面"（twisted torus）配置，它改变了环绕连接方式以减少全互换（All-to-All）等通信模式的跳数。这是一种提高效率的实现细节，但本文不需要用到它。
+    TPU 还支持“扭曲环面”（twisted torus）配置，它改变了环绕连接方式以减少全互换（All-to-All）等通信模式的跳数。这是一种提高效率的实现细节，但本文不需要用到它。
 
-每块 TPU 芯片还通过 **PCIe** 连接到一个"专属"CPU 主机。以 `v5e` 为例，一个主机连接到一个 2×4 的 TPU 芯片块，主机与这 8 块芯片之间有 8 条 PCIe 连接。
+每块 TPU 芯片还通过 **PCIe** 连接到一个“专属”CPU 主机。以 `v5e` 为例，一个主机连接到一个 2×4 的 TPU 芯片块，主机与这 8 块芯片之间有 8 条 PCIe 连接。
 
 需要注意的是，要到达 DCN 主干网，数据必须先通过 PCIe，这意味着 DCN 通信甚至比 PCIe 还慢。
 
@@ -198,7 +198,7 @@ $$45\,\text{GB/s} \times 1\,\mu\text{s} = 45\,\text{KB}$$
 
 那么如何高效实现 All-Gather 呢？
 
-一种常见方法是使用环形算法。在看算法本身之前，让我们先理解这个"环"从何而来：
+一种常见方法是使用环形算法。在看算法本身之前，让我们先理解这个“环”从何而来：
 
 ![图 10：1D 双向环自然地出现在 16×16 v5e 环面的两条轴上。](../assets/images/articles/collective-operations/ring.png)
 
@@ -338,13 +338,13 @@ All-to-All 就是执行这种交换的集合操作：每个芯片将属于 Exper
 
 与使用近邻环面连接的 TPU 集群不同，GPU 集群通常组织为**分层交换网络（hierarchical switching network）**。
 
-在本文中，我将聚焦于 NVIDIA DGX H100 SuperPod **参考架构**——一个组织为"胖树（fat tree）"的 1024 GPU 集群。我稍后会解释"胖树"的含义。
+在本文中，我将聚焦于 NVIDIA DGX H100 SuperPod **参考架构**——一个组织为“胖树（fat tree）”的 1024 GPU 集群。我稍后会解释“胖树”的含义。
 
 我将仅关注计算架构（compute fabric）：即分布式训练期间用于 GPU 间通信的网络。我将忽略用于检查点、权重、日志和数据集的存储架构（storage fabric）；用于 InfiniBand 监控/管理的 UFM；以及用于集群运维的带内/带外管理架构。即构成一个功能性 NVIDIA 集群的其他子系统。
 
 以下是基础知识。
 
-第一个组织单元是**节点（node）**。在本节中，我用"节点"指代本地 NVLink / NVSwitch **纵向扩展（scale-up）域**。例如，一个 DGX H100 节点通过 NVLink 架构连接了 8 个 H100 GPU（而例如 GB200 NVL72 则拥有 72 个 GPU）。
+第一个组织单元是**节点（node）**。在本节中，我用“节点”指代本地 NVLink / NVSwitch **纵向扩展（scale-up）域**。例如，一个 DGX H100 节点通过 NVLink 架构连接了 8 个 H100 GPU（而例如 GB200 NVL72 则拥有 72 个 GPU）。
 
 !!! tip "术语说明"
     NVSwitch / NVLink 架构只是 NVIDIA 用来称呼连接 GPU 的高带宽交换机/互联的术语。
@@ -355,7 +355,7 @@ All-to-All 就是执行这种交换的集合操作：每个芯片将属于 Exper
 
 这种层次结构构成了一棵胖树。
 
-这种架构之所以称为"胖树"，是因为树越靠近根部越"胖"：上层拥有更大的聚合带宽，使得来自大量节点的流量不会坍缩到一个狭窄的瓶颈中。
+这种架构之所以称为“胖树”，是因为树越靠近根部越“胖”：上层拥有更大的聚合带宽，使得来自大量节点的流量不会坍缩到一个狭窄的瓶颈中。
 
 **完全胖树（full fat tree）**是这种思想的无超额订阅/特殊版本。在每个层级，上行链路带宽与下行注入带宽（injection bandwidth）匹配（这将在下图中变得更加清晰）。
 
@@ -536,7 +536,7 @@ All-Reduce 不会跨张量并行的 rank 执行。这些 rank 拥有不同的分
 
 呜呼，这篇写得真长！
 
-最初的想法是"让我做个四张图，分别覆盖 All-Gather、Reduce-Scatter、All-Reduce 和 All-to-All，应该一天就能搞定吧——对吧，对吧"，不知怎么变成了现在这个结果。
+最初的想法是“让我做个四张图，分别覆盖 All-Gather、Reduce-Scatter、All-Reduce 和 All-to-All，应该一天就能搞定吧——对吧，对吧”，不知怎么变成了现在这个结果。
 
 在这个过程中我意识到，只有当你理解了底层硬件拓扑时，集合算法才真正讲得通。TPU 相对容易理解一些，但我不能跳过 GPU——我太爱它们了。环很酷，但我也想理解树形算法。还有 SHARP，还有胖树，还有分层集合通信。:'）
 
@@ -563,8 +563,8 @@ subscribe
 
 ## 参考文献
 
-1. "TPU 8t and TPU 8i 技术深度解析"，[https://cloud.google.com/blog/products/compute/tpu-8t-and-tpu-8i-technical-deep-dive](https://cloud.google.com/blog/products/compute/tpu-8t-and-tpu-8i-technical-deep-dive)
-2. "TPU 拓扑可视化工具"，[https://tpu-visualizer.uc.r.appspot.com/](https://tpu-visualizer.uc.r.appspot.com/)
+1. “TPU 8t and TPU 8i 技术深度解析”，[https://cloud.google.com/blog/products/compute/tpu-8t-and-tpu-8i-technical-deep-dive](https://cloud.google.com/blog/products/compute/tpu-8t-and-tpu-8i-technical-deep-dive)
+2. “TPU 拓扑可视化工具”，[https://tpu-visualizer.uc.r.appspot.com/](https://tpu-visualizer.uc.r.appspot.com/)
 3. "How to Scale Your Model"，[https://jax-ml.github.io/scaling-book/](https://jax-ml.github.io/scaling-book/)
 4. "NVSwitch Hot Chips 2022"，[https://hc34.hotchips.org/assets/program/conference/day2/Network%20and%20Switches/NVSwitch%20HotChips%202022%20r5.pdf](https://hc34.hotchips.org/assets/program/conference/day2/Network%20and%20Switches/NVSwitch%20HotChips%202022%20r5.pdf)
 5. "How to Scale Your Model: GPUs / intra-node collectives"，[https://jax-ml.github.io/scaling-book/gpus/#intra-node-collectives](https://jax-ml.github.io/scaling-book/gpus/#intra-node-collectives)

@@ -7,11 +7,11 @@ _or: 光有 harness 工程还不够_
 
 ## 看来现在大家都开始搞循环了
 
-我们都在争先恐后地把 AI 编码推进生产环境。关于"循环工程（loop engineering）"已经有很多讨论，主流观点是：我们应该多写点循环。[^1]
+我们都在争先恐后地把 AI 编码推进生产环境。关于“循环工程（loop engineering）”已经有很多讨论，主流观点是：我们应该多写点循环。[^1]
 
 ![循环工程——只要多写点循环就行](../assets/images/articles/why-software-factories-fail/loop-engineering-shadow.png){: width="50%" }
 
-[StrongDM 写过他们的"熄灯软件工厂"](https://factory.strongdm.ai)：那里没有人读代码，也没有人写代码。
+[StrongDM 写过他们的“熄灯软件工厂”](https://factory.strongdm.ai)：那里没有人读代码，也没有人写代码。
 
 这个故事大致是这样的：
 
@@ -24,7 +24,7 @@ OpenAI 的 [Ryan Lopopolo](https://x.com/_lopopolo) [二月在文章里写过这
 
 ![OpenAI 的 Ryan Lopopolo 谈 harness 工程](../assets/images/articles/why-software-factories-fail/ryan-lop-shadow.png){: width="50%" }
 
-这些人确实都聪明得离谱，我非常尊重他们。但最刻薄的说法，是把这又当成了一个往"垃圾大炮"里继续灌 VC 钱的借口。
+这些人确实都聪明得离谱，我非常尊重他们。但最刻薄的说法，是把这又当成了一个往“垃圾大炮”里继续灌 VC 钱的借口。
 
 ### 进展嘛……就那样
 
@@ -32,7 +32,7 @@ OpenAI 的 [Ryan Lopopolo](https://x.com/_lopopolo) [二月在文章里写过这
 
 正如 [Matt Pocock](https://x.com/mattcpocockuk) 所说，[代码库正在以史无前例的速度崩坏](https://www.youtube.com/watch?v=3MP8D-mdheA)。
 
-我一直没能挖到 StrongDM 关于那个"暗黑工厂"到底运行得怎么样有任何定论性的数据或结论。那份[天气报告](https://factory.strongdm.ai/weather-report)在今年的二月到六月之间只有几条零星的更新。**编辑**——[7 月 23 日 Hacker News 上有人和团队聊过](https://news.ycombinator.com/item?id=49026625)——听起来我们可能很快就能看到更正式的更新了！
+我一直没能挖到 StrongDM 关于那个“暗黑工厂”到底运行得怎么样有任何定论性的数据或结论。那份[天气报告](https://factory.strongdm.ai/weather-report)在今年的二月到六月之间只有几条零星的更新。**编辑**——[7 月 23 日 Hacker News 上有人和团队聊过](https://news.ycombinator.com/item?id=49026625)——听起来我们可能很快就能看到更正式的更新了！
 
 [Faros AI 的人](https://www.faros.ai/research/ai-acceleration-whiplash)发了一份报告：自从我们[^1b] 大家在一二月用上这些 AI 编码工具以来，Pull Request 的评审质量大幅下滑。
 
@@ -43,29 +43,29 @@ OpenAI 的 [Ryan Lopopolo](https://x.com/_lopopolo) [二月在文章里写过这
 | ![Faros AI：合并前代码质量下降——评审评论 +25%、评论长度 +22.7%、31.3% 的 PR 完全跳过评审](../assets/images/articles/why-software-factories-fail/faros-code-review-shadow.png) | ![Faros AI：生产质量下降——每 PR 事故数 +242.7%、月度事故 +57.9%、每位开发者 bug 数 +54%](../assets/images/articles/why-software-factories-fail/faros-incidents-and-bugs-shadow.png) |
 |---|---|
 
-这份报告更多是相关性的信号，而非可验证的实锤[^6]；而这篇文章的整个立足点就是要警惕这些"垃圾数据"，但它给我的**感觉**在方向上是对的，这符合我的亲眼所见。
+这份报告更多是相关性的信号，而非可验证的实锤[^6]；而这篇文章的整个立足点就是要警惕这些“垃圾数据”，但它给我的**感觉**在方向上是对的，这符合我的亲眼所见。
 
-### "是你姿势不对"（其实不是）
+### “是你姿势不对”（其实不是）
 
-很多人会告诉你，这是个"技术问题（skill issue）"——如果你没拿到好结果，那是你自己的锅。
+很多人会告诉你，这是个“技术问题（skill issue）”——如果你没拿到好结果，那是你自己的锅。
 
-但无论你选择怎么……呃……"握"它，我向你保证，一定会有人告诉你：如果你狂堆 Token（token-maxxing）不奏效，那是你技术不行。你只需要再烧更多 Token，别去读代码就行。如果你觉得自己快上道了，我向你保证这只是成长过程中的一环。[去年夏天我也这么想](https://hlyr.dev/ace)。
+但无论你选择怎么……呃……“握”它，我向你保证，一定会有人告诉你：如果你狂堆 Token（token-maxxing）不奏效，那是你技术不行。你只需要再烧更多 Token，别去读代码就行。如果你觉得自己快上道了，我向你保证这只是成长过程中的一环。[去年夏天我也这么想](https://hlyr.dev/ace)。
 
-不幸的是，出于我的自尊心，我曾就"怎么握得更好"说过的某些蠢话被记录了下来，如今在 YouTube 上累计有了大约一百万的播放量。我在这里绝不是炫耀，我分享这些只是想说明：我**很长一段时间**以来都在深入研究使用编码智能体的最佳方式，并且发现了一些被很多人认为**确实有用**的东西。
+不幸的是，出于我的自尊心，我曾就“怎么握得更好”说过的某些蠢话被记录了下来，如今在 YouTube 上累计有了大约一百万的播放量。我在这里绝不是炫耀，我分享这些只是想说明：我**很长一段时间**以来都在深入研究使用编码智能体的最佳方式，并且发现了一些被很多人认为**确实有用**的东西。
 
 | [![面向编码智能体的高级上下文工程](https://img.youtube.com/vi/IS_y40zY-hc/hqdefault.jpg)](https://hlyr.dev/ace) | [![不准靠感觉——在复杂代码库中解决难题](https://img.youtube.com/vi/rmvDxxNubIg/hqdefault.jpg)](https://hlyr.dev/nva) | [![我们关于 RPI 的所有错误认知](https://img.youtube.com/vi/YwZR6tc7qYg/hqdefault.jpg)](https://hlyr.dev/qrspi-mlops) |
 |---|---|---|
 | [面向编码智能体的高级上下文工程](https://hlyr.dev/ace) | [不准靠感觉——在复杂代码库中解决难题](https://hlyr.dev/nva) | [我们关于 RPI 的所有错误认知](https://hlyr.dev/qrspi-mlops) |
 
-总之，我们被迫忍受的网上所有这些"再堆点 Token"的吆喝，其承诺简而言之就是：只要 harness 工程做到位，我们就能两头都占：
+总之，我们被迫忍受的网上所有这些“再堆点 Token”的吆喝，其承诺简而言之就是：只要 harness 工程做到位，我们就能两头都占：
 
 - 快 10 到 100 倍，
 - 高质量，而且
 - 再也没人需要做那个我们都讨厌的东西——代码评审。
 
-我们要做的全部，就是配置更多 linter，再往足够多的 PR 评审机器人上撒一点像"对抗式评审"这样的魔法词，我们的软件就会高高兴兴地自己构建出来，且不会出事故。
+我们要做的全部，就是配置更多 linter，再往足够多的 PR 评审机器人上撒一点像“对抗式评审”这样的魔法词，我们的软件就会高高兴兴地自己构建出来，且不会出事故。
 
-## 这根本不是"技术问题"
+## 这根本不是“技术问题”
 
 我想努力说服你的是：无论多少 harness 工程或循环至上（loopsmaxxing），都无法解决一个本质上是模型训练层面的问题。
 
@@ -74,10 +74,10 @@ OpenAI 的 [Ryan Lopopolo](https://x.com/_lopopolo) [二月在文章里写过这
 在这篇文章里，我会依次讲清楚：
 
 1. 软件工厂可以追溯回 1968 年，它是怎么演进的，AI 又如何改变了它
-2. 为什么模型能在轻松拿满基准分的同时，吐出成山的垃圾（即便是全新的"前沿"基准）
+2. 为什么模型能在轻松拿满基准分的同时，吐出成山的垃圾（即便是全新的“前沿”基准）
 4. **尽管如此**，你依然可以跑得相当快，而不至于把自己的代码库点着
 
-我想穿过每天冒出来的各种技能插件制造的炒作，以及那场"AI 精神病式狂堆 Token"的建议瘟疫，用概括性的语言谈谈**真正有效的方法**，而不引用任何特定的技能或框架。
+我想穿过每天冒出来的各种技能插件制造的炒作，以及那场“AI 精神病式狂堆 Token”的建议瘟疫，用概括性的语言谈谈**真正有效的方法**，而不引用任何特定的技能或框架。
 
 **视频版：** 这篇文章基于（并扩展了）[我在 AI Engineer World's Fair 2026 的主题演讲](https://www.youtube.com/watch?v=Ib5GBkD555M)。
 
@@ -95,19 +95,19 @@ _感谢 [@addyosmani](https://x.com/addyosmani)、[@CyrusNewDay](https://x.com/C
 
 ## 软件工厂简史
 
-我这辈子都在构建和研究软件工厂，但我最近才了解到：这个词最早能追溯到 [1968 年的一场 NATO 会议](http://homepages.cs.ncl.ac.uk/brian.randell/NATO/nato1968.PDF)——也正是那场会议给了我们"软件工程"这个词。
+我这辈子都在构建和研究软件工厂，但我最近才了解到：这个词最早能追溯到 [1968 年的一场 NATO 会议](http://homepages.cs.ncl.ac.uk/brian.randell/NATO/nato1968.PDF)——也正是那场会议给了我们“软件工程”这个词。
 
 自那以后我觉得最有趣的另一点，是美国国防部写过一份 [31 页的 pdf](https://dodcio.defense.gov/Portals/0/Documents/Library/DevSecOpsReferenceDesign.pdf)，讲 DoD 需要开始更好地使用 jenkins 之类的东西。
 
 ### 2022 年的软件工厂
 
-让我们把"软件工厂"的定义锚定在 2022 年，也就是 AI 之前。在一个典型的软件工厂里：
+让我们把“软件工厂”的定义锚定在 2022 年，也就是 AI 之前。在一个典型的软件工厂里：
 
 - **人来决定要构建什么**——工程师、PM、领导层共同推动愿景
-- **它进入一个跟踪系统**——Linear、Jira，随便什么：一个记录"需要发生什么"的状态机
+- **它进入一个跟踪系统**——Linear、Jira，随便什么：一个记录“需要发生什么”的状态机
 - **有人认领一个工单并构建它**——过程中大概会做一些手动/自动测试
 - **Pull Request**——自动检查、一个人评审代码，也许有人拉下来测一测
-- **有问题？回到"有人构建它"那一步**
+- **有问题？回到“有人构建它”那一步**
 - **发布到生产环境**——然后它和用户产生接触
 - **加上监控**——有一整个行业专门负责在出问题时凌晨三点呼叫工程师
 - **用户抱怨**——提需求、发现 bug、提交功能请求 → 回到团队，加进跟踪系统
@@ -142,7 +142,7 @@ _感谢 [@addyosmani](https://x.com/addyosmani)、[@CyrusNewDay](https://x.com/C
 
 ——今年大半时间都在解释他们如何搭建了一个能交付约** 75% 代码**的智能体工厂。
 
-智能体式工厂看起来主要就是把**"有人构建它"换成"一个智能体构建它"**——这里还有些别的东西，比如编排（orchestration）、一个 harness、一个沙箱、一个模型、computer use 等等。我不会深入这些细节，因为说真的我读这些已经读吐了，而你肯定也读吐了。
+智能体式工厂看起来主要就是把**“有人构建它”换成“一个智能体构建它”**——这里还有些别的东西，比如编排（orchestration）、一个 harness、一个沙箱、一个模型、computer use 等等。我不会深入这些细节，因为说真的我读这些已经读吐了，而你肯定也读吐了。
 
 ![智能体式软件工厂——一个智能体来构建它](../assets/images/articles/why-software-factories-fail/software-factory-agentic-1-wm-shadow.png){: width="70%" }
 
@@ -211,7 +211,7 @@ _感谢 [@addyosmani](https://x.com/addyosmani)、[@CyrusNewDay](https://x.com/C
 
 如果你认真试过几个月，你已经知道结局了。你会遇到至少一个难搞到智能体解决不了的问题——哪怕用上你最先进的 Prompt 和工作流。
 
-- 你做深度、带上下文的研究，把正确的部分汇总到"智能区"让模型分析
+- 你做深度、带上下文的研究，把正确的部分汇总到“智能区”让模型分析
 - 你让智能体用 10 种不同的方式尝试复现
 
 最终你不得不认命，去翻三个月前你就不读了的那个代码库，试图搞清楚哪里坏了。
@@ -222,13 +222,13 @@ _感谢 [@addyosmani](https://x.com/addyosmani)、[@CyrusNewDay](https://x.com/C
 - 你的用户怒了。
 - 而你，如果你和我差不多，会很痛苦——读着你放任流进系统的所有垃圾代码。
 
-第一次发生这种事时，我没当回事。尽管我刚花了将近两周在 Claude 的意面代码里刨来刨去，"冒险的下行风险抵得上那点速度"嘛。等到 11 月大概第三次发生时，我们认定与其这样不如重写，我的联合创始人花了**整整两周**在 VS Code 里（连 Cursor 都没用）手动把所有的模式敲了出来。
+第一次发生这种事时，我没当回事。尽管我刚花了将近两周在 Claude 的意面代码里刨来刨去，“冒险的下行风险抵得上那点速度”嘛。等到 11 月大概第三次发生时，我们认定与其这样不如重写，我的联合创始人花了**整整两周**在 VS Code 里（连 Cursor 都没用）手动把所有的模式敲了出来。
 
 ## 模型会随时间推移拉低代码库质量
 
 我想说清楚的是：模型有一个短板。它们无法随时间维护并提升代码库质量——除非有相当多的人工引导。[^3]
 
-我说"可维护性（maintainability）"，指的是那个具体的东西：当你想改动代码库的某一处，却极难不破坏另一处。这就是 [Martin Fowler 说的"霰弹式修改（shotgun surgery）"](https://refactoring.guru/smells/shotgun-surgery)。
+我说“可维护性（maintainability）”，指的是那个具体的东西：当你想改动代码库的某一处，却极难不破坏另一处。这就是 [Martin Fowler 说的“霰弹式修改（shotgun surgery）”](https://refactoring.guru/smells/shotgun-surgery)。
 
 关于可维护性我不会说太多。这方面有很多书你可以去读：
 
@@ -238,7 +238,7 @@ _感谢 [@addyosmani](https://x.com/addyosmani)、[@CyrusNewDay](https://x.com/C
 
 那么，为什么模型*做不到*软件可维护性？
 
-### "但模型从那以后肯定变强了吧"
+### “但模型从那以后肯定变强了吧”
 
 到这里你大概迫不及待想说：*可是 Dex，模型从七月以来肯定强多了吧*
 
@@ -249,9 +249,9 @@ _感谢 [@addyosmani](https://x.com/addyosmani)、[@CyrusNewDay](https://x.com/C
 
 ![解决一次性问题从 2025 到 2026 飙升；提升代码库质量几乎没动](../assets/images/articles/why-software-factories-fail/better-dimensions-wm-shadow.png){: height="380" }
 
-我没法证明这一点。你也证明不了。目前还没有衡量模型"维护代码库质量"能力的好基准。（关于它在往哪走，后面再说。）
+我没法证明这一点。你也证明不了。目前还没有衡量模型“维护代码库质量”能力的好基准。（关于它在往哪走，后面再说。）
 
-> **目前根本没有衡量模型"维护代码库质量"能力的好基准**
+> **目前根本没有衡量模型“维护代码库质量”能力的好基准**
 
 但如果你和编码智能体打过一阵交道——而且很多人正在发帖讲的就是这个——你大概已经有那个感觉了：它们倾向于随着时间把事情搞得更糟，让代码库更难在其中工作。
 
@@ -265,7 +265,7 @@ Claude Code 在不到一年里，收入从零干到了约 40 亿美元——如�
 
 这有点疯狂，因为当时已经有很多很好的 CLI 智能体了。[aider](https://aider.chat)、[cline](https://cline.bot)、[codebuff](https://codebuff.com)——都早于 Claude Code，都内置了相当棒的上下文工程，都带着你可能归功于 Claude Code 的那套相同工具集：read、write、edit、grep、bash。我用过它们。它们很好。但工具调用有时候就是会……失败——你会看着它在同一个 edit 上扑腾三次，然后自己把编辑器打开动手做。
 
-[2024 年的 SWE-Agent 论文](https://arxiv.org/abs/2405.15793) 阐述了工具形态上的微小变动会带来明显的差异，比如：在 ReadFile 的结果里带上行号，或者把一个 Edit 工具从"查找/替换"改成"按行范围编辑"。
+[2024 年的 SWE-Agent 论文](https://arxiv.org/abs/2405.15793) 阐述了工具形态上的微小变动会带来明显的差异，比如：在 ReadFile 的结果里带上行号，或者把一个 Edit 工具从“查找/替换”改成“按行范围编辑”。
 
 ![SWE-Agent 工具设计对比：无编辑工具 vs. 不带 lint 的编辑 vs. 带 lint 的编辑——工具形态的微小变动对智能体行为影响巨大](../assets/images/articles/why-software-factories-fail/swe-agent-tools-shadow.png){: width="70%" }
 
@@ -340,7 +340,7 @@ OpenAI 团队[在十一月的一场演讲](https://www.youtube.com/watch?v=wVl6Z
 
 ![一个 SWE-bench Multilingual 任务如何被评分，以真实的 fastlane 行为例：智能体拿到 bug 报告和代码库，写补丁，然后在沙箱里把基准的测试补丁叠加上去运行——通过得 1，否则得 0](../assets/images/articles/why-software-factories-fail/bench-task-wm-shadow.png)
 
-**题外话**——基准不是验证器——事实上它们必须彼此隔离（别在测试集上训练，等等等等）——我主要想借此传达"评判一条编码智能体轨迹质量"的形态及其局限。
+**题外话**——基准不是验证器——事实上它们必须彼此隔离（别在测试集上训练，等等等等）——我主要想借此传达“评判一条编码智能体轨迹质量”的形态及其局限。
 
 模型是怎么得到正确答案的，无关紧要。只要测试通过，我们就赢了，但侵蚀代码库可维护性这件事，**没有任何代价**。
 
@@ -354,7 +354,7 @@ OpenAI 团队[在十一月的一场演讲](https://www.youtube.com/watch?v=wVl6Z
 
 ![偷懒的类型强转](../assets/images/articles/why-software-factories-fail/bad-code-2-shadow.png){: width="50%" }
 
-## 验证质量比"测试是否通过"难上数个数量级
+## 验证质量比“测试是否通过”难上数个数量级
 
 跑测试能在大约几秒内给你一个干净的通过或失败。这就是为什么 RL 能跑上百万次循环去优化每一次模型生成。
 
@@ -364,11 +364,11 @@ OpenAI 团队[在十一月的一场演讲](https://www.youtube.com/watch?v=wVl6Z
 
 > **测试在几秒内给你反馈，但糟糕架构的代价函数是用几周、几个月、甚至几年来衡量的**
 
-![软件是在推进过程中不断发现问题的，但即便大多数现代基准也会在一开始就把整个问题摊开——没有理由去优化"以后是否容易改/调"](../assets/images/articles/why-software-factories-fail/sota-changes-wm-shadow.png){: width="70%" }
+![软件是在推进过程中不断发现问题的，但即便大多数现代基准也会在一开始就把整个问题摊开——没有理由去优化“以后是否容易改/调”](../assets/images/articles/why-software-factories-fail/sota-changes-wm-shadow.png){: width="70%" }
 
 糟糕的设计，是当今基准唯一没法评的东西。我知道，我知道，RL ≠ 基准，但如果这能在 RL 里被解决，我相当确信它也会开始体现在我们基准的设计方式上。
 
-无论如何，我个人不信任当今任何基准上的改进，把它们当作"模型突然善于不往你代码库里灌垃圾"的指标。
+无论如何，我个人不信任当今任何基准上的改进，把它们当作“模型突然善于不往你代码库里灌垃圾”的指标。
 
 ## 前沿模型在变好，只是很慢
 
@@ -376,11 +376,11 @@ OpenAI 团队[在十一月的一场演讲](https://www.youtube.com/watch?v=wVl6Z
 
 我觉得方向对的几个努力：
 
-- [SWE-Marathon](https://www.swe-marathon.org/)（Abundant AI）：约 400 小时的任务，比如"把整个 Excel 克隆出来，每个功能都要"——用的是复合奖励通道，而非单个通过/失败位
+- [SWE-Marathon](https://www.swe-marathon.org/)（Abundant AI）：约 400 小时的任务，比如“把整个 Excel 克隆出来，每个功能都要”——用的是复合奖励通道，而非单个通过/失败位
 - [DeepSWE](https://deepswe.datacurve.ai/blog/deepswe)（Datacurve）：在真实世界里从未真正构建过的 OSS 仓库上的大任务，因此从构造上就不可能已经躺在训练集里（解决了污染问题，但没解决质量问题）
 - [Frontier Code](https://cognition.com/blog/frontier-code)（Cognition）：多 PR 任务，以及一个很巧妙的确定性评估质量的做法——它惩罚模型写出在补丁前代码上不会失败的测试（如果你从没听过[变异测试](https://en.wikipedia.org/wiki/Mutation_testing)，那你有段好玩的旅程在前面等着你[^5]）。它还**在 diff 上跑一个评判模型（judge model）来检查代码质量规则**。
 
-![Frontier Code：人类把 issue 历史整理成某个 SHA 上的 issue + 代码库、一个黄金解法和代码质量规则——智能体的代码由一个验证器、回归测试、评判模型，以及"新测试在补丁前代码上是否失败"来打分](../assets/images/articles/why-software-factories-fail/frontier-code-wm-shadow.png){: width="70%" }
+![Frontier Code：人类把 issue 历史整理成某个 SHA 上的 issue + 代码库、一个黄金解法和代码质量规则——智能体的代码由一个验证器、回归测试、评判模型，以及“新测试在补丁前代码上是否失败”来打分](../assets/images/articles/why-software-factories-fail/frontier-code-wm-shadow.png){: width="70%" }
 
 但一个模型能评判质量，也就到这了。
 
@@ -415,7 +415,7 @@ OpenAI 团队[在十一月的一场演讲](https://www.youtube.com/watch?v=wVl6Z
 
 一切都从产品评审开始：一份简短的文档，钉死我们*在构建什么*以及*为什么*。目标是把两句话或一段长长的语音碎碎念，变成某种半结构化的东西。
 
-首先，我们在**要解决的问题**上对齐——真正的用户痛点，用用户自己的话。其次，**成功长什么样**——发布之后我们能读到什么，来判定这件事值得做。理想情况下这是个用户层面的结果，比如"能用更少时间完成 XYZ 工作流"，或者"更早到达上手里程碑 ABC"。有时它更底层，比如某个错误率或延迟数字，有时仅仅是"关于 X 的支持工单停了"。
+首先，我们在**要解决的问题**上对齐——真正的用户痛点，用用户自己的话。其次，**成功长什么样**——发布之后我们能读到什么，来判定这件事值得做。理想情况下这是个用户层面的结果，比如“能用更少时间完成 XYZ 工作流”，或者“更早到达上手里程碑 ABC”。有时它更底层，比如某个错误率或延迟数字，有时仅仅是“关于 X 的支持工单停了”。
 
 我们尽量让这东西牢牢扎根在产品空间，而非技术空间。作为一个一只脚在产品的世界、一只脚在技术世界的人，我经常发现自己会飘进技术细节。这时候，我会尽量把它记下来留到后面阶段，回到用户实际体验到什么。如果技术决策卡住了产品决策，那我们就把已有的定下来，进入架构，或者做更多[关于可行性的原型研究](https://www.youtube.com/watch?v=Zx_GOhGik0o)。
 
@@ -426,9 +426,9 @@ OpenAI 团队[在十一月的一场演讲](https://www.youtube.com/watch?v=wVl6Z
 | ![产品评审文档：用 JSON 工作流大纲定义步骤和出口](../assets/images/articles/why-software-factories-fail/product-review-workflow-json-shadow.png) | ![HTML 模型：新任务屏幕，带工作流步骤的图预览](../assets/images/articles/why-software-factories-fail/product-review-mockup-new-task-shadow.png) | ![HTML 模型：智能体停下时聊天内的交接建议](../assets/images/articles/why-software-factories-fail/product-review-mockup-handoffs-shadow.png) |
 |---|---|---|
 
-当然，不是所有东西都要做产品评审。一次文案微调、一个一次性的脚本、一个复现明显的 bug——这些我们仍然直接丢给智能体一把过。这是给那些"智能体误解我们意图代价很高"的改动用的。
+当然，不是所有东西都要做产品评审。一次文案微调、一个一次性的脚本、一个复现明显的 bug——这些我们仍然直接丢给智能体一把过。这是给那些“智能体误解我们意图代价很高”的改动用的。
 
-对于本文以及该系列的所有文档，我们都做"作者选择加入"的评审。如果你想在评审时省时间，就挑那个本来会评审 PR 的人，和他一起过一遍产品/技术规格，要么异步地通过文档评论（我们用自己的 HumanLayer 做这个，但你同样可以轻松地在 GitHub/Notion/Plannotator 等里做）。
+对于本文以及该系列的所有文档，我们都做“作者选择加入”的评审。如果你想在评审时省时间，就挑那个本来会评审 PR 的人，和他一起过一遍产品/技术规格，要么异步地通过文档评论（我们用自己的 HumanLayer 做这个，但你同样可以轻松地在 GitHub/Notion/Plannotator 等里做）。
 
 ### 系统架构
 
@@ -472,7 +472,7 @@ CREATE TABLE resource (
 -- SELECT ... FROM ...
 ```
 
-Mermaid 在这里没问题，但它有时过度，有时会把你骗进一种"我们已经对齐了"的虚假安全感。架构的杠杆相当高，而且有很多潜在的、糟糕的模型习惯能在这个阶段被提前拦下。但它不足以产出高质量代码。为此我们需要**程序设计**。
+Mermaid 在这里没问题，但它有时过度，有时会把你骗进一种“我们已经对齐了”的虚假安全感。架构的杠杆相当高，而且有很多潜在的、糟糕的模型习惯能在这个阶段被提前拦下。但它不足以产出高质量代码。为此我们需要**程序设计**。
 
 ### 程序设计 {#程序设计}
 
@@ -484,7 +484,7 @@ Mermaid 在这里没问题，但它有时过度，有时会把你骗进一种"�
 
 我们第一版的程序设计技能很烂。难读，累人。我们试过 mermaid，它有其位置，但我们**真正喜欢**的，是用伪代码做的轻量可视化：
 
-**调用栈树**，用于任何编排或控制流的改动。当有意思的部分是"正在变化的东西"时，用 diff 语法：
+**调用栈树**，用于任何编排或控制流的改动。当有意思的部分是“正在变化的东西”时，用 diff 语法：
 
 ```diff
  entrypoint
@@ -532,9 +532,9 @@ resolveTarget(items: Item[], cursor: Cursor) -> ItemId | null
 
 ### 垂直切片
 
-接下来我们喜欢做我称之为"垂直切片（vertical slices）"的东西——Matt Pocock 和我在 [2026 年一月的直播里聊过垂直切片或"示踪子弹（tracer bullets）"](https://www.youtube.com/live/NKu3T9FUjmU?si=6BGnZLOkmuIPTjzh&t=2230)——它也被称作[示踪子弹](https://basecamp.com/shapeup/3.2-chapter-11#integrate-one-slice)。
+接下来我们喜欢做我称之为“垂直切片（vertical slices）”的东西——Matt Pocock 和我在 [2026 年一月的直播里聊过垂直切片或“示踪子弹（tracer bullets）”](https://www.youtube.com/live/NKu3T9FUjmU?si=6BGnZLOkmuIPTjzh&t=2230)——它也被称作[示踪子弹](https://basecamp.com/shapeup/3.2-chapter-11#integrate-one-slice)。
 
-模型喜欢我所谓的"水平计划（horizontal plans）"——按技术栈顺序做事：
+模型喜欢我所谓的“水平计划（horizontal plans）”——按技术栈顺序做事：
 
 1. 数据库迁移（Database Migrations）
 2. 服务层（Service Layer）
@@ -543,7 +543,7 @@ resolveTarget(items: Item[], cursor: Cursor) -> ItemId | null
 
 [▶ 观看演示视频](https://github.com/user-attachments/assets/f9cf7cb7-3baf-48e2-a5dc-59b5fffab614)
 
-实践中，这意味着你在做的过程中没有真正的方式去"触碰"这个方案。你可以用代码测试东西，但对我构建过的几乎任何功能来说，读测试只是个开始，而在浏览器里拉起点东西、或者边做边用 curl 打它，一直是我工作流里频繁的一部分。
+实践中，这意味着你在做的过程中没有真正的方式去“触碰”这个方案。你可以用代码测试东西，但对我构建过的几乎任何功能来说，读测试只是个开始，而在浏览器里拉起点东西、或者边做边用 curl 打它，一直是我工作流里频繁的一部分。
 
 在 AI 之前，任何人在不中途检查一下**某些东西**的情况下，写出 2000+ 行甚至 500 行代码，都是罕见的。
 
@@ -591,11 +591,11 @@ resolveTarget(items: Item[], cursor: Cursor) -> ItemId | null
 
 另一方面，如果一个 Pull Request 哪怕需要 20% 的返工（这已经很宽容了，我会说大多数 AI 一把过的 PR 更接近 50%），那对提交者**和**评审者都是一种**智力负担**和**情绪负担**。（即便提交者是 AI，多半也有人发起了这项工作、或者 vibe 打磨过 AI 的结果，或者至少，关心结果。）
 
-为了省你的时间（我们快到结尾了），我在一条支线里更啰嗦地聊过这个：["时间都去哪了"](https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/side-quests/where-does-the-time-go.md)
+为了省你的时间（我们快到结尾了），我在一条支线里更啰嗦地聊过这个：[“时间都去哪了”](https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/side-quests/where-does-the-time-go.md)
 
 ## 约束理论（2026 版）
 
-很容易对这里的核心理念感到有点丧气："眼下我们被困在读代码这件事里"。
+很容易对这里的核心理念感到有点丧气：“眼下我们被困在读代码这件事里”。
 
 我曾为一个世界兴奋过：我们只要提需求、让模型开做、不读代码，就能得到漂亮的生产级软件，它随时间演进、不会变烂。
 
@@ -624,7 +624,7 @@ resolveTarget(items: Item[], cursor: Cursor) -> ItemId | null
 
 我们在做 [humanlayer.com](https://humanlayer.com?utm_source=wsff)，一个智能体式 IDE 与协作平台，帮你在维持人类（或非常接近人类）级别的代码质量的同时，快 2–3 倍。
 
-我们朝着两个想法努力："你软件工厂的积木"，以及"更好的、用于软件可维护性的验证器"（也许还有更好的模型）。
+我们朝着两个想法努力：“你软件工厂的积木”，以及“更好的、用于软件可维护性的验证器”（也许还有更好的模型）。
 
 HumanLayer 对最多 3 人的小团队免费，如果你想帮忙上手，可以来我们的 [discord](https://hlyr.dev/discord) 待着，或者给我们写信 [founders@humanlayer.dev](mailto:founders@humanlayer.dev)。
 

@@ -15,7 +15,7 @@
 
 TurboQuant 是 Amir Zandieh、Majid Daliri、Majid Hadian、Vahab Mirrokni（Google Research）在一系列论文中提出的 KV Cache 压缩方法（AAAI 2025 / AISTATS 2026 / ICLR 2026），将两个核心技术——PolarQuant（随机预处理 + 极坐标变换）和 QJL（量化 Johnson-Lindenstrauss 变换）——组合在一起，在保持精度的同时实现 4.57 到 6.40 倍的压缩比。
 
-这篇文章之所以值得深入阅读，是因为它不只是"又一个量化方案"，而是从底层原理出发，解释了为什么标准量化在 KV Cache 上会失败，然后分别用两个优雅的数学工具来解决两个不同的问题：PolarQuant 用随机预处理（random preconditioning）和极坐标变换（polar transformation）消除异常值（outlier）并消除归一化开销，QJL 用 1-bit 符号量化的 Johnson-Lindenstrauss 变换修正量化偏差、实现零额外存储开销。两者结合后，不需要任何训练数据或校准过程（data-oblivious），就能在 3.5 比特精度下达到零精度损失，且接近信息论下界仅 2.7 倍。
+这篇文章之所以值得深入阅读，是因为它不只是“又一个量化方案”，而是从底层原理出发，解释了为什么标准量化在 KV Cache 上会失败，然后分别用两个优雅的数学工具来解决两个不同的问题：PolarQuant 用随机预处理（random preconditioning）和极坐标变换（polar transformation）消除异常值（outlier）并消除归一化开销，QJL 用 1-bit 符号量化的 Johnson-Lindenstrauss 变换修正量化偏差、实现零额外存储开销。两者结合后，不需要任何训练数据或校准过程（data-oblivious），就能在 3.5 比特精度下达到零精度损失，且接近信息论下界仅 2.7 倍。
 
 ## 为什么内存股票暴跌了
 
@@ -174,7 +174,7 @@ Scale 因子占总存储的 80%。
 
 PolarQuant 的核心思想极其优雅：**在量化之前，先用随机正交矩阵预处理（precondition）所有向量，再将其转换为极坐标表示进行量化**。随机预处理使得原本集中在少数维度的异常值能量被均匀分散到所有维度上；而极坐标变换后的角度分量呈现出紧凑、高度集中且解析可计算的分布，从而**消除了传统量化方法中对显式归一化（存储 scale 和 zero point）的需求**，实现了真正的零归一化开销。
 
-为便于理解核心原理，本文先用正交旋转 + 统一标量量化的简化视角来讲解。实际论文中 PolarQuant 使用的是递归极坐标分解算法对角度进行量化，但两者在"随机预处理消除异常值"这一关键洞察上是一致的。
+为便于理解核心原理，本文先用正交旋转 + 统一标量量化的简化视角来讲解。实际论文中 PolarQuant 使用的是递归极坐标分解算法对角度进行量化，但两者在“随机预处理消除异常值”这一关键洞察上是一致的。
 
 ### 构造旋转矩阵
 
@@ -857,7 +857,7 @@ KV cache 压缩比           4.57×（3.5-bit）到 6.40×（2.5-bit）
 
 ## 补充：PolarQuant 的完整数学细节
 
-本文正文采用"正交旋转 + 统一标量量化"的简化视角来讲解 PolarQuant 的核心直觉。本节补充 PolarQuant 论文中实际使用的递归极坐标分解算法、角度集中现象、Codebook 构建流程，以及与现有工业方案 NVFP4 的对比。
+本文正文采用“正交旋转 + 统一标量量化”的简化视角来讲解 PolarQuant 的核心直觉。本节补充 PolarQuant 论文中实际使用的递归极坐标分解算法、角度集中现象、Codebook 构建流程，以及与现有工业方案 NVFP4 的对比。
 
 参考来源：[I Spent 31 Hours on the Math Behind TurboQuant So You Don't Have To (Baseten)](https://www.baseten.co/blog/i-spent-31-hours-on-the-math-behind-turboquant-so-you-dont-have-to/)
 

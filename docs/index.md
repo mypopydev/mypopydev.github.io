@@ -20,7 +20,7 @@ Simon Willison《Agentic Engineering Patterns》系列的 15 篇中文译文，�
 - [循环工程设计模式（10 Loop Engineering Design Patterns）](./articles/loop-engineering-design-patterns-zh.md)
 - [如何与 AI 协作并实现复利增长（Working with AI）](./articles/working-with-ai-zh.md)
 - [智能体循环详解：从 ReAct 到循环工程（Agentic Loops Explained）](./articles/agentic-loops-explained-zh.md)
-- [Ralph Wiggum 当"软件工程师"（Ralph Loop 技术）](./articles/ralph-wiggum-zh.md)
+- [Ralph Wiggum 当“软件工程师”（Ralph Loop 技术）](./articles/ralph-wiggum-zh.md)
 - [软件工厂为何失败（Why Software Factories Fail）](./articles/why-software-factories-fail-zh.md)
 - [构建 AI 智能体实用指南（A practical guide to building agents）](./articles/a-practical-guide-to-building-agents-zh.md)
 - [Jev 带来了一种新形态的 LLM——System One，也就是决策模型](./articles/jev-decision-models-zh.md)
@@ -82,13 +82,13 @@ TPU 与 GPU 集群内部的集合通信（All-Gather、All-Reduce、All-to-All �
 
 AI 对纯数学研究影响的讨论。
 
-- ["AI 时代，纯数学研究的未来是什么？"](./articles/pure-math-research-in-the-age-of-ai-zh.md)
+- [“AI 时代，纯数学研究的未来是什么？”](./articles/pure-math-research-in-the-age-of-ai-zh.md)
 
 ### 📜 数学考证
 
 近代数学术语汉译、书证考据与定名过程的研究笔记。
 
-- ["齐次"是怎么成为中文数学术语的？](./articles/homogeneous-chinese-translation-etymology-zh.md)
+- [“齐次”是怎么成为中文数学术语的？](./articles/homogeneous-chinese-translation-etymology-zh.md)
 
 ### 📘 向量（中译本）
 

@@ -43,4 +43,4 @@
 
 ---
 
-**术语约定**：Agentic Engineering 译为"智能体工程"，Coding Agent 译为"编码智能体"。完整术语表见 [术语表与翻译约定](../../resources/agentic_engineering_translation_glossary_style_guide_template.md)。
+**术语约定**：Agentic Engineering 译为“智能体工程”，Coding Agent 译为“编码智能体”。完整术语表见 [术语表与翻译约定](../../resources/agentic_engineering_translation_glossary_style_guide_template.md)。

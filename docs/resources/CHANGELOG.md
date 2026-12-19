@@ -10,15 +10,16 @@
 - 译者注 6 条：抓取与逐块结构化方式（17 P + 1 H2）、图片本地化边界、原文笔误与口语、术语首现对照、数据清单、链接处理（原文正文无外链，站点导航按惯例不译入）
 - 版权：原文页面正文、站脚导航与 `<head>` 元数据均未标注开放许可，按作者保留所有权利如实记录；署名原作者并链接原文，非官方中文翻译、仅作学习交流
 - 引号规范化：按术语表 §6.8，正文 2 处中文语境引号改用中文弯引号；引用英文原文标题（"Limits of code generation" / "Recap"）与 HTML 标签属性保留 ASCII 直双引号，直角引号清零
-
-- 校验：逐块结构顺序比对通过；封面图相对路径与落盘文件对齐；`mkdocs build --strict` 通过
+- 全站引号规范化（按术语表 §6.8）：33 篇文档共 697 对中文语境 ASCII 直引号统一为中文弯引号 “ ”；CHANGELOG 历史条目 2 处直角引号改为弯引号；`mkdocs.yml` nav 的 2 处中文语境引号同步调整
+- 规范化保留边界：1499 对纯英文/数字引号（含 218 对纯数字/符号，如 "60%"）、410 处 HTML 属性 `title="英文原版第 ii 页"`、18 处 admonition 标题、代码块与行内代码、YAML 键名与 CSS 媒体查询，以及术语表 §6.8 条文中说明禁止用法的直角引号示例，均保留 ASCII 直双引号不动
+- 校验：逐块结构顺序比对通过；封面图相对路径与落盘文件对齐；全站 diff 复核仅引号字符变化、代码块与行内代码逐字不变、中文语境 ASCII 引号残留 0；`mkdocs build --strict` 通过
 
 ### 2026-12-13
 - 新增译文：你的野心是智能体的瓶颈（Your Ambition is your Agent's Bottleneck.，Addy Osmani，2026-12-02，16 min read）
 - 收录 X 长文全文翻译（导语 + 13 个小节、65 段正文、12 条列表项、18 张配图、3 个正文外链），置于 `docs/articles/your-ambition-is-your-agents-bottleneck-zh.md`；正文结构化为 108 个块（13 H3 + 65 P + 12 LI + 18 FIG），Inline 逐块翻译，无删节
 - 导航：智能体工程 > 独立译文（新增一篇，紧接《大象、金鱼与软件工程的黄金新时代（EGM）》）；`docs/index.md` 首页智能体工程区块同步补入口
 - 配图本地化：下载正文全部 18 张 pbs.twimg.com 大图至 `docs/assets/images/articles/ambition-bottleneck/`，编号 01–18 与原文 FIG 顺序一一对应；原图英文文字未改动，保留作对照
-- 图内文字补译：6 张表格图（04/06/07/10/13/15）按原图转写为中文 Markdown 表格；17 号 Prompt 图按术语表 §6.3 逐字转写 3 段英文 Prompt 并补中文解释；其余 11 张补中文描述性图注与英文标签中译。中文补充均标注"译者补充的中文对照，以原图英文为准"
+- 图内文字补译：6 张表格图（04/06/07/10/13/15）按原图转写为中文 Markdown 表格；17 号 Prompt 图按术语表 §6.3 逐字转写 3 段英文 Prompt 并补中文解释；其余 11 张补中文描述性图注与英文标签中译。中文补充均标注“译者补充的中文对照，以原图英文为准”
 - 完整保真：保留全部链接（Felix Rieseberg 文章 1 次、Booking.com 2 次，原 URL 不变）与全部量化数据（10-100x、2x/5x/10x/100x、1000x、3x、1900/1920s/1990、30 天/90 天、除以 30、40 小时、十三个月、50 项 backlog 与 45/5、20 次实验、10→5→2-3→1 漏斗、5 用户测试、1000 多个测试、15%/30 天、1985 Intel、1x/10x、回滚率、AI 1% / AI-assisted 0% / Human 99% 等）
 - 译者注 6 条：抓取与 108 块结构化方式、图片本地化边界、原文笔误与口语、术语首现对照、数据清单、链接处理
 - 版权：X 文章页未声明开放许可（无 CC 标注），按作者保留所有权利如实记录；署名原作者并链接原文，非官方中文翻译、仅作学习交流
@@ -33,10 +34,10 @@
 - 抓取说明：原站返回 Cloudflare 403，经阅读器代理取得正文；代理输出中夹带的 Medium 订阅组件文字已剔除，紧随其后的正文段落完整保留
 - 译者注 6 条：抓取方式、Prompt 处理与规范 URL（不插入 `?sk=`）、原文笔误与排版、术语（EGM / 设计就是新的代码 / shift left / slop / Jevons 悖论等）、数据清单、外部链接
 - 版权：Medium 页面未声明开放许可，按保留所有权利如实记录
-- 首页补齐：`docs/index.md` 的「专题阅读」为手工维护列表，此前只更新导航与 CHANGELOG、未同步首页，累计缺 13 篇文章链接；本次按 `mkdocs.yml` nav 分组顺序全部补齐
+- 首页补齐：`docs/index.md` 的“专题阅读”为手工维护列表，此前只更新导航与 CHANGELOG、未同步首页，累计缺 13 篇文章链接；本次按 `mkdocs.yml` nav 分组顺序全部补齐
 - 首页区块调整：智能体工程 +4（软件工厂为何失败、构建 AI 智能体实用指南、Jev 决策模型、大象金鱼）、深度学习 +5（苦涩的教训、引导式解码、两篇 einsum、SynthID），另新增 4 个板块——训练系统与集群、编程语言与 AI、智能时代（Intelligence Age）、数学与 AI（各 1 篇）
 - 校验：首页正文文章链接数由 22 → 35，与 nav 中 `articles/` 条目数一致；`mkdocs build --strict` 通过
-- 首页新增《向量（中译本）》入口：📘 区块置于「数学考证」之后，含整书简介、落地页按钮（`books/vector-zh/index.md`）与 A4 330 页 PDF 下载链接；此前该书仅在导航有专门板块、首页无入口
+- 首页新增《向量（中译本）》入口：📘 区块置于“数学考证”之后，含整书简介、落地页按钮（`books/vector-zh/index.md`）与 A4 330 页 PDF 下载链接；此前该书仅在导航有专门板块、首页无入口
 
 ### 2026-11-07
 - 新增译文：用 SynthID 标记 AI 生成图像（Tagging AI-generated images with SynthID，Radosław Kołacki，2026-01-21）
@@ -68,7 +69,7 @@
 - 完整保真：保留全部链接（TypeSafe AI/Jev、GPT-5 Nano、llm-prices、Bernoulli 分布、Jev 1.13 jaggedness、jevchat、jev-leftpad 含行号锚点、jev-2048、Kev、JevBench、llm-typesafe README）与全部数字（$0.042/M Token、GPT-5 Nano $0.05/M、100 条 BM25 候选、0.8B/4B/9B、Qwen 3.5）
 - 代码块：`llm -m jev … -s …` Shell 示例原样保留
 - 译者注 6 条：System One 命名（不作断言）、Noul = Bernoulli 缩写、jaggedness、left-pad 事件、death crystal 出处、术语首现英文对照
-- 版权：原文页面正文、站脚与 `/about/` 均未标注开放许可，已按"保留所有权利"如实记录
+- 版权：原文页面正文、站脚与 `/about/` 均未标注开放许可，已按“保留所有权利”如实记录
 
 ### 2026-10-05
 - 新增译文：引导式解码在 vLLM 与 SGLang 上的性能（Guided Decoding Performance on vLLM and SGLang，Eunik Park / SqueezeBits，2025-09-16）
@@ -77,7 +78,7 @@
 - 配图本地化：下载原文全部 8 张图（Figure 1–7 与 Table 1）至 `docs/assets/images/articles/guided-decoding-performance/`，源站返回 webp，统一转为 PNG
 - 表 1（JSONSchemaBench 语法创建结果）原为图片，另按原图转写为 Markdown 表格附于文中；原图数据集名印作 `JsomSchemaStore`（疑为 `JsonSchemaStore` 缺字）按原样保留，并在译者注中说明
 - 完整保真：保留全部量化数据（72% / 100%、90–94% / 96% / 98.2%、2.21%、0.12%、61.1%、20–25 个百分点、并发 1→512、10 秒超时、1,000 条请求、Qwen3-8B/32B TP2、H100 80GB HBM3、Xeon 8480+、480 GiB、vLLM `v0.10.0`、SGLang `0.5.0rc0`、xgrammar `0.1.21`、llguidance `0.7.30` 等）
-- 译者注：记录原文"数据集"一节末尾的孤立字样 "Grammar Compilation Robustness"（疑为排版残留，未予保留）与 `"h"overing`/`withzero`/`lowerTPOT` 等原文粘连拼写（按语义修正）
+- 译者注：记录原文“数据集”一节末尾的孤立字样 "Grammar Compilation Robustness"（疑为排版残留，未予保留）与 `"h"overing`/`withzero`/`lowerTPOT` 等原文粘连拼写（按语义修正）
 - 术语首现附英文：引导式解码（guided decoding / structured output / constrained decoding）、语法后端（grammar backend）、token 掩码（token mask）、DFA、前缀树（trie）、预计算、预填充（prefill）、TPOT、输出退化（degeneration）
 
 ### 2026-09-27
@@ -213,14 +214,14 @@
 
 **新增“数学考证”栏目**
 
-- 收录《"齐次"一词在中文数学术语中的形成》一文，置于 `docs/articles/homogeneous-chinese-translation-etymology-zh.md`
+- 收录《“齐次”一词在中文数学术语中的形成》一文，置于 `docs/articles/homogeneous-chinese-translation-etymology-zh.md`
 - 导航与首页增加“数学考证”入口
 
 ## 2026-04-06
 
 **个人站点化改造**
 
-- 站点名称从"技术专题与研究笔记"更名为"Barry's Tech Notes"
+- 站点名称从“技术专题与研究笔记”更名为"Barry's Tech Notes"
 - 首页重写为面向读者的欢迎页，不再是项目说明文档
 - 导航结构精简为三大板块：智能体工程 / 深度学习 / 关于
 - 移除导航中的内部维护文档（站点结构约定、公式约定、发布说明、研究报告），改为仅供仓库维护参考

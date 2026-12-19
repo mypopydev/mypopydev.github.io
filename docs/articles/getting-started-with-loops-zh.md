@@ -1,6 +1,6 @@
 # 循环入门（Getting started with loops）
 
-最近关于"设计循环（designing loops）"而非给编码智能体下 Prompt 的讨论很多。如果你在 X 上花点时间想弄清楚"循环"究竟是什么，会发现各种说法都有。
+最近关于“设计循环（designing loops）”而非给编码智能体下 Prompt 的讨论很多。如果你在 X 上花点时间想弄清楚“循环”究竟是什么，会发现各种说法都有。
 
 在 Claude Code 团队，我们把**循环定义为：智能体不断重复工作周期，直到满足某个停止条件**。我们按以下维度把循环分成几类：
 
@@ -20,7 +20,7 @@
 
 你发出的每条 Prompt 都会开启一个手动循环，由你来主导每一轮。Claude 收集上下文、采取行动、检查自己的工作，必要时重复，最后给出回应。我们把这称为智能体式循环（agentic loop）。
 
-例如，你让 Claude 创建一个"点赞"按钮。它会读取你的代码、做出修改、运行测试，然后交回一个它_认为_能用的结果。接着由你手动检查成果，再写下一条 Prompt。
+例如，你让 Claude 创建一个“点赞”按钮。它会读取你的代码、做出修改、运行测试，然后交回一个它_认为_能用的结果。接着由你手动检查成果，再写下一条 Prompt。
 
 你可以通过编写 `SKILL.md` 将你的手动步骤固化下来，从而改进验证环节，让 Claude 能够端到端地自查更多工作。（关于如何选择 skills、hooks 和 subagents 来做这类自动化，可参阅我们的[驾驭 Claude Code](https://claude.com/blog/steering-claude-code-skills-hooks-rules-subagents-and-more) 指南。）其中应包含工具或连接器，让 Claude 能够_看见_、_度量_或与结果_交互_。检查越量化，Claude 自我验证就越容易。
 
@@ -51,13 +51,13 @@ description: Verify any UI change end-to-end before declaring it done.
 - **触发方式**：实时中的手动 Prompt。
 - **停止标准**：目标达成，**或**达到最大轮次。
 - **最佳用途**：具有可验证退出标准的任务。
-- **用量控制**：设定明确的完成标准与显式轮次上限，例如"尝试 5 次后停止"。
+- **用量控制**：设定明确的完成标准与显式轮次上限，例如“尝试 5 次后停止”。
 
-有些时候，单轮并不够，尤其是较复杂的任务。智能体在能够迭代时会表现更好。你可以用 `/goal` 来定义"完成"长什么样，从而延长 Claude 持续迭代的时间。
+有些时候，单轮并不够，尤其是较复杂的任务。智能体在能够迭代时会表现更好。你可以用 `/goal` 来定义“完成”长什么样，从而延长 Claude 持续迭代的时间。
 
-一旦你定义了成功标准，Claude 就无需自行判断"够好了吗"而提前结束循环。每次 Claude 试图停下时，一个评估模型（evaluator model）会检查你的条件，并在目标达成前（或达到你设定的轮次前）把它打回去继续工作。
+一旦你定义了成功标准，Claude 就无需自行判断“够好了吗”而提前结束循环。每次 Claude 试图停下时，一个评估模型（evaluator model）会检查你的条件，并在目标达成前（或达到你设定的轮次前）把它打回去继续工作。
 
-正因如此，像"通过的测试数量"或"达到某个分数阈值"这类确定性标准才格外有效。
+正因如此，像“通过的测试数量”或“达到某个分数阈值”这类确定性标准才格外有效。
 
 例如：
 
@@ -94,7 +94,7 @@ description: Verify any UI change end-to-end before declaring it done.
 例如，要处理源源不断的反馈，你可以这样组合：
 
 1. 用 **`/schedule`**（研究预览）运行一个 routine，检查是否有新报告
-2. 用 **`/goal`** 定义"完成"长什么样，并用 **Skill** 记录如何验证
+2. 用 **`/goal`** 定义“完成”长什么样，并用 **Skill** 记录如何验证
 3. 用 **动态工作流（Dynamic workflows）** 编排多个智能体，对每个报告做分诊、修复并审查修复结果
 4. 用 **Auto 模式** 让 routine 在运行中不暂停请求权限
 
@@ -109,7 +109,7 @@ description: Verify any UI change end-to-end before declaring it done.
 循环产出的质量，取决于它所处的整个系统。在设计系统时：
 
 - **保持代码库本身整洁**：Claude 会遵循你代码库中已经存在的模式与约定。
-- **给 Claude 一种自查工作的方式**：用 [Skill](https://code.claude.com/docs/en/skills) 把"对你和团队而言什么算好"写下来。
+- **给 Claude 一种自查工作的方式**：用 [Skill](https://code.claude.com/docs/en/skills) 把“对你和团队而言什么算好”写下来。
 - **让文档易于触达**：框架与库的文档里有最新的最佳实践。
 - **用第二个智能体做代码审查**：带着全新上下文的审查者偏见更小，也不会受主智能体推理过程的影响。你可以使用内置的 `/code-review` Skill，或用于 GitHub 的 [Code Review](https://code.claude.com/docs/en/code-review)。
 
@@ -120,7 +120,7 @@ description: Verify any UI change end-to-end before declaring it done.
 要管理 Token 用量，循环应有清晰的边界：
 
 - **为任务选对原语与模型**：较小的任务不需要多个智能体或循环；有些任务可以用更便宜、更快的模型。
-- **定义清晰的成功与停止标准**：具体说明"完成"长什么样，让 Claude 能更早抵达方案（但别太早）。
+- **定义清晰的成功与停止标准**：具体说明“完成”长什么样，让 Claude 能更早抵达方案（但别太早）。
 - **大批量前先试点**：动态工作流可能派生出成百上千个智能体。先用工作的一小部分估一下用量。
 - **用脚本处理确定性工作**：跑一个脚本比一步步推理步骤更省。例如，一个 PDF Skill 可以附带一个填表脚本，让 Claude 每次直接运行，而不是重新推导一遍代码。
 - **不要比需要更频繁地运行 routine**：把间隔匹配到你所关注事物的变化频率。
@@ -133,7 +133,7 @@ description: Verify any UI change end-to-end before declaring it done.
 | 循环类型 | 你放手的环节 | 适用场景 | 使用方式 |
 | --- | --- | --- | --- |
 | 基于轮次（Turn-based） | 检查（The check） | 你正在探索或做决策 | 自定义验证 Skill |
-| 基于目标（Goal-based） | 停止条件（The stop condition） | 你清楚"完成"长什么样 | `/goal` |
+| 基于目标（Goal-based） | 停止条件（The stop condition） | 你清楚“完成”长什么样 | `/goal` |
 | 基于时间（Time-based） | 触发器（The trigger） | 工作在项目之外按日程发生 | `/loop`、`/schedule` |
 | 主动式（Proactive） | Prompt（The prompt） | 工作是周期性的、且定义清晰 | 以上全部，外加动态工作流 |
 
