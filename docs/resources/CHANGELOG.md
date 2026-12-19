@@ -1,5 +1,18 @@
 # 更新记录
 
+### 2026-12-19
+- 新增译文：代码生成的边界（Limits of code generation，Jaana Dogan，2026-12-17）
+- 收录 rakyll.org 个人博客短文全文翻译，置于 `docs/articles/limits-of-code-generation-zh.md`；正文结构化为 1 个 H1 + 17 段 `<p>`（7 段导语 + 6 个以 `<strong>` 小标题开头的段落 + "Recap" 小节下 4 段）+ 1 个 H2，Inline 逐块翻译，无删节
+- 6 个加粗小标题（写代码、串联线索、什么值得构建、约束，以及哪里会断、删东西、说不）按原文保留为段首 `**…**`，未擅自提升为 `##`；唯一 H2 "Recap" 映射为 `## 小结`
+- 导航：智能体工程 > 独立译文（新增一篇，紧接《你的野心是智能体的瓶颈》）；`docs/index.md` 首页智能体工程区块同步补入口
+- 配图本地化：`<article>` 内唯一封面 SVG 下载至 `docs/assets/images/articles/limits-of-code-generation/00-cover.svg`（90KB），保留图内 `<title>` "Limits of code generation" 与 `<desc>` 英文文字，另补中文图注；favicon 与 `og:image` 属页面装饰，未本地化
+- 完整保真：保留 90 年代中期拨号上网、过去十二个月、4-8 小时会议、10s of 想法、`O(billion) 美元级` 机会、每季度重写项目、2027 年、无限量 token 等数量与时间表述；原文 `collobrate`（collaborate）、`oppurtunities`（opportunities）两处笔误按语义译出并在译者注说明
+- 译者注 6 条：抓取与逐块结构化方式（17 P + 1 H2）、图片本地化边界、原文笔误与口语、术语首现对照、数据清单、链接处理（原文正文无外链，站点导航按惯例不译入）
+- 版权：原文页面正文、站脚导航与 `<head>` 元数据均未标注开放许可，按作者保留所有权利如实记录；署名原作者并链接原文，非官方中文翻译、仅作学习交流
+- 引号规范化：按术语表 §6.8，正文 2 处中文语境引号改用中文弯引号；引用英文原文标题（"Limits of code generation" / "Recap"）与 HTML 标签属性保留 ASCII 直双引号，直角引号清零
+
+- 校验：逐块结构顺序比对通过；封面图相对路径与落盘文件对齐；`mkdocs build --strict` 通过
+
 ### 2026-12-13
 - 新增译文：你的野心是智能体的瓶颈（Your Ambition is your Agent's Bottleneck.，Addy Osmani，2026-12-02，16 min read）
 - 收录 X 长文全文翻译（导语 + 13 个小节、65 段正文、12 条列表项、18 张配图、3 个正文外链），置于 `docs/articles/your-ambition-is-your-agents-bottleneck-zh.md`；正文结构化为 108 个块（13 H3 + 65 P + 12 LI + 18 FIG），Inline 逐块翻译，无删节
