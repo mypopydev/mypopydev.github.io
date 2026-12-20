@@ -30,6 +30,7 @@
 - 译者注 6 条：抓取与 179 块结构化、代码块/表格/嵌入内容处理、术语、数据保真、媒体本地化边界、链接处理
 - 版权：X Article 页面与作者推文均未声明开放许可，按作者保留所有权利如实记录；署名原作者并链接原文，非官方中文翻译、仅作学习交流
 - 校验：156 文本块与 14 个 MARKDOWN 逐块比对通过；3 图/3 视频路径与构建产物对齐、3 个 TWEET 引用块齐全；§6.8 引号规范中文语境 ASCII 直引号 0；`mkdocs build --strict` 通过
+- 部署工作流：在 `Build site` 与 `Upload artifact` 之间新增 `Check local links` 步骤，内联 Python 标准库脚本校验 `site/**/*.html` 的全部本地 `src`/`href` 引用（按页面 URL 基准解析相对路径，忽略外链、mailto、锚点与实体编码），失效即 `exit 1` 阻断上传与部署；基线 104 页 / 10866 引用 / 0 失效。不纳入源侧 md 的 16 个计划文档示例路径与线上 4 个 `.gitignore` 幽灵条目，均为预期差异
 
 ### 2026-12-13
 - 新增译文：你的野心是智能体的瓶颈（Your Ambition is your Agent's Bottleneck.，Addy Osmani，2026-12-02，16 min read）

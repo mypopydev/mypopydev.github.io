@@ -34,6 +34,56 @@ jobs:
       - name: Build site
         run: mkdocs build --strict
 
+      # 校验生成页面里的本地引用（内链、图片、视频、CSS、JS），失效则阻断部署
+      - name: Check local links
+        run: |
+          python - <<'PY'
+          import glob
+          import html
+          import os
+          import posixpath
+          import re
+          import sys
+
+          root = "site"
+          pages = sorted(glob.glob(root + "/**/*.html", recursive=True))
+          attr = re.compile(r'(?:src|href)="([^"]+)"', re.I)
+          checked = 0
+          broken = []
+
+          for page in pages:
+              rel = os.path.relpath(page, root).replace(os.sep, "/")
+              if rel == "index.html":
+                  url = "/"
+              elif rel.endswith("/index.html"):
+                  url = "/" + rel[:-len("index.html")]
+              else:
+                  url = "/" + rel
+              with open(page, encoding="utf-8", errors="ignore") as f:
+                  text = f.read()
+              for raw in attr.findall(text):
+                  ref = html.unescape(raw)
+                  if ref.startswith(("http://", "https://", "//", "mailto:", "data:", "#", "javascript:", "&")):
+                      continue
+                  path = ref.split("#")[0].split("?")[0]
+                  if not path:
+                      continue
+                  checked += 1
+                  target = posixpath.normpath(path if path.startswith("/") else posixpath.join(url, path))
+                  candidate = os.path.join(root, target.lstrip("/"))
+                  if os.path.isfile(candidate) or os.path.isfile(os.path.join(candidate, "index.html")):
+                      continue
+                  broken.append((rel, ref, target))
+
+          print(f"Checked {len(pages)} HTML pages, {checked} local references")
+          if broken:
+              print(f"Broken local references: {len(broken)}")
+              for rel, ref, target in broken[:50]:
+                  print(f"  {rel}: {ref} -> {target}")
+              sys.exit(1)
+          print("All local references resolve")
+          PY
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v6
 
