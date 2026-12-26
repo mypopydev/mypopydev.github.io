@@ -30,6 +30,7 @@ Simon Willison《Agentic Engineering Patterns》系列的 15 篇中文译文，�
 - [代码生成的边界（Limits of code generation）](./articles/limits-of-code-generation-zh.md)
 - [2027 年 AI 的 10 倍加速（AI 10X acceleration in 2027）](./articles/ai-10x-acceleration-in-2027-zh.md)
 - [Harness、记忆、循环与图：可靠 AI 智能体的架构](./articles/harness-memory-loops-graphs-zh.md)
+- [为什么只靠 AI 做不出好的评测（Why you can't build great evals using only AI）](./articles/why-you-cant-build-great-evals-using-only-ai-zh.md)
 
 ### 🖥️ 训练系统与集群
 

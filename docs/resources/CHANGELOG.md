@@ -1,5 +1,17 @@
 # 更新记录
 
+### 2026-12-26
+- 新增译文：为什么只靠 AI 做不出好的评测（Why you can't build great evals using only AI，Morgan Linton，2026-12-23）
+- 收录 Morgan's Blog 第 9 篇短文全文翻译，置于 `docs/articles/why-you-cant-build-great-evals-using-only-ai-zh.md`；原文为 Astro 静态页，`<main id="main">` 内 `div.prose` 服务端完整渲染，结构化为 13 段正文 + 1 个推文 `figure`（`blockquote` + 署名 `figcaption`）+ 1 个 3 项列表 + 1 个 3 段引用块（首段加粗小标题）+ 4 个正文链接，Inline 逐块翻译，无删节
+- 引用块的 `**AI-Generated Instructions**` 按原文保留为段首加粗，未擅自提升为 `##`；原文无 H2 小节，末段 `∎` 结尾装饰符按原样保留
+- 导航：智能体工程 > 独立译文（新增一篇，紧接《Harness、记忆、循环与图》）；`docs/index.md` 首页智能体工程区块同步补入口
+- 配图本地化：原文 `figure.quote` 的 `cite` 与 `figcaption` 指向的推文 WebP 截图下载至 `docs/assets/images/articles/why-you-cant-build-great-evals-using-only-ai/01-tweet.webp`（23KB），嵌入正文，图内英文未改动，另补中文引文与中文图注并标注为译者补充；`og:image`、`favicon` 与站脚导航属站点装饰，未本地化
+- 完整保真：保留一千道测试题、100% 的把握、另外十样东西、709 words、No. 9、近乎完美的 RSI、3 项列表与 3 段引用块结构、末段三个并列感受；4 个正文链接按 §6.4 保留原目标（3 个原站内链由相对路径补全为绝对 URL，`#principle-3-grade-the-outcome-read-straight-from-disk` 锚点原样保留），2 处可译锚文本译为中文，引用文章标题保留英文
+- 译者注 6 条：抓取与逐块结构化方式、图片本地化边界、术语首现对照、口语缩写与断句、数据清单、链接与许可核对
+- 版权：原文页面正文、站脚、Colophon 页与 `<head>` 元数据均未标注开放许可，按作者保留所有权利如实记录；署名原作者并链接原文，非官方中文翻译、仅作学习交流
+- 引号规范化：按术语表 §6.8，中文语境统一使用中文弯引号，直角引号清零；行内代码、HTML 标签名与英文标题不作改动
+- 校验：逐块结构顺序比对通过；4 链接 URL 与原文逐字匹配、推文截图相对路径与落盘文件对齐；`mkdocs build --strict` 与本地链接检查通过
+
 ### 2026-12-19
 - 新增译文：代码生成的边界（Limits of code generation，Jaana Dogan，2026-12-17）
 - 收录 rakyll.org 个人博客短文全文翻译，置于 `docs/articles/limits-of-code-generation-zh.md`；正文结构化为 1 个 H1 + 17 段 `<p>`（7 段导语 + 6 个以 `<strong>` 小标题开头的段落 + "Recap" 小节下 4 段）+ 1 个 H2，Inline 逐块翻译，无删节

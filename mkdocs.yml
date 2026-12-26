@@ -101,6 +101,7 @@ nav:
           - 代码生成的边界（Limits of code generation）: articles/limits-of-code-generation-zh.md
           - 2027 年 AI 的 10 倍加速（AI 10X acceleration in 2027）: articles/ai-10x-acceleration-in-2027-zh.md
           - Harness、记忆、循环与图：可靠 AI 智能体的架构: articles/harness-memory-loops-graphs-zh.md
+          - 为什么只靠 AI 做不出好的评测（Why you can’t build great evals using only AI）: articles/why-you-cant-build-great-evals-using-only-ai-zh.md
       - 核心原则:
           - 什么是智能体工程？: series/agentic-engineering-patterns/what_is_agentic_engineering_demo_zh.md
           - 现在，写代码很便宜: series/agentic-engineering-patterns/writing_code_is_cheap_now_demo_zh.md
